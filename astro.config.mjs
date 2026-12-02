@@ -11,7 +11,8 @@ export default defineConfig({
   session: false,
   integrations: [svelte()],
   // onnxruntime-web finds its wasm next to its own module (new URL(..., import.meta.url)); pre-bundling breaks that.
-  vite: { optimizeDeps: { exclude: ['onnxruntime-web'] } },
+  // BUILD_ID keys the page cache (src/middleware.ts) so a deploy never serves pages that point at old asset hashes.
+  vite: { optimizeDeps: { exclude: ['onnxruntime-web'] }, define: { 'import.meta.env.BUILD_ID': JSON.stringify(String(Date.now())) } },
   // CritPicks uses 4330/4340, Leitwave 4350.
   server: { port: 4360 },
   env: {

@@ -18,7 +18,10 @@ export const GET: APIRoute = async ({ params, request }) => {
   if (hit) return hit;
   const res = await fetch(`https://coverartarchive.org/release-group/${rg}/front-${size}`, { headers: { 'User-Agent': 'ToneHub/1.0 (https://tonehub.app)' } });
   if (!res.ok || !(res.headers.get('content-type') ?? '').startsWith('image/')) {
-    return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'public, max-age=3600' } });
+    // Cache the miss at the edge for a day too: most catalog albums have no cover, and asking CAA again costs ~1 s each.
+    const miss = new Response('Not found', { status: 404, headers: { 'Cache-Control': 'public, max-age=86400' } });
+    await cache?.put(key, miss.clone());
+    return miss;
   }
   const body = await res.arrayBuffer();
   const headers = { 'Content-Type': res.headers.get('content-type')!, 'Cache-Control': `public, max-age=${MONTH}, immutable` };
