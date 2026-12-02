@@ -78,7 +78,7 @@ export const genreSlug = (g: string) => slugify(g);
 // ---------- Songs › Browse (migration 20261202000003) ----------
 export interface BrowseFilter { sort?: string; genre?: string; decade?: string; type?: string }
 export interface BrowseItem { mbid: string; title: string; slug: string; type: string; year: number | null; artist_credit: string; artist: string; artist_slug: string }
-export const browse = (f: BrowseFilter, skip = 0, lim = 48) => rpc<{ total: number; items: BrowseItem[] }>('catalog_browse', { f, skip, lim }, 3600);
+export const browse = (f: BrowseFilter, skip = 0, lim = 48) => rpc<{ more: boolean; items: BrowseItem[] }>('catalog_browse', { f, skip, lim }, 3600);
 export const browseSongs = (f: BrowseFilter, skip = 0, lim = 48) => rpc<{ more: boolean; items: SongRef[] }>('catalog_browse_songs', { f, skip, lim }, 3600);
 export const browseOptions = () => rpc<{ genres: { value: string; n: number }[]; decades: { value: number; n: number }[] }>('catalog_browse_options', {}, 86400);
 
