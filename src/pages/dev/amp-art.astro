@@ -6,7 +6,7 @@ import { ampBySlug } from '@/lib/amp/gear';
 // Dev only: not served in production builds.
 if (import.meta.env.PROD) return new Response(null, { status: 404 });
 
-export const prerender = true;
+export const prerender = false;
 const amps = ['marshall-1959slp-super-lead', 'fender-65-deluxe-reverb', 'vox-ac30c2', 'boss-katana-50-mkii', 'ampeg-rocket-bass-rb-108', 'yamaha-thr10'].map((s) => ampBySlug(s)!);
 ---
 <Base title="AmpArt preview · ToneHub" description="AmpArt preview" noindex>

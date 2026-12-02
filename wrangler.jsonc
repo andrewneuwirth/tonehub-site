@@ -1,8 +1,11 @@
 // Cloudflare Worker for tonehub.app, set up like Leitwave's (film-music/apps/web/wrangler.jsonc).
-// The old static site was on Cloudflare Pages; routes are added when the owner says to switch over.
+// tonehub.app is still attached to the old Pages project (tonehub-site); these routes run first, so the Worker
+// serves the site (Pages auto-builds paused 2026-12-02). www.tonehub.app is a GitHub Pages CNAME, not on this Worker.
+// Rollback: remove "routes", run astro build (the deploy reads dist/server/wrangler.json), then wrangler deploy.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "tonehub-web",
   "compatibility_date": "2026-11-23",
-  "assets": { "binding": "ASSETS", "html_handling": "drop-trailing-slash" }
+  "assets": { "binding": "ASSETS", "html_handling": "drop-trailing-slash" },
+  "routes": [{ "pattern": "tonehub.app/*", "zone_name": "tonehub.app" }]
 }
