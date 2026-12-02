@@ -1,8 +1,9 @@
 ---
-// An album, EP or single. Track list, keys and tones join when the catalog's recordings are loaded (part 2).
+// An album, EP or single: its chosen release's track list with each track's guitar players. Tracks link to
+// /recording/<mbid>, which finds the Apple Music song on click (no Apple call per album view).
 import Base from '@/layouts/Base.astro';
 import Art from '@/components/Art.astro';
-import { artistPath, getRelease, releasePath } from '@/lib/catalog';
+import { artistPath, byDisc, getRelease, mmss, recordingPath, releasePath } from '@/lib/catalog';
 
 const mbid = (Astro.params.slug ?? '').match(/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/)?.[1];
 let r: Awaited<ReturnType<typeof getRelease>> = null;
@@ -18,6 +19,11 @@ const released = (() => {
   const dt = new Date(Date.UTC(y, m - 1, day || 1));
   return dt.toLocaleDateString('en-US', { month: 'short', ...(day ? { day: 'numeric' } : {}), year: 'numeric', timeZone: 'UTC' });
 })();
+const tracks = r.tracks ?? [];
+const discs = byDisc(tracks);
+const total = tracks.reduce((n, t) => n + (t.ms ?? 0), 0);
+// Players credited on the whole release (many albums list their guitarists only there).
+const albumGuitar = (r.guitar ?? []).map((g) => (g.role && g.role !== 'guitar' ? `${g.name} (${g.role})` : g.name)).join(', ');
 ---
 <Base back={r.artist ? { href: artistPath(r.artist), label: r.artist.name } : { href: '/artists', label: 'Artists' }}
   title={`${r.title} by ${r.artistCredit}: guitar tones and tabs · ToneHub`} description={`${r.title} (${r.type}${r.year ? `, ${r.year}` : ''}) by ${r.artistCredit}.`} noindex>
@@ -30,12 +36,43 @@ const released = (() => {
           <p class="meta">
             <span class="chip">{r.type}</span>
             {released && <span class="chip">Released <b>{released}</b></span>}
+            {tracks.length > 0 && <span class="chip">{tracks.length} {tracks.length === 1 ? 'song' : 'songs'}{total > 0 && <b>{Math.round(total / 60000)} min</b>}</span>}
           </p>
+          {albumGuitar && <p class="album-guitar"><b>Guitar</b> {albumGuitar}</p>}
         </div>
       </header>
     <section class="section">
-      <div class="panel empty"><h3>Track list coming soon</h3><p>Songs, keys, tempos and tones for this {r.type.toLowerCase()} are being loaded.</p></div>
+      {tracks.length ? discs.map((d) => (
+        <>
+          {discs.length > 1 && <h2 class="disc">Disc {d.disc}</h2>}
+          <ol class="rows tracks">
+            {d.tracks.map((t) => (
+              <li><a class="track" href={recordingPath(t.mbid)}>
+                <span class="n">{t.position}</span>
+                <span class="tt"><span class="t">{t.title}</span>
+                  {(t.credit !== r!.artistCredit || t.guitar.length > 0) && <span class="s">{[t.credit !== r!.artistCredit && t.credit, t.guitar.length > 0 && `Guitar: ${t.guitar.join(', ')}`].filter(Boolean).join(' · ')}</span>}
+                </span>
+                <span class="end">{mmss(t.ms)}</span>
+              </a></li>
+            ))}
+          </ol>
+        </>
+      )) : <div class="panel empty"><h3>No track list yet</h3><p>MusicBrainz doesn't list the songs on this {r.type.toLowerCase()}.</p></div>}
     </section>
-    <p class="source">Release from <a href={`https://musicbrainz.org/release-group/${r.mbid}`} rel="noopener">MusicBrainz</a>. Cover from the <a href="https://coverartarchive.org">Cover Art Archive</a>.</p>
+    <p class="source">Release and credits from <a href={`https://musicbrainz.org/release-group/${r.mbid}`} rel="noopener">MusicBrainz</a>. Cover from the <a href="https://coverartarchive.org">Cover Art Archive</a>.</p>
   </div>
 </Base>
+
+<style>
+  .album-guitar { margin: 14px 0 0; color: var(--muted); font-size: 15px; } .album-guitar b { color: var(--text); margin-right: 6px; }
+  .disc { font-size: 18px; margin: 28px 0 12px; } .disc:first-child { margin-top: 0; }
+  .track { display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 16px; padding: 12px 20px; color: inherit; text-decoration: none; }
+  .track:hover { background: var(--row-hover); }
+  .track .n { text-align: right; font: 700 15px var(--font-round); color: var(--outline); }
+  .track .tt { min-width: 0; }
+  .track .t { font-weight: 700; font-size: 16px; display: block; }
+  .track .s { color: var(--muted); font-size: 13px; display: block; }
+  .track .t, .track .s { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .track .end { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+  @media (max-width: 640px) { .track { padding: 12px 14px; gap: 12px; } .track .t, .track .s { white-space: normal; } }
+</style>

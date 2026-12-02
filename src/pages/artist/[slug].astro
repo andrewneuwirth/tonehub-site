@@ -1,8 +1,8 @@
 ---
-// An artist (Leitwave's composer page): photo, genres, then every studio album, EP and single with its cover.
+// An artist (Leitwave's composer page): photo, genres, their top songs, then every studio album, EP and single.
 import Base from '@/layouts/Base.astro';
 import Art from '@/components/Art.astro';
-import { getArtist, photoUrl, releasePath } from '@/lib/catalog';
+import { getArtist, mmss, photoUrl, recordingPath, releasePath } from '@/lib/catalog';
 import { photoOf } from '@/lib/photos';
 
 let a: Awaited<ReturnType<typeof getArtist>> = null;
@@ -27,6 +27,21 @@ const initials = a.name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]
       </div>
     </header>
 
+    {a.songs && a.songs.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Songs</h2></div>
+        <ol class="rows norank top-songs">
+          {a.songs.map((s) => (
+            <li><a class="row" href={recordingPath(s.mbid)}>
+              <Art rg={s.album_mbid} alt="" label={s.album} px={64} />
+              <span style="min-width:0"><span class="t">{s.title}</span><span class="s">{s.album}{s.year ? ` · ${s.year}` : ''}</span></span>
+              <span class="end">{mmss(s.ms)}</span>
+            </a></li>
+          ))}
+        </ol>
+      </section>
+    )}
+
     {groups.map((g) => (
       <section class="section">
         <div class="section-head"><h2>{LABEL[g.t]}</h2><span class="muted">{g.items.length}</span></div>
@@ -43,3 +58,7 @@ const initials = a.name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]
     <p class="source">Releases from <a href={`https://musicbrainz.org/artist/${a.mbid}`} rel="noopener">MusicBrainz</a>{a.qid && <>, genres from <a href={`https://www.wikidata.org/wiki/${a.qid}`} rel="noopener">Wikidata</a></>}.</p>
   </div>
 </Base>
+<style>
+  @media (min-width: 900px) { .top-songs { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0; } .top-songs li + li { border-top: 0; } .top-songs li { border-bottom: 1px solid var(--divider); } }
+  @media (max-width: 640px) { .top-songs .row { gap: 12px; padding: 10px 14px; } .top-songs .row :global(.cover), .top-songs .row :global(.cover-ph) { width: 48px; height: 48px; } .top-songs.rows.norank .row { grid-template-columns: 48px 1fr auto; } }
+</style>

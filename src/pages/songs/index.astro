@@ -1,19 +1,22 @@
 ---
 // Songs tab, structured like Leitwave's Scores: Lists (the picked lists) and Browse (one paged grid behind a row of
-// dropdowns, every filter in the URL so a view can be shared; catalog_browse). Browse shows releases until the track
-// lists load, then songs join as their own kind.
+// dropdowns, every filter in the URL so a view can be shared). Browse shows songs (catalog_browse_songs) or, with
+// show=albums, albums, EPs and singles (catalog_browse); genre, decade and type filter both.
 import Base from '@/layouts/Base.astro';
 import Cover from '@/components/Cover.astro';
 import Art from '@/components/Art.astro';
 import Select from '@/components/ui/Select.svelte';
 import { LISTS } from '@/lib/lists';
-import { browse, browseOptions, releasePath, artistPath, type BrowseFilter } from '@/lib/catalog';
+import { browse, browseOptions, browseSongs, mmss, recordingPath, releasePath, type BrowseFilter, type SongRef } from '@/lib/catalog';
 
 const q = Astro.url.searchParams;
-const SORTS = { popular: 'Popular', newest: 'Newest', oldest: 'Oldest', az: 'A–Z' } as const;
-const TYPES = { '': 'Albums, EPs and singles', Album: 'Albums', EP: 'EPs', Single: 'Singles' } as const;
+const show = q.get('show') === 'albums' ? 'albums' : 'songs';
+// A–Z only for albums: 2.8M song titles have no sorted index to page through.
+const SORTS = { popular: 'Popular', newest: 'Newest', oldest: 'Oldest', ...(show === 'albums' ? { az: 'A–Z' } : {}) } as Record<string, string>;
+const TYPES = show === 'albums' ? { '': 'Albums, EPs and singles', Album: 'Albums', EP: 'EPs', Single: 'Singles' } as const
+  : { '': 'From any release', Album: 'From albums', EP: 'From EPs', Single: 'From singles' } as const;
 const KEYS = ['genre', 'decade', 'type'] as const;
-const sort = (q.get('sort') && q.get('sort')! in SORTS ? q.get('sort') : 'popular') as keyof typeof SORTS;
+const sort = q.get('sort') && q.get('sort')! in SORTS ? q.get('sort')! : 'popular';
 const filtered = KEYS.some((k) => q.get(k));
 // Browse is the default (owner, 2026-12-02); Lists is /songs?view=lists.
 const view = q.get('view') === 'lists' ? 'lists' : 'browse';
@@ -21,11 +24,14 @@ const PER = 48;
 const page = Math.max(0, (Number(q.get('page')) || 1) - 1);
 const f: BrowseFilter = { sort, ...Object.fromEntries(KEYS.flatMap((k) => (q.get(k) ? [[k, q.get(k)!.slice(0, 80)]] : []))) };
 let data = { total: 0, items: [] as Awaited<ReturnType<typeof browse>>['items'] };
+let songs: { more: boolean; items: SongRef[] } = { more: false, items: [] };
 let opts: Awaited<ReturnType<typeof browseOptions>> | null = null;
 let failed = false;
 if (view === 'browse') {
-  try { [data, opts] = await Promise.all([browse(f, page * PER, PER), browseOptions()]); }
-  catch (e) { failed = true; console.error('browse failed:', (e as Error).message); }
+  try {
+    if (show === 'albums') [data, opts] = await Promise.all([browse(f, page * PER, PER), browseOptions()]);
+    else [songs, opts] = await Promise.all([browseSongs(f, page * PER, PER), browseOptions()]);
+  } catch (e) { failed = true; console.error('browse failed:', (e as Error).message); }
 }
 const label = (g: string) => g.replace(/ music$/, '').replace(/^./, (c) => c.toUpperCase());
 const FILTERS = opts ? [
@@ -34,8 +40,13 @@ const FILTERS = opts ? [
   { name: 'type', label: 'Type', options: Object.entries(TYPES).map(([value, l]) => ({ value, label: l })) },
 ] : [];
 const href = (p: number) => `/songs?${new URLSearchParams([...q].filter(([k]) => k !== 'page').concat(p > 0 ? [['page', String(p + 1)]] : []))}`;
-const pages = Math.ceil(data.total / PER);
 const fmt = (n: number) => n.toLocaleString('en-US');
+const pages = show === 'albums' ? Math.ceil(data.total / PER) : page + 1 + Number(songs.more);
+const count = failed ? "Browse isn't loading right now. Try again in a minute."
+  : show === 'albums' ? `${fmt(data.total)} releases${filtered ? ' match' : ''}, ${SORTS[sort].toLowerCase()} first.`
+  : sort === 'popular' ? `Every artist's best-known songs first${filtered ? ', filtered' : ''}.` : `Songs by release date, ${sort} first${filtered ? ', filtered' : ''}.`;
+const clearHref = `/songs?${new URLSearchParams([...(show === 'albums' ? [['show', 'albums']] : []), ...(sort !== 'popular' ? [['sort', sort]] : [])])}`.replace(/\?$/, '');
+const empty = show === 'albums' ? !data.items.length : !songs.items.length;
 ---
 <Base title={view === 'lists' ? 'Song lists · ToneHub' : 'Songs · ToneHub'} description="Guitar songs, albums and singles by genre and decade, with key, tempo, tabs and tones." noindex={view === 'browse' && (filtered || page > 0)}>
   <div class="wrap">
@@ -43,10 +54,11 @@ const fmt = (n: number) => n.toLocaleString('en-US');
       <div>
         <h1>Songs</h1>
         <p data-live-region="count">{view === 'lists' ? 'Lists by style to start from, or browse the whole catalog.'
-          : failed ? "Browse isn't loading right now. Try again in a minute." : `${fmt(data.total)} releases${filtered ? ' match' : ''}, ${SORTS[sort].toLowerCase()} first.`}</p>
+          : count}</p>
       </div>
       <nav class="seg" aria-label="View">
-        <a href="/songs" aria-current={view === 'browse' ? 'page' : undefined}>Browse</a>
+        <a href="/songs" aria-current={view === 'browse' && show === 'songs' ? 'page' : undefined}>Songs</a>
+        <a href="/songs?show=albums" aria-current={view === 'browse' && show === 'albums' ? 'page' : undefined}>Albums</a>
         <a href="/songs?view=lists" aria-current={view === 'lists' ? 'page' : undefined}>Lists</a>
       </nav>
     </header>
@@ -67,10 +79,21 @@ const fmt = (n: number) => n.toLocaleString('en-US');
         <form class="filters" method="get" action="/songs" aria-label="Filter" data-live>
           <Select client:idle label="Sort" name="sort" size="sm" showLabel="inline" submit value={sort} options={Object.entries(SORTS).map(([value, label]) => ({ value, label }))} />
           {FILTERS.map((x) => <Select client:idle label={x.label} name={x.name} size="sm" showLabel="inline" submit value={q.get(x.name) ?? ''} options={x.options} />)}
+          {show === 'albums' && <input type="hidden" name="show" value="albums" />}
           <noscript><button class="btn sm" type="submit">Apply</button></noscript>
-          <span data-live-region="clear">{filtered && <a class="clear" href={sort === 'popular' ? '/songs' : `/songs?sort=${sort}`}>Clear filters</a>}</span>
+          <span data-live-region="clear">{filtered && <a class="clear" href={clearHref}>Clear filters</a>}</span>
         </form>
-        {data.items.length ? (
+        {show === 'songs' && songs.items.length > 0 ? (
+          <ol class="rows norank song-rows" data-live-region="grid">
+            {songs.items.map((x) => (
+              <li><a class="row" href={recordingPath(x.mbid)}>
+                <Art rg={x.album_mbid} alt="" label={x.album} px={64} />
+                <span style="min-width:0"><span class="t">{x.title}</span><span class="s">{x.artist} · {x.album}{x.year ? ` · ${x.year}` : ''}</span></span>
+                <span class="end">{mmss(x.ms)}</span>
+              </a></li>
+            ))}
+          </ol>
+        ) : show === 'albums' && data.items.length ? (
           <ul class="release-grid browse-grid" data-live-region="grid">
             {data.items.map((r) => (
               <li><a href={releasePath(r)}>
@@ -79,15 +102,16 @@ const fmt = (n: number) => n.toLocaleString('en-US');
               </a></li>
             ))}
           </ul>
-        ) : !failed && <p class="panel empty">{page > 0 ? <>No more results. <a href={href(0)}>Back to the first page</a></> : <>Nothing matches these filters. <a href="/songs">Clear filters</a></>}</p>}
-        {pages > 1 && (
-          <nav class="pager" aria-label="Pages" data-live-region="pager">
-            {page > 0 && <a class="btn sm" href={href(page - 1)}>Previous</a>}
-            <span class="muted">Page {page + 1} of {fmt(pages)}</span>
-            {page + 1 < pages && <a class="btn sm" href={href(page + 1)}>Next</a>}
-          </nav>
-        )}
+        ) : !failed && empty && <p class="panel empty" data-live-region="grid">{page > 0 ? <>No more results. <a href={href(0)}>Back to the first page</a></> : <>Nothing matches these filters. <a href={clearHref}>Clear filters</a></>}</p>}
+        <nav class="pager" aria-label="Pages" data-live-region="pager" hidden={pages < 2}>
+          {page > 0 && <a class="btn sm" href={href(page - 1)}>Previous</a>}
+          <span class="muted">Page {page + 1}{show === 'albums' && ` of ${fmt(pages)}`}</span>
+          {page + 1 < pages && <a class="btn sm" href={href(page + 1)}>Next</a>}
+        </nav>
       </>
     )}
   </div>
 </Base>
+<style>
+  .pager[hidden] { display: none; }
+</style>

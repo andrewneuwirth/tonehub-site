@@ -1,0 +1,69 @@
+---
+// A catalog recording (album tracks, artist songs, browse and search link here). One Apple Music lookup by the
+// recording's ISRC (else title + artist), cached at the edge by lib/apple, then a redirect to /song/<apple id>.
+// No Apple match: a plain page from our catalog (title, artist, album, length, credits).
+import Base from '@/layouts/Base.astro';
+import Art from '@/components/Art.astro';
+import { searchSongs, songByIsrc, songPath, type Song } from '@/lib/apple';
+import { artistPath, getRecording, mmss, releasePath } from '@/lib/catalog';
+import { normArtist, normTitle } from '@/lib/songdata';
+
+export const prerender = false;
+const id = Astro.params.id ?? '';
+if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id)) return Astro.rewrite('/404');
+let rec: Awaited<ReturnType<typeof getRecording>> = null;
+try { rec = await getRecording(id); } catch (e) { console.error('recording failed:', (e as Error).message); }
+if (!rec) return Astro.rewrite('/404');
+
+let song: Song | null = null;
+try {
+  const given = Astro.url.searchParams.get('isrc');
+  for (const isrc of [given, ...rec.isrcs].filter((x): x is string => !!x).slice(0, 2)) if ((song = await songByIsrc(isrc))) break;
+  if (!song && !rec.isrcs.length) {
+    const want = normTitle(rec.title), who = normArtist(rec.credit);
+    song = (await searchSongs(`${rec.title} ${rec.credit}`, 10)).find((s) => normTitle(s.name) === want && normArtist(s.artist).includes(who.split(' ')[0])) ?? null;
+  }
+} catch (e) { console.error('recording apple lookup failed:', (e as Error).message); }
+if (song) return Astro.redirect(songPath(song), 302);
+
+// One line per person ("Angus Young: lead guitar"), guitar players first.
+const people = new Map<string, { name: string; parts: string[]; guitar: boolean }>();
+for (const c of rec.credits) {
+  const p = people.get(c.name) ?? { name: c.name, parts: [], guitar: false };
+  p.parts.push(c.type === 'instrument' || c.type === 'vocal' ? (c.attributes.join(' ') || c.type) : c.type);
+  p.guitar ||= c.guitar;
+  people.set(c.name, p);
+}
+const credits = [...people.values()].sort((a, b) => Number(b.guitar) - Number(a.guitar));
+---
+<Base back={rec.album ? { href: releasePath(rec.album), label: rec.album.title } : rec.artist ? { href: artistPath(rec.artist), label: rec.artist.name } : undefined}
+  title={`${rec.title} by ${rec.credit} · ToneHub`} description={`${rec.title} by ${rec.credit}${rec.album ? `, from ${rec.album.title}` : ''}.`} noindex>
+  <div class="wrap">
+    <header class="album-head">
+      {rec.album ? <Art rg={rec.album.mbid} alt={`${rec.album.title} cover`} label={rec.album.title} px={260} eager /> : <span class="cover-ph">{rec.title}</span>}
+      <div>
+        <h1>{rec.title}</h1>
+        <p class="by">{rec.artist ? <a href={artistPath(rec.artist)}>{rec.credit}</a> : rec.credit}</p>
+        <p class="meta">
+          {rec.album && <a class="chip" href={releasePath(rec.album)}>{rec.album.type} <b>{rec.album.title}</b></a>}
+          {rec.album?.year && <span class="chip">Released <b>{rec.album.year}</b></span>}
+          {rec.ms && <span class="chip">Length <b>{mmss(rec.ms)}</b></span>}
+        </p>
+      </div>
+    </header>
+    <section class="section">
+      <div class="section-head"><h2>Credits</h2></div>
+      {credits.length ? (
+        <ul class="rows credits">{credits.map((c) => <li><span class="who">{c.name}</span><span class="what">{[...new Set(c.parts)].join(', ')}</span></li>)}</ul>
+      ) : <p class="muted">No players are credited on this recording yet.</p>}
+      <p class="muted note">This recording isn't on Apple Music, so there's no key, tempo or tone for it yet.</p>
+    </section>
+    <p class="source">Recording from <a href={`https://musicbrainz.org/recording/${rec.mbid}`} rel="noopener">MusicBrainz</a>.</p>
+  </div>
+</Base>
+<style>
+  .credits li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 20px; }
+  .credits .who { font-weight: 700; } .credits .what { color: var(--muted); text-align: right; }
+  .note { margin-top: 20px; }
+  .album-head a.chip { text-decoration: none; color: inherit; }
+</style>

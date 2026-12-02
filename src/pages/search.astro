@@ -1,13 +1,14 @@
 ---
-// Search results, grouped like Leitwave's: artists and albums from our catalog first, then songs from Apple Music.
+// Search results, grouped like Leitwave's: artists, albums and songs from our catalog first, then Apple Music songs
+// the catalog doesn't already show.
 import Base from '@/layouts/Base.astro';
 import Art from '@/components/Art.astro';
 import { art, searchSongs, songPath } from '@/lib/apple';
-import { artistPath, photoUrl, releasePath, searchCatalog } from '@/lib/catalog';
+import { artistPath, mmss, notShown, photoUrl, recordingPath, releasePath, searchCatalog } from '@/lib/catalog';
 import { photoOf } from '@/lib/photos';
 
 const q = (Astro.url.searchParams.get('q') ?? '').trim();
-const [cat, songs] = q.length >= 2
+const [cat, appleAll] = q.length >= 2
   ? await Promise.all([
       searchCatalog(q, 12).catch((e: Error) => { console.error('catalog search failed:', e.message); return null; }),
       searchSongs(q).catch((e: Error) => { console.error('search failed:', e.message); return null; }),
@@ -15,8 +16,10 @@ const [cat, songs] = q.length >= 2
   : [null, []];
 const artists = cat?.artists ?? [];
 const albums = cat?.releases ?? [];
-const failed = songs === null && cat === null;
-const none = !failed && q.length >= 2 && !artists.length && !albums.length && !songs?.length;
+const ours = cat?.songs ?? [];
+const songs = appleAll && notShown(appleAll, ours);
+const failed = appleAll === null && cat === null;
+const none = !failed && q.length >= 2 && !artists.length && !albums.length && !ours.length && !songs?.length;
 const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
 ---
@@ -24,7 +27,7 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
   <div class="wrap">
     <header class="page-head">
       <h1>{q ? `“${q}”` : 'Search'}</h1>
-      <p>{failed ? "Search isn't working right now. Try again in a minute." : none ? 'Nothing found. Try the artist’s name too.' : q ? [artists.length && plural(artists.length, 'artist'), albums.length && plural(albums.length, 'album'), songs?.length && plural(songs.length, 'song')].filter(Boolean).join(' · ') : 'Every guitar artist and album, and every song on Apple Music.'}</p>
+      <p>{failed ? "Search isn't working right now. Try again in a minute." : none ? 'Nothing found. Try the artist’s name too.' : q ? [artists.length && plural(artists.length, 'artist'), albums.length && plural(albums.length, 'album'), (ours.length + (songs?.length ?? 0)) > 0 && plural(ours.length + (songs?.length ?? 0), 'song')].filter(Boolean).join(' · ') : 'Every guitar artist and album, and every song on Apple Music.'}</p>
     </header>
 
     {artists.length > 0 && (
@@ -58,9 +61,26 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
       </section>
     )}
 
+    {ours.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Songs</h2></div>
+        <ul class="rows norank">
+          {ours.map((s) => (
+            <li>
+              <a class="row" href={recordingPath(s.mbid)}>
+                <Art rg={s.album_mbid} alt="" label={s.album} px={64} />
+                <span style="min-width:0"><span class="t">{s.title}</span><span class="s">{s.artist} · {s.album}{s.year ? ` · ${s.year}` : ''}</span></span>
+                <span class="end">{mmss(s.ms)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
     {songs && songs.length > 0 && (
       <section class="section">
-        <div class="section-head"><h2>Songs</h2><span class="muted">From Apple Music</span></div>
+        <div class="section-head"><h2>{ours.length ? 'More songs' : 'Songs'}</h2><span class="muted">From Apple Music</span></div>
         <ul class="rows norank">
           {songs.map((s) => (
             <li>
