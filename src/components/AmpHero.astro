@@ -80,7 +80,7 @@ const KNOBS = [['Gain', 0.62], ['Bass', 0.5], ['Mid', 0.58], ['Treble', 0.66], [
   .phone { width: 100%; max-width: 340px; height: auto; margin-left: -40px; transform: rotate(4deg); filter: drop-shadow(0 30px 40px rgba(0,0,0,.22)); position: relative; z-index: 2; }
   @media (max-width: 1000px) {
     .split { text-align: center; }
-    .split .hero-grid { grid-template-columns: 1fr; }
+    .split .hero-grid { grid-template-columns: minmax(0, 1fr); }
     .split .stats { justify-content: center; } .split .sub { margin-left: auto; margin-right: auto; } .split .or { text-align: center; }
     .phone { margin: 28px auto 0; max-width: 260px; display: block; }
   }
@@ -107,7 +107,7 @@ const KNOBS = [['Gain', 0.62], ['Bass', 0.5], ['Mid', 0.58], ['Treble', 0.66], [
   .cta-row { display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; margin-top: 22px; }
   .split .cta-row { justify-content: flex-start; }
   @media (max-width: 1000px) { .split .cta-row { justify-content: center; } }
-  @media (max-width: 720px) { .panel { grid-template-columns: 1fr; grid-template-areas: "plate" "display" "knobs"; } .knobs { flex-wrap: wrap; justify-content: center; } .grille { height: 60px; } }
+  @media (max-width: 720px) { .panel { grid-template-columns: minmax(0, 1fr); grid-template-areas: "plate" "display" "knobs"; } .knobs { flex-wrap: wrap; justify-content: center; } .grille { height: 60px; } }
 
   /* Black tolex, gold panel, cream chicken heads. */
   .black .amp { background: repeating-linear-gradient(45deg, #1b1b1d 0 2px, #232326 2px 4px); box-shadow: 0 30px 60px rgba(0,0,0,.3), inset 0 0 0 2px #0e0e10; }

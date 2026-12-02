@@ -263,7 +263,7 @@
   .mrow h3 { margin: 0; font-size: 15px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .tchip { height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--divider); background: var(--surface); color: var(--text); font: 700 14px var(--font); cursor: pointer; }
-  .tchip[aria-pressed='true'] { background: var(--text); color: var(--surface); border-color: transparent; }
+  .tchip[aria-pressed='true'] { background: var(--fill); color: var(--on-primary); border-color: transparent; }
   .inline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 14px; font-weight: 600; }
   .inline label { display: inline-flex; align-items: center; gap: 6px; }
   .inline input[type='number'], .inline select { width: 70px; height: 36px; border-radius: 10px; border: 1px solid var(--divider); background: var(--surface); color: var(--text); padding: 0 8px; font: 600 15px var(--font); }

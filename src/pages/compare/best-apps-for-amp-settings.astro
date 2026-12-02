@@ -10,6 +10,7 @@
 //   ToneHub app    App Store id6823261222; app gear catalog ~/Developer/tonehub-app/data/catalog/gear.json (304 amps, 208 guitars,
 //                  229 pedals); catalog_stats 2026-12-02: 41,650 guitar artists, 200,409 albums
 import Compare from '@/components/Compare.astro';
+import { AMPS } from '@/lib/amp/gear';
 export const prerender = true;
 const vs = (slug: string, name: string) => `<a href="/compare/tonehub-vs-${slug}">${name}</a>`;
 ---
@@ -35,7 +36,7 @@ const vs = (slug: string, name: string) => `<a href="/compare/tonehub-vs-${slug}
   }}
   sections={[
     { h: 'ToneHub', p: [
-      'ToneHub measures a song’s tone from the audio with its own model (<a href="https://github.com/andrewneuwirth/tonematch">ToneMatch, open source</a>), so it works on any recording, including songs nobody has written up and clips you record yourself. On the website, <a href="/match">Match a tone</a> runs in your browser with nothing uploaded and shows the settings on the knobs of <a href="/amps">319 amps and modelers</a>.',
+      `ToneHub measures a song’s tone from the audio with its own model (<a href="https://github.com/andrewneuwirth/tonematch">ToneMatch, open source</a>), so it works on any recording, including songs nobody has written up and clips you record yourself. On the website, <a href="/match">Match a tone</a> runs in your browser with nothing uploaded and shows the settings on the knobs of <a href="/amps">${AMPS.length} amps and modelers</a>.`,
       'The free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> adds listening to a song playing nearby, the guitar, pickup position and tone knob, suggested pedals, a side-by-side listen of the song and your tone, and an amp sim with neural amp models and a pedalboard. Every song on Apple Music has a page with key, tempo, tabs and what to solo with (41K+ guitar artists and 200K+ albums as of December 2, 2026), and the free browser tools cover a tuner, metronome, chords, scales, backing, capo, pedal order and a practice room. The app adds a looper, recorder and technique drills. No ads, no account needed.',
       'Limits: no Android app and no bass. Its gear catalog is smaller than ToneAdapt’s (304 amps, 208 guitars and 229 pedals in the app). Measured settings are a starting point; a clip of the exact part you’re learning gives a closer match. The amp sim needs an audio interface.',
     ] },
@@ -76,7 +77,7 @@ const vs = (slug: string, name: string) => `<a href="/compare/tonehub-vs-${slug}
   ]}
   choose={[]}
   faq={[
-    { q: 'What is the best free app for amp settings for songs?', a: 'ToneHub is free on the web and on iPhone, with no ads, no in-app purchases and no account needed, and works with any amp. BOSS Tone Exchange, Fender Tone and Spark ToneCloud are free too but need their own brand’s amp.' },
+    { q: 'What is the best free app for amp settings for songs?', a: 'ToneHub is free on the web and on iPhone, with no ads and no in-app purchases, and works with any amp; the website needs no account. BOSS Tone Exchange, Fender Tone and Spark ToneCloud are free too but need their own brand’s amp.' },
     { q: 'Can an app listen to a song and give amp settings?', a: 'Yes. ToneHub measures settings from the song’s audio: from a clip on the website, or by listening to a song playing nearby in the iPhone app.' },
     { q: 'Which app suggests pickups and pedals for a song?', a: 'ToneHub’s iPhone app shows the guitar, pickup position, tone knob and suggested pedals with its amp settings. ToneAdapt adapts the documented original rig, including pedals, to your gear.' },
     { q: 'Which app works with any amp?', a: 'ToneHub and ToneAdapt both map settings onto many amps’ own knobs. The brand libraries only work with their own hardware.' },

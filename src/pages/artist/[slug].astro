@@ -6,7 +6,9 @@ import { getArtist, mmss, photoUrl, recordingPath, releasePath } from '@/lib/cat
 import { photoOf } from '@/lib/photos';
 
 let a: Awaited<ReturnType<typeof getArtist>> = null;
-try { a = await getArtist(Astro.params.slug ?? ''); } catch (e) { console.error('artist failed:', (e as Error).message); }
+let failed = false;
+try { a = await getArtist(Astro.params.slug ?? ''); } catch (e) { failed = true; console.error('artist failed:', (e as Error).message); }
+if (failed) return Astro.rewrite('/unavailable');
 if (!a) return Astro.rewrite('/404');
 const ph = photoOf(a.mbid);
 const groups = (['Album', 'EP', 'Single'] as const).map((t) => ({ t, items: a!.releases.filter((r) => r.type === t) })).filter((g) => g.items.length);

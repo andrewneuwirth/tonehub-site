@@ -7,10 +7,10 @@ import Cover from '@/components/Cover.astro';
 import AppStoreBadge from '@/components/AppStoreBadge.astro';
 import Fretboard from '@/components/Fretboard.svelte';
 import { art, getSong, songPath } from '@/lib/apple';
-import { getBpm, getCredits, keyName, soloScales, tabLinks } from '@/lib/songdata';
+import { albumName, getBpm, getCredits, keyName, releaseDate, soloScales, tabLinks } from '@/lib/songdata';
 import { listsFor } from '@/lib/lists';
 import { photoOf } from '@/lib/photos';
-import { fretNotes, soloShapes } from '@/lib/theory';
+import { fretNotes, soloShapes, tuningShift } from '@/lib/theory';
 import OnYourRig from '@/components/rig/OnYourRig.svelte';
 import toneMatches from '@/data/tone-matches.json';
 import { estimateFor, rigFor, tuningFor } from '@/lib/research';
@@ -37,9 +37,8 @@ const hasCredits = !!credits && (credits.guitar.length > 0 || credits.other.leng
 // Listed in Google only with real content beyond Apple's basics: key/tempo or recording credits.
 const indexable = !!bpm || hasCredits;
 const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
-const solo = bpm?.key ? soloScales(bpm.key) : [];
-const first = bpm?.key ? soloShapes(bpm.key)[0] : null;
-const meta = [song.album, song.year, song.genres[0], mins].filter(Boolean);
+const album = albumName(song.album);
+const meta = [album, song.year, song.genres[0]].filter(Boolean);
 const match = (toneMatches as Record<string, { gain: number; bass: number; mid: number; treble: number; presence: number; cabTone?: number; cabResonance?: number; confidence?: string; guitar?: boolean }>)[song.id];
 const onRig = match?.guitar ? match : null;
 // Amp settings: the estimated parts (Riff / Solo / Clean); a song with only a measured tone shows that as one part.
@@ -47,9 +46,19 @@ const est = estimateFor(song)?.parts ?? null;
 const ampParts: PartSettings[] | null = est ?? (onRig ? [{ part: 'Recording', start: null, confidence: onRig.confidence ?? null, pickup: null, guitar: null, gain: onRig.gain, bass: onRig.bass, mid: onRig.mid,
   treble: onRig.treble, presence: onRig.presence, cabTone: onRig.cabTone ?? 5, cabResonance: onRig.cabResonance ?? 5, reverb: 0, delay: 0, delayMs: null, chorus: 0, wah: 0 }] : null);
 const tuning = tuningFor(song);
+const flat = (t: string) => t.replace(/\b([A-G])b\b/g, '$1♭');
+// In a tuning where every string moves the same amount (half step down, capo...), show the standard-tuning shapes a player
+// in that tuning fingers: D major shapes for a D♭ song in E♭ tuning. Other tunings (drop D, open G) keep standard shapes.
+const shift = tuning ? tuningShift(tuning.notes, tuning.capo) : 0;
+const tuningLabel = tuning ? flat(tuning.name === 'Other' && tuning.notes ? tuning.notes : tuning.name) : '';
+const shapeKey = bpm?.key ? { ...bpm.key, root: (bpm.key.root - (shift ?? 0) + 12) % 12 } : null;
+const concert = bpm?.key ? soloScales(bpm.key) : [];
+const solo = shapeKey ? soloScales(shapeKey).map((s, i) => ({ ...s, run: concert[i].run })) : [];
+const first = shapeKey ? soloShapes(shapeKey)[0] : null;
+// MusicBrainz sometimes dates a demo or single a year early; only show its date when it agrees with the song's year.
+const firstRelease = credits?.firstRelease && (!song.year || credits.firstRelease.startsWith(String(song.year))) ? releaseDate(credits.firstRelease) : null;
 const rig = rigFor(song)?.parts ?? null;
 const RIG_ROWS = [['player', 'Player'], ['guitar', 'Guitar'], ['pickup', 'Pickup'], ['amp', 'Amp'], ['cab', 'Cab'], ['studio', 'Studio']] as const;
-const flat = (t: string) => t.replace(/\b([A-G])b\b/g, '$1♭');
 const TOC = [
   ['play', 'Play it'], ...(ampParts ? [['rig', 'Amp settings']] : []), ...(rig ? [['original-rig', 'Original rig']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
   ...(hasCredits ? [['credits', 'On the recording']] : []), ['tones', 'Tones from players'], ...(more.length ? [['more', 'More songs']] : []),
@@ -59,31 +68,23 @@ const TOC = [
   <section class="song-hero">
     <div class="wrap">
       <div class="art">
-        <img src={art(song.artwork, 600)} alt={`${song.album} cover`} width="260" height="260" />
-        {song.preview && <audio controls preload="none" src={song.preview} aria-label="30-second preview"></audio>}
+        <img src={art(song.artwork, 600)} alt={`${album} cover`} width="260" height="260" />
+        {song.preview && <audio controls preload="metadata" src={song.preview} aria-label="30-second preview"></audio>}
       </div>
       <div class="hero-main">
         <p class="crumbs"><BackLink href={list ? `/songs/${list.slug}` : '/songs'} label={list ? list.title : 'Songs'} /></p>
         <h1>{song.name}</h1>
         <p class="by">{song.artist}</p>
         {meta.length > 0 && <p class="meta">{meta.map((m, i) => <>{i > 0 && <span class="sep" aria-hidden="true">·</span>}{m}</>)}</p>}
-        {bpm && (
-          <div class="chips">
-            {bpm.key && <a class="chip" href="#solo">Key <b>{keyName(bpm.key)}</b></a>}
-            {bpm.tempo && <span class="chip"><b>{bpm.tempo}</b> BPM</span>}
-            {bpm.beatsPerBar && <span class="chip"><b>{bpm.beatsPerBar}/4</b> time</span>}
-          </div>
-        )}
         <div class="actions">
           <a class="btn primary" href={`tonehub://song/apple/${song.id}`}>Open in ToneHub</a>
           <AppStoreBadge height={42} />
           <a class="btn" href={song.appleUrl} rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Apple Music</a>
-          <a class="btn" href="#tabs">Tabs</a>
         </div>
       </div>
       <aside class="side-card">
         <h2>Match this tone</h2>
-        <ul class="knob-list" aria-label="Settings it gives"><li>Gain</li><li>Bass</li><li>Mid</li><li>Treble</li><li>Presence</li><li>Cab</li></ul>
+        <p class="gives">Gain, bass, mid, treble, presence and cab settings from a clip of the song.</p>
         <a class="btn primary block-btn" href={`/match?song=${song.id}`}>Match from a clip</a>
         <p class="fine">Runs in your browser. Nothing is uploaded.</p>
       </aside>
@@ -157,6 +158,8 @@ const TOC = [
       {bpm?.key && first && (
         <section class="block" id="solo">
           <div class="block-head"><h2>What to solo with</h2><span>In {keyName(bpm.key)}</span></div>
+          {shift ? <p class="shift">Play these as {keyName(shapeKey!)} shapes in this song's tuning{tuning!.capo ? ' (frets counted from the capo)' : ''}; they sound in {keyName(bpm.key)}.</p>
+            : shift === null && <p class="shift">The fretboard is in standard tuning; this song is in {tuningLabel}.</p>}
           <ul class="solo-rows">
             {solo.map((s) => (
               <li>
@@ -178,7 +181,7 @@ const TOC = [
 
       {hasCredits && (
         <section class="block" id="credits">
-          <div class="block-head"><h2>On the recording</h2><span>{credits!.firstRelease && <>First released {credits!.firstRelease} · </>}Credits from <a href={credits!.recordingUrl} rel="noopener">MusicBrainz</a></span></div>
+          <div class="block-head"><h2>On the recording</h2><span>{firstRelease && <>First released {firstRelease} · </>}Credits from <a href={credits!.recordingUrl} rel="noopener">MusicBrainz</a></span></div>
           <div class="panel">
             {credits!.guitar.length > 0 && (
               <>
@@ -228,10 +231,17 @@ const TOC = [
 <script>import '@/lib/sound-buttons';</script>
 <style>
   .tuning { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin: 16px 0 0; }
-  .tuning span { font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .tuning span { font-size: 13px; font-weight: 800; color: var(--muted); }
   .tuning b { font: 800 17px var(--font-round); }
   .tuning a { font-size: 13px; color: var(--muted); }
   .tuning.rig { margin-top: 8px; }
+  /* Phone: label on its own line, then each name with its Source link, the same on every row. */
+  @media (max-width: 640px) {
+    .tuning.rig { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; }
+    .tuning.rig span { grid-column: 1 / -1; }
+  }
+  .gives { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+  .shift { margin: -4px 0 14px; color: var(--muted); font-size: 14px; }
   .rig-part { margin: 20px 0 0; }
   .rig-part:first-of-type { margin-top: 0; }
 </style>

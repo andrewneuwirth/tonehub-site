@@ -43,29 +43,56 @@ async function apple(title, artist, retry = true) {
 let lastMb = 0;
 async function mb(url) {
   const wait = lastMb + 1100 - Date.now(); if (wait > 0) await sleep(wait); lastMb = Date.now();
-  const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
-  if (r.status === 503) { await sleep(3000); return mb(url); }
+  const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } }).catch(() => null);
+  if (!r || r.status === 503 || r.status === 429) { await sleep(3000); return mb(url); }
   return r.ok ? r.json() : null;
 }
 
-async function cover(isrc) {
-  if (!isrc) return null;
-  const j = await mb(`https://musicbrainz.org/ws/2/recording?query=isrc:${isrc}&fmt=json&limit=10`);
+// "Iron Man (2012 Remaster)", "Ride the Lightning (Remastered) [2016 Remastered Version]", "Layla - 40th Anniversary Version" -> the plain name.
+const VER = /remaster|version|deluxe|edition|\bedit\b|anniversary|expanded|mono|stereo|bonus/i;
+const plainName = (s) => s.replace(/\s*[([][^()[\]]*[)\]]/g, (m) => (VER.test(m) ? '' : m)).replace(/\s+-\s+[^-]*$/, (m) => (VER.test(m) ? '' : m)).trim();
+
+// The original album: MusicBrainz release groups for the ISRC (and, when those give no studio album, for the title and
+// artist): the earliest plain studio album not more than a year after the song's first album, single or Apple date (a hit single
+// later put on an album, or a mis-tagged ISRC, shows as Single). Cover from CAA, that album's first.
+const ymd = (r) => r.date || '9999';
+const COMPILATION = /complete|collection|greatest|best of|hits|anthology|essential|box set|\d{4}\s*[-–]\s*\d{4}|soundtrack|motion picture|pop hits/i;
+async function original(isrc, title, artist, appleYear, appleAlbum) {
   const groups = [];
-  for (const rec of j?.recordings ?? []) for (const rel of rec.releases ?? []) {
-    const rg = rel['release-group'];
-    if (rg?.id && !groups.find((g) => g.id === rg.id)) groups.push({ id: rg.id, album: rg['primary-type'] === 'Album' && !(rg['secondary-types'] ?? []).length, date: rel.date ?? '9999' });
+  const add = (j, sameSong) => { for (const rec of j?.recordings ?? []) if (sameSong(rec)) for (const rel of rec.releases ?? []) {
+    const rg = rel['release-group'], g = groups.find((x) => x.id === rg?.id);
+    if (g) { if (ymd(rel) < g.date) g.date = ymd(rel); }
+    else if (rg?.id) groups.push({ id: rg.id, title: rg.title.replace(/^\[(.*)\]$/, '$1'), type: rg['primary-type'], album: rg['primary-type'] === 'Album' && !(rg['secondary-types'] ?? []).length, date: ymd(rel) });
+  } };
+  let early = [];
+  const choose = () => {
+    groups.sort((x, y) => x.date.localeCompare(y.date));
+    const own = groups.filter((g) => g.album || g.type === 'Single');
+    const first = Math.min(Number(own[0]?.date.slice(0, 4)) || 9999, appleYear || 9999);
+    early = own.filter((g) => Number(g.date.slice(0, 4)) <= first + 1);
+    return early.find((g) => g.album) ?? early[0];
+  };
+  if (isrc) add(await mb(`https://musicbrainz.org/ws/2/recording?query=isrc:${isrc}&fmt=json&limit=10`), () => true);
+  let pick = choose();
+  if (!pick?.album) {
+    const q = `recording:"${title.replace(/"/g, '')}" AND artist:"${artist.replace(/"/g, '')}" AND status:official`;
+    add(await mb(`https://musicbrainz.org/ws/2/recording?query=${encodeURIComponent(q)}&fmt=json&limit=25`), (r) => r.score >= 90 && norm(plainName(r.title)) === norm(title));
+    pick = choose();
   }
-  groups.sort((a, b) => (b.album - a.album) || a.date.localeCompare(b.date));
-  for (const g of groups.slice(0, 4)) {
+  // No album near the song's date: keep Apple's album, unless that is a compilation and MusicBrainz knows a studio album.
+  const shown = pick ?? ((COMPILATION.test(appleAlbum) && groups.find((g) => g.album)) || groups.find((g) => g.album && norm(g.title) === norm(plainName(appleAlbum))));
+  let cover = null;
+  // Covers only from the album shown or around the song's release: a later album that re-records it (Whoosh!) is not its cover.
+  for (const g of [shown, ...early.filter((x) => x !== shown)].filter(Boolean).slice(0, 4)) {
     const r = await fetch(`https://coverartarchive.org/release-group/${g.id}/front-250`, { method: 'HEAD', redirect: 'manual' });
-    if (r.status >= 200 && r.status < 400) return `https://coverartarchive.org/release-group/${g.id}/front-250`;
+    if (r.status >= 200 && r.status < 400) { cover = `https://coverartarchive.org/release-group/${g.id}/front-250`; break; }
   }
-  return null;
+  return { cover, album: shown ? (shown.album ? shown.title : 'Single') : plainName(appleAlbum), year: pick && pick.date !== '9999' ? Number(pick.date.slice(0, 4)) : null };
 }
 
 let prev = {};
-try { for (const l of JSON.parse(readFileSync('src/data/lists.json', 'utf8'))) for (const x of l.songs) if (x.q && x.cover) prev[x.q] = x; } catch {}
+// Songs already resolved by an earlier run are kept (delete one from lists.json to redo it); `orig` marks the original-album pass.
+try { for (const l of JSON.parse(readFileSync('src/data/lists.json', 'utf8'))) for (const x of l.songs) if (x.q && x.orig) prev[x.q] = x; } catch {}
 const out = [];
 for (const [slug, [title, songs]] of Object.entries(LISTS)) {
   const list = { slug, title, songs: [] };
@@ -75,9 +102,13 @@ for (const [slug, [title, songs]] of Object.entries(LISTS)) {
     const s = await apple(t, a).catch((e) => { console.log('  apple error', line, e.message); return null; });
     if (!s) { console.log('  no Apple match:', line); continue; }
     const at = s.attributes;
-    const c = await cover(at.isrc).catch(() => null);
-    list.songs.push({ q: line, id: s.id, name: at.name, artist: at.artistName, album: at.albumName, year: at.releaseDate ? Number(at.releaseDate.slice(0, 4)) : null, isrc: at.isrc ?? null, cover: c });
-    console.log(`${slug}: ${at.name} – ${at.artistName} (${at.albumName}) ${c ? 'cover' : 'NO COVER'}`);
+    const o = await original(at.isrc, t, a, at.releaseDate ? Number(at.releaseDate.slice(0, 4)) : null, at.albumName).catch((e) => { console.log('  musicbrainz error', line, e.message); return null; });
+    const appleYear = at.releaseDate ? Number(at.releaseDate.slice(0, 4)) : null;
+    // A remaster's ISRC only sits on its reissue (2021 for a 1991 album); Apple's date is often the original one.
+    const year = [o?.year, appleYear].filter(Boolean).sort()[0] ?? null;
+    const song = { q: line, id: s.id, name: plainName(at.name), artist: at.artistName, album: o?.album ?? plainName(at.albumName), year, isrc: at.isrc ?? null, cover: o?.cover ?? null, orig: true };
+    list.songs.push(song);
+    console.log(`${slug}: ${song.name} – ${song.artist} (${song.album}, ${year}) ${song.cover ? 'cover' : 'NO COVER'}${o?.year ? '' : ' [no MusicBrainz date]'}`);
   }
   out.push(list);
   writeFileSync('src/data/lists.json', JSON.stringify(out, null, 1) + '\n');

@@ -49,7 +49,8 @@
   const isFirst = $derived(chosen.length === 1 && chosen[0] === options[0]);
   const text = $derived(multiple ? (chosen.length ? chosen.map((o) => o.label).join(', ') : placeholder) : (chosen[0]?.label ?? placeholder));
   const inlineText = $derived(current ?? (isFirst || !chosen.length ? '' : text));
-  const set = $derived(showLabel === 'inline' ? !!inlineText : chosen.length > 0 && !isFirst);
+  // Accent outline only on filters (inline label), where the first option is the default; tool pickers start on any value.
+  const set = $derived(showLabel === 'inline' && !!inlineText);
 
   let mounted = $state(false);
   let open = $state(false);

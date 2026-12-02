@@ -6,28 +6,37 @@ import Art from '@/components/Art.astro';
 import { art, searchSongs, songPath } from '@/lib/apple';
 import { artistPath, mmss, notShown, photoUrl, recordingPath, releasePath, searchCatalog } from '@/lib/catalog';
 import { photoOf } from '@/lib/photos';
+import { albumName, normArtist } from '@/lib/songdata';
 
 const q = (Astro.url.searchParams.get('q') ?? '').trim();
+const CAP = 12, APPLE_CAP = 25;
 const [cat, appleAll] = q.length >= 2
   ? await Promise.all([
-      searchCatalog(q, 12).catch((e: Error) => { console.error('catalog search failed:', e.message); return null; }),
-      searchSongs(q).catch((e: Error) => { console.error('search failed:', e.message); return null; }),
+      searchCatalog(q, CAP).catch((e: Error) => { console.error('catalog search failed:', e.message); return null; }),
+      searchSongs(q, APPLE_CAP).catch((e: Error) => { console.error('search failed:', e.message); return null; }),
     ])
   : [null, []];
 const artists = cat?.artists ?? [];
 const albums = cat?.releases ?? [];
-const ours = cat?.songs ?? [];
-const songs = appleAll && notShown(appleAll, ours);
+// A query that is an artist's name ("metallica") leads with that artist's songs: Apple's (ranked by popularity) above the
+// catalog's, whose title matches by other bands go last.
+const exact = artists.find((a) => normArtist(a.name) === normArtist(q));
+const theirs = (a = '') => !!exact && normArtist(a) === normArtist(exact.name);
+const first = <T,>(xs: T[], by: (x: T) => boolean) => [...xs.filter(by), ...xs.filter((x) => !by(x))];
+const ours = first(cat?.songs ?? [], (s) => theirs(s.artist));
+const songs = appleAll && first(notShown(appleAll, ours), (s) => theirs(s.artist));
+const order = exact ? ['apple', 'ours'] : ['ours', 'apple'];
 const failed = appleAll === null && cat === null;
 const none = !failed && q.length >= 2 && !artists.length && !albums.length && !ours.length && !songs?.length;
-const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? '' : 's'}`;
+// At the cap a count is only a floor: "12+ albums".
+const plural = (n: number, w: string, cap = Infinity) => `${n}${n >= cap ? '+' : ''} ${w}${n === 1 ? '' : 's'}`;
 const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
 ---
 <Base title={q ? `${q}: guitar tones · ToneHub` : 'Search · ToneHub'} description="Find any guitar artist, album or song: key, tempo, tabs and tones." noindex>
   <div class="wrap">
     <header class="page-head">
       <h1>{q ? `“${q}”` : 'Search'}</h1>
-      <p>{failed ? "Search isn't working right now. Try again in a minute." : none ? 'Nothing found. Try the artist’s name too.' : q ? [artists.length && plural(artists.length, 'artist'), albums.length && plural(albums.length, 'album'), (ours.length + (songs?.length ?? 0)) > 0 && plural(ours.length + (songs?.length ?? 0), 'song')].filter(Boolean).join(' · ') : 'Every guitar artist and album, and every song on Apple Music.'}</p>
+      <p>{failed ? "Search isn't working right now. Try again in a minute." : none ? 'Nothing found. Try the artist’s name too.' : q ? [artists.length && plural(artists.length, 'artist', CAP), albums.length && plural(albums.length, 'album', CAP), (ours.length + (songs?.length ?? 0)) > 0 && plural(ours.length + (songs?.length ?? 0), 'song', ours.length >= CAP || (appleAll?.length ?? 0) >= APPLE_CAP ? 0 : Infinity)].filter(Boolean).join(' · ') : 'Every guitar artist and album, and every song on Apple Music.'}</p>
     </header>
 
     {artists.length > 0 && (
@@ -61,9 +70,9 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
       </section>
     )}
 
-    {ours.length > 0 && (
+    {order.filter((k) => (k === 'ours' ? ours.length : songs?.length)).map((k, i) => k === 'ours' ? (
       <section class="section">
-        <div class="section-head"><h2>Songs</h2></div>
+        <div class="section-head"><h2>{i ? 'More songs' : 'Songs'}</h2></div>
         <ul class="rows norank">
           {ours.map((s) => (
             <li>
@@ -76,23 +85,21 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
           ))}
         </ul>
       </section>
-    )}
-
-    {songs && songs.length > 0 && (
+    ) : (
       <section class="section">
-        <div class="section-head"><h2>{ours.length ? 'More songs' : 'Songs'}</h2><span class="muted">From Apple Music</span></div>
+        <div class="section-head"><h2>{i ? 'More songs' : 'Songs'}</h2><span class="muted">From Apple Music</span></div>
         <ul class="rows norank">
-          {songs.map((s) => (
+          {(songs ?? []).map((s) => (
             <li>
               <a class="row" href={songPath(s)}>
                 <img class="cover" src={art(s.artwork, 128)} alt="" width="64" height="64" loading="lazy" />
-                <span style="min-width:0"><span class="t">{s.name}</span><span class="s">{s.artist} · {s.album}{s.year ? ` · ${s.year}` : ''}</span></span>
-                <span class="end">Apple Music</span>
+                <span style="min-width:0"><span class="t">{albumName(s.name)}</span><span class="s">{s.artist} · {albumName(s.album)}{s.year ? ` · ${s.year}` : ''}</span></span>
+                <span class="end">{mmss(s.durationMs)}</span>
               </a>
             </li>
           ))}
         </ul>
       </section>
-    )}
+    ))}
   </div>
 </Base>

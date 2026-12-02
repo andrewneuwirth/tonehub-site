@@ -71,8 +71,9 @@ const withSongs = AMPS.filter((a) => songCount(a.slug) > 0).length;
   @media (prefers-reduced-motion: reduce) { .amp-card { transition: none; } .amp-card:hover { transform: none; } }
   .face { padding: 10px 14px 4px; background: var(--surface2); }
   .txt { display: grid; gap: 2px; padding: 14px 16px 16px; }
-  .txt small { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .txt small { font-size: 13px; font-weight: 700; color: var(--muted); }
   .txt b { font: 800 17px/1.25 var(--font-round); }
   .meta { font-size: 13px; color: var(--muted); }
   .empty-li { grid-column: 1 / -1; }
+  @media (max-width: 640px) { .amp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .txt { padding: 10px 12px 12px; } .txt b { font-size: 15px; } }
 </style>

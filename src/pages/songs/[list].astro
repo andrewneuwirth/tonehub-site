@@ -24,8 +24,7 @@ if (!list) return Astro.rewrite('/404');
           <a class="row" href={songPath(s)}>
             <span class="rank">{i + 1}</span>
             <Cover src={s.cover} label={s.album} px={64} />
-            <span style="min-width:0"><span class="t">{s.name}</span><span class="s">{s.artist}</span></span>
-            <span class="end">{s.album}{s.year ? ` · ${s.year}` : ''}</span>
+            <span style="min-width:0"><span class="t">{s.name}</span><span class="s">{s.artist} · {s.album}{s.year ? ` · ${s.year}` : ''}</span></span>
           </a>
         </li>
       ))}

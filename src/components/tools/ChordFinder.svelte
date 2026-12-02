@@ -12,18 +12,21 @@
 
   let root = $state(0);
   let quality = $state<QualityId>('major');
-  let keyRoot = $state(7);
+  let keyRoot = $state(0); // the chord's default root, C
   let keyMinor = $state(false);
   let playing = $state<string | null>(null);
   let timer: ReturnType<typeof setTimeout> | undefined;
 
   const SHOWN = 8;
-  const shapes = $derived(guitarShapes(root, quality).slice(0, SHOWN));
+  // Open-position shapes (an open string, nothing above the 4th fret) ahead of barres; the sort keeps the order otherwise.
+  const isOpen = (s: { frets: (number | null)[] }) => s.frets.includes(0) && s.frets.every((f) => f === null || f <= 4);
+  const ranked = (r: number, q: QualityId) => guitarShapes(r, q).sort((a, b) => Number(isOpen(b)) - Number(isOpen(a)));
+  const shapes = $derived(ranked(root, quality).slice(0, SHOWN));
   const tones = $derived(chordTones(root, quality).map(noteName));
   const key = $derived({ root: keyRoot, minor: keyMinor });
   const triads = $derived([0, 1, 2, 3, 4, 5, 6].map((d) => {
     const c = diatonicChord(key, d);
-    return { ...c, degree: d, name: noteInKey(key, c.root) + suffixText(c.quality), shape: guitarShapes(c.root, c.quality)[0] };
+    return { ...c, degree: d, name: noteInKey(key, c.root) + suffixText(c.quality), shape: ranked(c.root, c.quality)[0] };
   }));
 
   function play(id: string, midis: number[]) {
@@ -102,7 +105,7 @@
   .count { margin-left: auto; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .tchip { height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--divider); background: var(--surface); color: var(--text); font: 700 14px var(--font); cursor: pointer; }
-  .tchip[aria-pressed='true'] { background: var(--text); color: var(--surface); border-color: transparent; }
+  .tchip[aria-pressed='true'] { background: var(--fill); color: var(--on-primary); border-color: transparent; }
   .head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
   .head h2 { margin: 0; font-size: clamp(40px, 5vw, 64px); }
   .shapes { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 18px 0 12px; }

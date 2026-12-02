@@ -18,12 +18,12 @@ const ampOptions = [
     .map((a) => ({ value: a.slug, label: `${a.brand} ${a.model}`, group: a.brand })),
 ];
 ---
-<Base title={song ? `Match the tone of ${song.name} · ToneHub` : 'Match a tone · ToneHub'} description="Upload a clip of a song and get amp settings for its guitar tone. Runs on your device; nothing is uploaded." noindex={!!id}>
+<Base title={song ? `Match the tone of ${song.name} · ToneHub` : 'Match a tone · ToneHub'} description="Upload a clip of a song and get amp settings for its guitar tone. Runs on your device; nothing is uploaded." noindex={!!id} back={song ? undefined : { href: '/tools', label: 'Practice tools' }}>
   <div class="wrap">
-    <header class="page-head">
+    <header class="page-head" style={song ? undefined : 'padding-top:16px'}>
       {song && <p class="crumbs" style="margin:0 0 8px"><BackLink href={songPath(song)} label={song.name} /></p>}
       <h1>{song ? `Match the tone of ${song.name}` : 'Match a tone'}</h1>
-      <p>Drop in a clip of a song and get amp settings for its guitar tone. It runs on your device. Nothing is uploaded.</p>
+      <p>Drop in a clip of a song to get amp settings for its guitar tone.</p>
     </header>
     <div style="margin:28px 0 56px"><Matcher client:load songId={song?.id ?? null} songName={song?.name ?? null} artist={song?.artist ?? null} {ampOptions} /></div>
   </div>

@@ -1,6 +1,6 @@
 -- Load data/out/*.tsv into the part-2 catalog tables (schema.sql). Run from catalog/ after part 1 is loaded:
 --   psql "$DB_URL" -v ON_ERROR_STOP=1 -f load.sql
--- Never touches catalog.artists rows; on catalog.release_groups it only sets release_mbid. Every recording's
+-- Never touches catalog.artists rows; on catalog.release_groups it only sets release_mbid, official and secondary_types. Every recording's
 -- release group must already be in catalog.release_groups (the foreign keys check it).
 -- One transaction: all or nothing. Replaces every part-2 row (TRUNCATE), so a rerun with the same files gives the same tables.
 \set ON_ERROR_STOP 1
@@ -9,10 +9,11 @@ set maintenance_work_mem = '256MB';  -- Guitars has ~1 GB RAM; 1GB here could st
 begin;
 truncate catalog.credits, catalog.recording_isrcs, catalog.recording_release_groups, catalog.recordings, catalog.release_credits;
 
-create temp table rg_stage (mbid uuid, title text, type text, first_release text, artist_credit text, artist_mbid uuid, release_mbid uuid) on commit drop;
+create temp table rg_stage (mbid uuid, title text, type text, first_release text, artist_credit text, artist_mbid uuid, release_mbid uuid,
+  official boolean, secondary_types text[]) on commit drop;
 \copy rg_stage from 'data/out/release_groups.tsv'
-update catalog.release_groups g set release_mbid = s.release_mbid from rg_stage s
-  where g.mbid = s.mbid and g.release_mbid is distinct from s.release_mbid;
+update catalog.release_groups g set release_mbid = s.release_mbid, official = s.official, secondary_types = s.secondary_types from rg_stage s
+  where g.mbid = s.mbid and (g.release_mbid, g.official, g.secondary_types) is distinct from (s.release_mbid, s.official, s.secondary_types);
 
 create temp table tracks_stage (mbid uuid, title text, length_ms integer, isrcs text, rg uuid, rel uuid, disc smallint, position smallint,
   artist_credit text, artist_mbid uuid) on commit drop;

@@ -13,6 +13,7 @@
 //   https://www.boss.info/us/products/katana_artist_gen_3/downloads/?lang=en-US      BOSS Tone Studio for Windows and macOS
 // Roland support pages blocked direct fetching; read through the search tool on those exact URLs. Not verified: library size.
 import Compare from '@/components/Compare.astro';
+import { AMPS } from '@/lib/amp/gear';
 export const prerender = true;
 ---
 <Compare
@@ -26,7 +27,7 @@ export const prerender = true;
     head: ['', 'ToneHub', 'BOSS Tone Exchange'],
     rows: [
       ['What you get', 'Amp settings measured from the recording; in the app, also guitar, pickup position and suggested pedals', 'Complete patches (Livesets) made by players and BOSS curators'],
-      ['Gear', 'Settings for <a href="/amps">319 amps and modelers</a>, any brand', 'Supported BOSS units: Katana amps, GT, GX, ME, SY, VG and WAZA-AIR models'],
+      ['Gear', `Settings for <a href="/amps">${AMPS.length} amps and modelers</a>, any brand`, 'Supported BOSS units: Katana amps, GT, GX, ME, SY, VG and WAZA-AIR models'],
       ['Song coverage', 'Any song you have a clip of', 'Songs and artists someone has made a Liveset for'],
       ['Effects', 'Suggested pedals in the app; you set them yourself', 'Included in the patch'],
       ['Price', 'Free, no ads', 'Free'],

@@ -12,20 +12,21 @@
 // fender.com/tone and Fender support pages blocked direct fetching; read through the search tool on those exact URLs.
 // Not verified, left out: whether an account is required, song-named presets, browsing without an amp.
 import Compare from '@/components/Compare.astro';
+import { AMPS } from '@/lib/amp/gear';
 export const prerender = true;
 ---
 <Compare
   title="ToneHub vs Fender Tone: song tones for your amp · ToneHub"
   description="Fender Tone is Fender's free app for editing and downloading presets on Mustang and Rumble amps. ToneHub measures amp settings from a song's audio for any amp."
   h1="ToneHub vs Fender Tone"
-  answer="Fender Tone is Fender’s free iOS and Android app for Mustang GT, GTX, LTX, Micro Plus and Rumble Stage and Studio amps: it edits presets wirelessly, backs them up, and downloads presets from Fender, artists and the community. It needs one of those amps. ToneHub measures amp and cab settings from a clip of a song’s audio and maps them onto the knobs of any of 319 amps and modelers, free in the browser. With a supported Mustang, Fender Tone is the direct way to load a full preset; ToneHub covers other amps and songs no one has made a preset for."
+  answer={`Fender Tone is Fender’s free iOS and Android app for Mustang GT, GTX, LTX, Micro Plus and Rumble Stage and Studio amps: it edits presets wirelessly, backs them up, and downloads presets from Fender, artists and the community. It needs one of those amps. ToneHub measures amp and cab settings from a clip of a song’s audio and maps them onto the knobs of any of ${AMPS.length} amps and modelers, free in the browser. With a supported Mustang, Fender Tone is the direct way to load a full preset; ToneHub covers other amps and songs no one has made a preset for.`}
   updated="2026-12-02" checked="2026-12-02"
   table={{
     caption: 'ToneHub compared with Fender Tone',
     head: ['', 'ToneHub', 'Fender Tone'],
     rows: [
       ['What you get', 'Amp settings measured from the recording; in the app, also guitar, pickup position and suggested pedals', 'Presets from Fender, artists and the community; full preset editing'],
-      ['Gear', 'Settings for <a href="/amps">319 amps and modelers</a>, any brand', 'Mustang Micro Plus, LTX, GTX, GT, Rumble Stage, Rumble Studio (Mustang LT uses the desktop app)'],
+      ['Gear', `Settings for <a href="/amps">${AMPS.length} amps and modelers</a>, any brand`, 'Mustang Micro Plus, LTX, GTX, GT, Rumble Stage, Rumble Studio (Mustang LT uses the desktop app)'],
       ['Needs an amp to use', 'No; it’s a reference you dial in yourself', 'Yes, a compatible Fender amp'],
       ['Loads onto the amp', 'No', 'Yes, wirelessly'],
       ['Price', 'Free, no ads', 'Free'],

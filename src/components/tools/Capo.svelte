@@ -5,7 +5,8 @@
   import { onMount } from 'svelte';
   import { playNote, strumNow } from '@/lib/audio/engine';
   import { CAPO_FRETS, STANDARD_TUNING, TUNING_GROUPS, capoed, findTuning, stringName, stringPitchClass } from '@/lib/practice/tuning';
-  import { chordName, guitarShapes, type QualityId } from '@/lib/practice/chords';
+  import { chordName, guitarShapes, rootSpelling, suffixText, type QualityId } from '@/lib/practice/chords';
+  import { noteName, spell } from '@/lib/theory';
   import { load, save } from '@/lib/practice/local';
   import Select from '@/components/ui/Select.svelte';
 
@@ -23,6 +24,10 @@
     { root: 9, quality: 'minor' }, { root: 4, quality: 'minor' }, { root: 2, quality: 'minor' },
   ];
   const isStandard = $derived(open.id === 'standard');
+  // The sounding chord spelled like the capoed strings: the shape's root moved by the same letters as the low string (capo 1: D♭, not C♯).
+  const L = 'CDEFGAB';
+  const shift = $derived(L.indexOf(stringName(sounding, 0)[0]) - L.indexOf(stringName(open, 0)[0]));
+  const sounds = (r: number, q: QualityId) => noteName(spell(rootSpelling(r, q).letter + shift, r + fret)) + suffixText(q);
   /** The open shape's frets with the capo's fret added (open strings sound at the capo). */
   function capoShape(root: number, q: QualityId) {
     const s = guitarShapes(root, q)[0];
@@ -104,8 +109,8 @@
           <li>
             <span>Play <b>{chordName(s.root, s.quality)}</b> shape</span>
             <span class="arrow" aria-hidden="true">→</span>
-            <span>sounds <b>{chordName(s.root + fret, s.quality)}</b></span>
-            <button type="button" class="playbtn" aria-label={`Play ${chordName(s.root + fret, s.quality)}`} onclick={() => strumNow(capoShape(s.root, s.quality))}>
+            <span>sounds <b>{sounds(s.root, s.quality)}</b></span>
+            <button type="button" class="playbtn" aria-label={`Play ${sounds(s.root, s.quality)}`} onclick={() => strumNow(capoShape(s.root, s.quality))}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" /></svg></button>
           </li>
         {/each}

@@ -5,6 +5,7 @@ import Art from '@/components/Art.astro';
 import Select from '@/components/ui/Select.svelte';
 import { artistPath, listArtists, listGenres, photoUrl } from '@/lib/catalog';
 import { photoOf } from '@/lib/photos';
+import { GUITAR_ACTS } from '@/lib/guitar-acts';
 
 const PER = 60;
 const genre = Astro.url.searchParams.get('genre') || null;
@@ -25,6 +26,13 @@ const link = (o: { genre?: string | null; page?: number }) => {
 };
 const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
 const pages = Math.ceil(data.total / PER);
+// The unfiltered first page leads with guitar-led acts (as the home row does); the rest keep the catalog's fame order.
+if (page === 1 && !genre && !q) data.items = [...data.items.filter((a) => GUITAR_ACTS.has(a.name)), ...data.items.filter((a) => !GUITAR_ACTS.has(a.name))];
+// Main genre: tags come alphabetical ("Christian rock" first for Bob Dylan), so take the first of these the artist has,
+// most specific first; otherwise the first tag that isn't plain "rock music".
+const MAIN = ['grunge', 'thrash metal', 'glam rock', 'progressive rock', 'punk rock', 'alternative rock', 'heavy metal music', 'psychedelic rock',
+  'blues rock', 'folk rock', 'indie rock', 'hard rock', 'rock and roll', 'pop rock', 'blues'];
+const mainGenre = (gs: string[]) => (genre && gs.includes(genre) ? genre : MAIN.find((g) => gs.includes(g)) ?? gs.find((g) => g !== 'rock music') ?? gs[0]);
 ---
 <Base title={genre ? `${genre[0].toUpperCase() + genre.slice(1)} artists · ToneHub` : 'Artists · ToneHub'} description="Every guitar artist: their albums, songs, keys and tones." noindex={!!q || page > 1}>
   <div class="wrap">
@@ -46,7 +54,7 @@ const pages = Math.ceil(data.total / PER);
         return (
           <li><a href={artistPath(a)}>
             {ph ? <Art src={photoUrl(a.mbid, 512)} alt="" label={initials(a.name)} px={180} round /> : <span class="cover-ph round">{initials(a.name)}</span>}
-            <b>{a.name}</b><span>{a.album_count} releases{a.genres[0] ? ` · ${a.genres[0].replace(/ music$/, '')}` : ''}</span>
+            <b>{a.name}</b><span>{a.album_count} releases{a.genres.length ? ` · ${mainGenre(a.genres).replace(/ music$/, '')}` : ''}</span>
           </a></li>
         );
       })}

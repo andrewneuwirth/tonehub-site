@@ -143,7 +143,9 @@ async function main() {
 
   // ---------- original rigs ----------
   const rigs = {};
-  const val = (v) => (v?.name && v.url ? { name: v.name, url: v.url } : null);
+  // "Marshall (model unspecified)" reads as "Marshall".
+  const unsaid = /\s*\([^)]*\b(unspecified|unknown|unconfirmed|not specified)\b[^)]*\)/gi;
+  const val = (v) => (v?.name && v.url ? { name: v.name.replace(unsaid, '').trim(), url: v.url } : null);
   for (const r of jsonl('research/verified/rigs.jsonl')) {
     if (r.found === false || !r.part) continue;
     const s = await resolve(r);

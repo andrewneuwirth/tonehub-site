@@ -5,7 +5,8 @@
   // only a measured tone gets one "Recording" part. Runs in the browser from the saved rig.
   import { onDestroy, onMount } from 'svelte';
   import { dialValue, guitarLine, hint, isOpen, matchedAmp, matchedPedals, pedalSummary, valueText, type KnobSetting, type ToneSettings } from '@/lib/amp/rig';
-  import { hasRig, loadRig, type Rig } from '@/lib/amp/rigstore';
+  import { hasRig, loadRig, saveRig, type Rig } from '@/lib/amp/rigstore';
+  import Select from '@/components/ui/Select.svelte';
   import { effectsList, mainPart, partTabs, pickupText, songEffects, type PartSettings } from '@/lib/amp/estimates';
   import type { ToneBlock, ToneMatch } from '@/lib/amp/translator';
 
@@ -37,6 +38,17 @@
     loading = false;
   }
   const onChange = () => void refresh();
+  // "Show on your amp": pick the amp (and guitar) right here; saving fires rig-change, so this card redraws on it.
+  type Pick = { amps: { slug: string; brand: string; model: string }[]; guitars: { id: string; brand: string; model: string }[] };
+  let picking = $state(false);
+  let pickList = $state<Pick | null>(null);
+  async function openPicker() {
+    picking = true;
+    if (!pickList) { try { pickList = await (await fetch('/rig/gear.json')).json(); } catch { failed = true; } }
+  }
+  const pickRig = (r: Partial<Rig>) => saveRig({ ...(loadRig() ?? { amp: null, guitar: null, pedals: [] }), ...r });
+  const ampChoices = $derived(pickList ? [{ value: '', label: 'Pick your amp' }, ...pickList.amps.map((a) => ({ value: a.slug, label: `${a.brand} ${a.model}` }))] : []);
+  const guitarChoices = $derived(pickList ? [{ value: '', label: 'No guitar' }, ...pickList.guitars.map((g) => ({ value: g.id, label: `${g.brand} ${g.model}` }))] : []);
   onMount(() => { void refresh(); addEventListener('rig-change', onChange); addEventListener('storage', onChange); });
   onDestroy(() => { if (typeof window !== 'undefined') { removeEventListener('rig-change', onChange); removeEventListener('storage', onChange); } });
 
@@ -96,11 +108,21 @@
           {#if amp && result}{amp.brand} {amp.model}{#if result.channel}<span class="ch">{result.channel}</span>{/if}{:else}ToneHub reference amp{/if}
         </h3>
         {#if rig && hasRig(rig)}
-          <span class="yours">Your rig: <b>{rigName}</b> <a href="/rig">Change</a></span>
-        {:else if rig}
-          <a class="yours" href="/rig">Show on your amp</a>
+          <span class="yours">Your rig: <b>{rigName}</b> <button type="button" class="linkish" onclick={openPicker}>Change</button></span>
+        {:else if rig && !picking}
+          <button type="button" class="yours linkish" onclick={openPicker}>Show on your amp</button>
         {/if}
       </div>
+      {#if picking}
+        <div class="picker">
+          {#if !pickList}<p class="wait"><span class="hs-dot" aria-hidden="true"></span>Loading the amp list…</p>
+          {:else}
+            <Select label="Your amp" options={ampChoices} value={rig?.amp ?? ''} searchable block onchange={(v) => pickRig({ amp: String(v) || null })} />
+            <Select label="Your guitar" options={guitarChoices} value={rig?.guitar ?? ''} searchable block onchange={(v) => pickRig({ guitar: String(v) || null })} />
+            <p class="small muted">Saved on this device, used on every song. <a href="/rig">Add pedals</a> · <button type="button" class="linkish" onclick={() => (picking = false)}>Done</button></p>
+          {/if}
+        </div>
+      {/if}
       {#if loading}<p class="wait"><span class="hs-dot" aria-hidden="true"></span>Loading your {rig?.amp ? 'amp' : 'gear'}…</p>{/if}
       {#if failed}<p class="small muted">Couldn't load your gear. Try again in a minute.</p>{/if}
       <ul class="knobs">{#each tone as k (k.name)}{@render knob(k)}{/each}</ul>
@@ -138,7 +160,7 @@
     <p class="measured"><b>Measured from the recording's preview</b>{measuredLine}</p>
   {/if}
   <p class="src">
-    {#if estimated}Estimated settings{part.confidence ? ` · ${part.confidence} confidence` : ''}.{:else}Measured from the recording's preview{measured?.confidence === 'low' ? ' · mixed parts in the preview' : ''}.{/if}
+    {#if estimated}{part.confidence === 'low' ? 'A rough starting point.' : 'Estimated settings.'}{:else}Measured from the recording's preview{measured?.confidence === 'low' ? ' · mixed parts in the preview' : ''}.{/if}
     <a href="/match">Fine-tune with Match a tone</a>
   </p>
 </div>
@@ -156,9 +178,9 @@
   .head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 14px; flex-wrap: wrap; margin: 0 0 14px; }
   .head h3 { margin: 0; font-size: 19px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
   .yours { font-size: 14px; color: var(--muted); }
-  a.yours, .yours a { font-weight: 700; }
+  a.yours, .yours a, button.yours, .yours button { font-weight: 700; }
   .wait { display: flex; align-items: center; gap: 8px; margin: -4px 0 12px; font-size: 13px; color: var(--muted); }
-  .ch { font: 700 12px var(--font); text-transform: uppercase; letter-spacing: .05em; padding: 3px 8px; border-radius: 999px; background: var(--surface2); color: var(--muted); }
+  .ch { font: 700 12px var(--font); padding: 3px 8px; border-radius: 999px; background: var(--surface2); color: var(--muted); }
   .knobs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 12px 8px; }
   .knobs li { display: grid; justify-items: center; gap: 2px; text-align: center; min-width: 0; }
   .knobs b { font: 900 20px var(--font-round); }
@@ -174,17 +196,21 @@
   .dial.open::after { display: none; }
   .muted .dial { opacity: .55; }
   .fit { margin: 12px 0 0; font-size: 13px; font-weight: 700; color: var(--muted); }
-  .sub { margin: 16px 0 10px; font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .sub { margin: 16px 0 10px; font-size: 13px; font-weight: 800; color: var(--muted); }
   .kv { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 10px; align-items: baseline; margin: 10px 0 0; }
   .knobs + .kv, .fit + .kv { margin-top: 18px; }
-  .kv span { font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .kv span { font-size: 13px; font-weight: 800; color: var(--muted); }
   .pscroll { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 260px); gap: 10px; overflow-x: auto; overflow-y: hidden; padding-bottom: 6px; scrollbar-width: thin; }
   .pedal { padding: 12px 14px; border-radius: 16px; border: 1px solid var(--divider); background: var(--surface); }
   .pedal.on { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary) inset; }
   .pn { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 10px; }
-  .pn span { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; }
+  .pn span { font-size: 12px; font-weight: 800; color: var(--muted); }
   .pedal.on .pn span { color: var(--primary); }
   .measured { margin: 0; font-size: 14px; display: grid; gap: 2px; }
   .measured b { font-size: 13px; color: var(--muted); }
   .src { margin: 0; font-size: 13px; color: var(--muted); }
+  .linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--accent, inherit); text-decoration: underline; cursor: pointer; }
+  .picker { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 4px; }
+  .picker p { grid-column: 1 / -1; margin: 0; }
+  @media (max-width: 640px) { .picker { grid-template-columns: 1fr; } }
 </style>

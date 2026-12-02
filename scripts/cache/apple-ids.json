@@ -16003,5 +16003,7073 @@
   "name": "Someone, Somewhere (Popkong Remix)",
   "artist": "Asking Alexandria"
  },
- "robbie robertson|the weight": null
+ "robbie robertson|the weight": null,
+ "ac/dc|thunderstruck": {
+  "id": "575998661",
+  "name": "Thunderstruck",
+  "artist": "AC/DC"
+ },
+ "ac/dc|you shook me all night long": {
+  "id": "576003085",
+  "name": "You Shook Me All Night Long",
+  "artist": "AC/DC"
+ },
+ "ac/dc|t.n.t.": {
+  "id": "574124824",
+  "name": "T.N.T.",
+  "artist": "AC/DC"
+ },
+ "ac/dc|hells bells": {
+  "id": "574050495",
+  "name": "Hells Bells",
+  "artist": "AC/DC"
+ },
+ "ac/dc|shoot to thrill": {
+  "id": "574050498",
+  "name": "Shoot to Thrill",
+  "artist": "AC/DC"
+ },
+ "ac/dc|dirty deeds done dirt cheap": {
+  "id": "575306356",
+  "name": "Dirty Deeds Done Dirt Cheap",
+  "artist": "AC/DC"
+ },
+ "ac/dc|whole lotta rosie": {
+  "id": "574124731",
+  "name": "Whole Lotta Rosie",
+  "artist": "AC/DC"
+ },
+ "ac/dc|it's a long way to the top (if you wanna rock 'n' roll)": {
+  "id": "574124819",
+  "name": "It's a Long Way to the Top (If You Wanna Rock 'N' Roll)",
+  "artist": "AC/DC"
+ },
+ "ac/dc|let there be rock": {
+  "id": "574124486",
+  "name": "Let There Be Rock",
+  "artist": "AC/DC"
+ },
+ "ac/dc|for those about to rock (we salute you)": {
+  "id": "574055178",
+  "name": "For Those About to Rock (We Salute You)",
+  "artist": "AC/DC"
+ },
+ "ac/dc|rock and roll ain't noise pollution": {
+  "id": "574050612",
+  "name": "Rock and Roll Ain't Noise Pollution",
+  "artist": "AC/DC"
+ },
+ "ac/dc|riff raff": {
+  "id": "574050389",
+  "name": "Riff Raff",
+  "artist": "AC/DC"
+ },
+ "ac/dc|sin city": {
+  "id": "574050391",
+  "name": "Sin City",
+  "artist": "AC/DC"
+ },
+ "ac/dc|problem child": {
+  "id": "575306665",
+  "name": "Problem Child",
+  "artist": "AC/DC"
+ },
+ "ac/dc|if you want blood (you've got it)": {
+  "id": "574044360",
+  "name": "If You Want Blood (You've Got It)",
+  "artist": "AC/DC"
+ },
+ "guns n' roses|welcome to the jungle": {
+  "id": "1377826728",
+  "name": "Welcome To The Jungle",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|paradise city": {
+  "id": "1377813298",
+  "name": "Paradise City",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|november rain": {
+  "id": "1440896193",
+  "name": "November Rain",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|knockin' on heaven's door": {
+  "id": "1389971325",
+  "name": "Knockin' On Heaven's Door",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|civil war": {
+  "id": "1533361064",
+  "name": "Civil War",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|you could be mine": {
+  "id": "1389971339",
+  "name": "You Could Be Mine",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|nightrain": {
+  "id": "1377826744",
+  "name": "Nightrain",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|mr. brownstone": null,
+ "guns n' roses|it's so easy": null,
+ "guns n' roses|don't cry": {
+  "id": "1440896173",
+  "name": "Don't Cry",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|estranged": {
+  "id": "1389971338",
+  "name": "Estranged",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|rocket queen": {
+  "id": "1377813711",
+  "name": "Rocket Queen",
+  "artist": "Guns N' Roses"
+ },
+ "guns n' roses|live and let die": null,
+ "the beatles|come together": {
+  "id": "1441164430",
+  "name": "Come Together",
+  "artist": "The Beatles"
+ },
+ "the beatles|while my guitar gently weeps": {
+  "id": "1441133644",
+  "name": "While My Guitar Gently Weeps",
+  "artist": "The Beatles"
+ },
+ "the beatles|something": {
+  "id": "1441164582",
+  "name": "Something",
+  "artist": "The Beatles"
+ },
+ "the beatles|let it be": {
+  "id": "1441164738",
+  "name": "Let It Be",
+  "artist": "The Beatles"
+ },
+ "the beatles|help!": {
+  "id": "1441164536",
+  "name": "Help!",
+  "artist": "The Beatles"
+ },
+ "the beatles|ticket to ride": {
+  "id": "1441164669",
+  "name": "Ticket to Ride",
+  "artist": "The Beatles"
+ },
+ "the beatles|a hard day's night": {
+  "id": "1441164417",
+  "name": "A Hard Day's Night",
+  "artist": "The Beatles"
+ },
+ "the beatles|revolution": {
+  "id": "1441133279",
+  "name": "Revolution",
+  "artist": "The Beatles"
+ },
+ "the beatles|get back": {
+  "id": "1441164953",
+  "name": "Get Back",
+  "artist": "The Beatles"
+ },
+ "the beatles|taxman": {
+  "id": "1441164799",
+  "name": "Taxman",
+  "artist": "The Beatles"
+ },
+ "the beatles|paperback writer": {
+  "id": "1440833899",
+  "name": "Paperback Writer",
+  "artist": "The Beatles"
+ },
+ "the beatles|norwegian wood (this bird has flown)": {
+  "id": "1441164370",
+  "name": "Norwegian Wood (This Bird Has Flown)",
+  "artist": "The Beatles"
+ },
+ "queen|bohemian rhapsody": {
+  "id": "6781024437",
+  "name": "Bohemian Rhapsody",
+  "artist": "Queen"
+ },
+ "queen|we will rock you": {
+  "id": "6781080737",
+  "name": "We Will Rock You",
+  "artist": "Queen"
+ },
+ "queen|killer queen": {
+  "id": "6781078353",
+  "name": "Killer Queen",
+  "artist": "Queen"
+ },
+ "queen|another one bites the dust": {
+  "id": "6781076397",
+  "name": "Another One Bites The Dust",
+  "artist": "Queen"
+ },
+ "queen|don't stop me now": {
+  "id": "6781079518",
+  "name": "Don't Stop Me Now",
+  "artist": "Queen"
+ },
+ "queen|somebody to love": {
+  "id": "6781024333",
+  "name": "Somebody To Love",
+  "artist": "Queen"
+ },
+ "queen|crazy little thing called love": {
+  "id": "6781076401",
+  "name": "Crazy Little Thing Called Love",
+  "artist": "Queen"
+ },
+ "queen|fat bottomed girls": {
+  "id": "6781079520",
+  "name": "Fat Bottomed Girls (Single Version)",
+  "artist": "Queen"
+ },
+ "queen|tie your mother down": {
+  "id": "6781024056",
+  "name": "Tie Your Mother Down",
+  "artist": "Queen"
+ },
+ "queen|hammer to fall": {
+  "id": "6781081124",
+  "name": "Hammer To Fall",
+  "artist": "Queen"
+ },
+ "queen|brighton rock": {
+  "id": "6781078348",
+  "name": "Brighton Rock",
+  "artist": "Queen"
+ },
+ "queen|stone cold crazy": {
+  "id": "6781078574",
+  "name": "Stone Cold Crazy",
+  "artist": "Queen"
+ },
+ "queen|keep yourself alive": {
+  "id": "6781079606",
+  "name": "Keep Yourself Alive",
+  "artist": "Queen"
+ },
+ "queen|i want it all": {
+  "id": "6781074387",
+  "name": "I Want It All",
+  "artist": "Queen"
+ },
+ "queen|the show must go on": {
+  "id": "6781078887",
+  "name": "The Show Must Go On",
+  "artist": "Queen"
+ },
+ "eric clapton|cocaine": {
+  "id": "1440782710",
+  "name": "Cocaine",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|wonderful tonight": {
+  "id": "1440783103",
+  "name": "Wonderful Tonight",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|lay down sally": {
+  "id": "1440759815",
+  "name": "Lay Down Sally",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|i shot the sheriff": {
+  "id": "1452858011",
+  "name": "I Shot the Sheriff",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|change the world": {
+  "id": "1648144410",
+  "name": "Change the World",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|after midnight": {
+  "id": "1452798905",
+  "name": "After Midnight",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|old love": {
+  "id": "1646560871",
+  "name": "Old Love",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|forever man": {
+  "id": "1647253374",
+  "name": "Forever Man",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|bad love": {
+  "id": "1646560491",
+  "name": "Bad Love",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|pretending": {
+  "id": "1646560241",
+  "name": "Pretending",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|let it rain": {
+  "id": "1440863982",
+  "name": "Let It Rain",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|motherless children": {
+  "id": "1452857997",
+  "name": "Motherless Children",
+  "artist": "Eric Clapton"
+ },
+ "eric clapton|before you accuse me": {
+  "id": "1646561042",
+  "name": "Before You Accuse Me",
+  "artist": "Eric Clapton"
+ },
+ "derek and the dominos|bell bottom blues": {
+  "id": "1440663473",
+  "name": "Bell Bottom Blues",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|why does love got to be so sad?": {
+  "id": "1440748577",
+  "name": "Why Does Love Got to Be So Sad",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|keep on growing": {
+  "id": "1440663495",
+  "name": "Keep On Growing",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|tell the truth": {
+  "id": "1440663506",
+  "name": "Tell the Truth",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|key to the highway": {
+  "id": "1440748028",
+  "name": "Key to the Highway",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|have you ever loved a woman": {
+  "id": "1440748594",
+  "name": "Have You Ever Loved a Woman",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|little wing": {
+  "id": "1440663513",
+  "name": "Little Wing",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|i looked away": {
+  "id": "1440663273",
+  "name": "I Looked Away",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|anyday": {
+  "id": "1440663502",
+  "name": "Anyday",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|nobody knows you when you're down and out": {
+  "id": "1367506331",
+  "name": "Nobody Knows You When You're Down and Out (40th Anniversary Version)",
+  "artist": "Derek & The Dominos"
+ },
+ "derek and the dominos|it's too late": {
+  "id": "1445156471",
+  "name": "It's Too Late",
+  "artist": "Derek & The Dominos"
+ },
+ "slayer|angel of death": {
+  "id": "1733769074",
+  "name": "Angel Of Death",
+  "artist": "Slayer"
+ },
+ "slayer|south of heaven": {
+  "id": "1440821822",
+  "name": "South of Heaven (Early Version / Jeff Hanneman's Home Recording)",
+  "artist": "Slayer"
+ },
+ "slayer|seasons in the abyss": {
+  "id": "1440839231",
+  "name": "Seasons In the Abyss",
+  "artist": "Slayer"
+ },
+ "slayer|war ensemble": {
+  "id": "1440838671",
+  "name": "War Ensemble",
+  "artist": "Slayer"
+ },
+ "slayer|mandatory suicide": {
+  "id": "1440851039",
+  "name": "Mandatory Suicide",
+  "artist": "Slayer"
+ },
+ "slayer|dead skin mask": {
+  "id": "1440838690",
+  "name": "Dead Skin Mask",
+  "artist": "Slayer"
+ },
+ "slayer|postmortem": {
+  "id": "1733769797",
+  "name": "Postmortem",
+  "artist": "Slayer"
+ },
+ "slayer|disciple": null,
+ "slayer|repentless": null,
+ "slayer|chemical warfare": null,
+ "slayer|hell awaits": {
+  "id": "57665755",
+  "name": "Hell Awaits",
+  "artist": "Slayer"
+ },
+ "slayer|black magic": {
+  "id": "57676526",
+  "name": "Black Magic",
+  "artist": "Slayer"
+ },
+ "slayer|die by the sword": {
+  "id": "57676478",
+  "name": "Die By the Sword",
+  "artist": "Slayer"
+ },
+ "slayer|born of fire": {
+  "id": "1440839075",
+  "name": "Born of Fire",
+  "artist": "Slayer"
+ },
+ "slayer|criminally insane": null,
+ "anthrax|madhouse": {
+  "id": "1443200894",
+  "name": "Madhouse",
+  "artist": "Anthrax"
+ },
+ "anthrax|indians": {
+  "id": "1443801083",
+  "name": "Indians",
+  "artist": "Anthrax"
+ },
+ "anthrax|caught in a mosh": {
+  "id": "1443800920",
+  "name": "Caught In a Mosh",
+  "artist": "Anthrax"
+ },
+ "anthrax|i am the law": null,
+ "anthrax|among the living": {
+  "id": "1443800917",
+  "name": "Among the Living",
+  "artist": "Anthrax"
+ },
+ "anthrax|antisocial": {
+  "id": "1442459733",
+  "name": "Antisocial",
+  "artist": "Anthrax"
+ },
+ "anthrax|got the time": {
+  "id": "1440849615",
+  "name": "Got the Time",
+  "artist": "Anthrax"
+ },
+ "anthrax|bring the noise": {
+  "id": "1434919021",
+  "name": "Bring The Noise (feat. Public Enemy)",
+  "artist": "Anthrax"
+ },
+ "anthrax|a.i.r.": {
+  "id": "1434773849",
+  "name": "A.I.R.",
+  "artist": "Anthrax"
+ },
+ "anthrax|metal thrashing mad": {
+  "id": "932622898",
+  "name": "Metal Thrashing Mad",
+  "artist": "Anthrax"
+ },
+ "anthrax|only": {
+  "id": "932602428",
+  "name": "Only",
+  "artist": "Anthrax"
+ },
+ "anthrax|efilnikufesin (n.f.l.)": null,
+ "anthrax|be all, end all": {
+  "id": "1623864240",
+  "name": "Be All End All (40th Anniversary Version)",
+  "artist": "Anthrax"
+ },
+ "anthrax|in my world": {
+  "id": "1531807496",
+  "name": "In My World",
+  "artist": "Anthrax"
+ },
+ "anthrax|deathrider": {
+  "id": "932622890",
+  "name": "Deathrider",
+  "artist": "Anthrax"
+ },
+ "pantera|cemetery gates": {
+  "id": "389079946",
+  "name": "Cemetery Gates",
+  "artist": "Pantera"
+ },
+ "pantera|domination": {
+  "id": "389079968",
+  "name": "Domination",
+  "artist": "Pantera"
+ },
+ "pantera|mouth for war": {
+  "id": "518549047",
+  "name": "Mouth for War",
+  "artist": "Pantera"
+ },
+ "pantera|this love": {
+  "id": "262515354",
+  "name": "This Love",
+  "artist": "Pantera"
+ },
+ "pantera|5 minutes alone": {
+  "id": "838351645",
+  "name": "5 Minutes Alone",
+  "artist": "Pantera"
+ },
+ "pantera|i'm broken": {
+  "id": "838351656",
+  "name": "I'm Broken",
+  "artist": "Pantera"
+ },
+ "pantera|floods": {
+  "id": "1144142685",
+  "name": "Floods",
+  "artist": "Pantera"
+ },
+ "pantera|a new level": null,
+ "pantera|fucking hostile": null,
+ "pantera|becoming": null,
+ "pantera|revolution is my name": {
+  "id": "262515888",
+  "name": "Revolution Is My Name",
+  "artist": "Pantera"
+ },
+ "pantera|hollow": {
+  "id": "518549377",
+  "name": "Hollow",
+  "artist": "Pantera"
+ },
+ "pantera|psycho holiday": {
+  "id": "389079888",
+  "name": "Psycho Holiday",
+  "artist": "Pantera"
+ },
+ "judas priest|you've got another thing comin'": {
+  "id": "581748558",
+  "name": "You've Got Another Thing Comin'",
+  "artist": "Judas Priest"
+ },
+ "judas priest|living after midnight": {
+  "id": "207346368",
+  "name": "Living After Midnight",
+  "artist": "Judas Priest"
+ },
+ "judas priest|electric eye": {
+  "id": "207178158",
+  "name": "Electric Eye",
+  "artist": "Judas Priest"
+ },
+ "judas priest|hell bent for leather": {
+  "id": "193031447",
+  "name": "Hell Bent for Leather",
+  "artist": "Judas Priest"
+ },
+ "judas priest|victim of changes": {
+  "id": "6798342910",
+  "name": "Victim Of Changes (2026 Remixed & Remastered)",
+  "artist": "Judas Priest"
+ },
+ "judas priest|the sentinel": {
+  "id": "207178308",
+  "name": "The Sentinel",
+  "artist": "Judas Priest"
+ },
+ "judas priest|metal gods": {
+  "id": "207346211",
+  "name": "Metal Gods",
+  "artist": "Judas Priest"
+ },
+ "judas priest|beyond the realms of death": {
+  "id": "268011961",
+  "name": "Beyond the Realms of Death",
+  "artist": "Judas Priest"
+ },
+ "judas priest|turbo lover": {
+  "id": "1183876911",
+  "name": "Turbo Lover",
+  "artist": "Judas Priest"
+ },
+ "judas priest|diamonds and rust": {
+  "id": "217052769",
+  "name": "Diamonds and Rust",
+  "artist": "Judas Priest"
+ },
+ "judas priest|heading out to the highway": {
+  "id": "207346175",
+  "name": "Heading Out to the Highway",
+  "artist": "Judas Priest"
+ },
+ "judas priest|freewheel burning": {
+  "id": "207178146",
+  "name": "Freewheel Burning",
+  "artist": "Judas Priest"
+ },
+ "judas priest|exciter": {
+  "id": "207346321",
+  "name": "Exciter",
+  "artist": "Judas Priest"
+ },
+ "kiss|detroit rock city": {
+  "id": "1440854212",
+  "name": "Detroit Rock City",
+  "artist": "Kiss"
+ },
+ "kiss|rock and roll all nite": {
+  "id": "1843771261",
+  "name": "Rock And Roll All Nite (2025 Remaster)",
+  "artist": "Kiss"
+ },
+ "kiss|love gun": {
+  "id": "1440853702",
+  "name": "Love Gun",
+  "artist": "Kiss"
+ },
+ "kiss|shout it out loud": {
+  "id": "1440854228",
+  "name": "Shout It Out Loud",
+  "artist": "Kiss"
+ },
+ "kiss|i was made for lovin' you": {
+  "id": "1440861216",
+  "name": "I Was Made for Lovin' You",
+  "artist": "Kiss"
+ },
+ "kiss|strutter": {
+  "id": "1440823305",
+  "name": "Strutter",
+  "artist": "Kiss"
+ },
+ "kiss|deuce": {
+  "id": "1440823648",
+  "name": "Deuce",
+  "artist": "Kiss"
+ },
+ "kiss|cold gin": {
+  "id": "1440823541",
+  "name": "Cold Gin",
+  "artist": "Kiss"
+ },
+ "kiss|black diamond": {
+  "id": "1440823785",
+  "name": "Black Diamond",
+  "artist": "Kiss"
+ },
+ "kiss|lick it up": {
+  "id": "1440823744",
+  "name": "Lick It Up",
+  "artist": "Kiss"
+ },
+ "kiss|heaven's on fire": {
+  "id": "1442845304",
+  "name": "Heaven's On Fire",
+  "artist": "Kiss"
+ },
+ "kiss|calling dr. love": {
+  "id": "6823406267",
+  "name": "Calling Dr. Love (2026 Remaster)",
+  "artist": "Kiss"
+ },
+ "kiss|shock me": {
+  "id": "1440853540",
+  "name": "Shock Me",
+  "artist": "Kiss"
+ },
+ "kiss|parasite": {
+  "id": "1440831557",
+  "name": "Parasite",
+  "artist": "Kiss"
+ },
+ "kiss|christine sixteen": {
+  "id": "1440658908",
+  "name": "Christine Sixteen",
+  "artist": "Kiss"
+ },
+ "def leppard|pour some sugar on me": {
+  "id": "1438626355",
+  "name": "Pour Some Sugar On Me",
+  "artist": "Def Leppard"
+ },
+ "def leppard|photograph": {
+  "id": "1440902940",
+  "name": "Photograph",
+  "artist": "Def Leppard"
+ },
+ "def leppard|hysteria": {
+  "id": "1440904390",
+  "name": "Hysteria",
+  "artist": "Def Leppard"
+ },
+ "def leppard|rock of ages": {
+  "id": "1440902947",
+  "name": "Rock of Ages",
+  "artist": "Def Leppard"
+ },
+ "def leppard|armageddon it": {
+  "id": "1440904367",
+  "name": "Armageddon It",
+  "artist": "Def Leppard"
+ },
+ "def leppard|love bites": {
+  "id": "1440904256",
+  "name": "Love Bites",
+  "artist": "Def Leppard"
+ },
+ "def leppard|animal": {
+  "id": "1440904245",
+  "name": "Animal",
+  "artist": "Def Leppard"
+ },
+ "def leppard|foolin'": {
+  "id": "1440902945",
+  "name": "Foolin'",
+  "artist": "Def Leppard"
+ },
+ "def leppard|bringin' on the heartbreak": {
+  "id": "1501776932",
+  "name": "Bringin' On The Heartbreak (Remastered 2018)",
+  "artist": "Def Leppard"
+ },
+ "def leppard|too late for love": {
+  "id": "1440902942",
+  "name": "Too Late for Love",
+  "artist": "Def Leppard"
+ },
+ "def leppard|rocket": {
+  "id": "1440906965",
+  "name": "Rocket",
+  "artist": "Def Leppard"
+ },
+ "def leppard|let's get rocked": {
+  "id": "1440907691",
+  "name": "Let's Get Rocked",
+  "artist": "Def Leppard"
+ },
+ "def leppard|high 'n' dry (saturday night)": {
+  "id": "1501776929",
+  "name": "High 'N' Dry (Saturday Night) [Remastered 2018]",
+  "artist": "Def Leppard"
+ },
+ "def leppard|women": {
+  "id": "1440904071",
+  "name": "Women",
+  "artist": "Def Leppard"
+ },
+ "def leppard|wasted": {
+  "id": "1501777184",
+  "name": "Wasted",
+  "artist": "Def Leppard"
+ },
+ "whitesnake|here i go again": {
+  "id": "1862663152",
+  "name": "Here I Go Again (1987 Version / 2017 Remix)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|still of the night": {
+  "id": "1862662871",
+  "name": "Still Of The Night (2017 Remaster)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|is this love": {
+  "id": "1862662879",
+  "name": "Is This Love (2017 Remaster)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|crying in the rain": {
+  "id": "1862650139",
+  "name": "Crying In The Rain (1987 Version / 2018 Remaster)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|slide it in": {
+  "id": "1862642668",
+  "name": "Slide It In",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|give me all your love": {
+  "id": "1862663197",
+  "name": "Give Me All Your Love (Single Version)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|love ain't no stranger": {
+  "id": "1862642671",
+  "name": "Love Ain't No Stranger",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|fool for your loving": {
+  "id": "1862605029",
+  "name": "Fool For Your Loving (2009 Remaster)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|bad boys": {
+  "id": "1862650141",
+  "name": "Bad Boys (2018 Remaster)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|slow an' easy": {
+  "id": "1862642672",
+  "name": "Slow An' Easy",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|ready an' willing": {
+  "id": "908821193",
+  "name": "Ready an' Willing",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|children of the night": {
+  "id": "1862663046",
+  "name": "Children Of The Night (87 Evolutions Version)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|now you're gone": {
+  "id": "1862653755",
+  "name": "Now You're Gone (2022 Remix)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|the deeper the love": {
+  "id": "1862605036",
+  "name": "The Deeper The Love (2009 Remaster)",
+  "artist": "Whitesnake"
+ },
+ "whitesnake|judgement day": {
+  "id": "1862605027",
+  "name": "Judgement Day (2009 Remaster)",
+  "artist": "Whitesnake"
+ },
+ "dio|stand up and shout": {
+  "id": "1048475973",
+  "name": "Stand Up and Shout",
+  "artist": "Dio"
+ },
+ "dio|we rock": {
+  "id": "1134746185",
+  "name": "We Rock",
+  "artist": "Dio"
+ },
+ "dio|don't talk to strangers": {
+  "id": "1048476457",
+  "name": "Don't Talk to Strangers",
+  "artist": "Dio"
+ },
+ "dio|straight through the heart": {
+  "id": "1048476458",
+  "name": "Straight Through the Heart",
+  "artist": "Dio"
+ },
+ "dio|egypt (the chains are on)": {
+  "id": "380399188",
+  "name": "Egypt (The Chains Are On)",
+  "artist": "Dio"
+ },
+ "dio|sacred heart": {
+  "id": "1134781787",
+  "name": "Sacred Heart",
+  "artist": "Dio"
+ },
+ "dio|rock 'n' roll children": {
+  "id": "1134781789",
+  "name": "Rock 'N' Roll Children",
+  "artist": "Dio"
+ },
+ "dio|hungry for heaven": {
+  "id": "1134781790",
+  "name": "Hungry for Heaven",
+  "artist": "Dio"
+ },
+ "dio|invisible": {
+  "id": "1048476459",
+  "name": "Invisible",
+  "artist": "Dio"
+ },
+ "dio|caught in the middle": {
+  "id": "1048476456",
+  "name": "Caught In the Middle",
+  "artist": "Dio"
+ },
+ "dio|shame on the night": {
+  "id": "1048476461",
+  "name": "Shame On the Night",
+  "artist": "Dio"
+ },
+ "dio|evil eyes": {
+  "id": "1134746190",
+  "name": "Evil Eyes",
+  "artist": "Dio"
+ },
+ "mötley crüe|kickstart my heart": {
+  "id": "1764396024",
+  "name": "Kickstart My Heart",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|dr. feelgood": {
+  "id": "1764395683",
+  "name": "Dr. Feelgood",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|girls, girls, girls": {
+  "id": "1606692510",
+  "name": "Girls, Girls, Girls",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|shout at the devil": {
+  "id": "1606692939",
+  "name": "Shout at the Devil",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|home sweet home": {
+  "id": "1606701124",
+  "name": "Home Sweet Home",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|wild side": {
+  "id": "1606705593",
+  "name": "Wild Side",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|live wire": null,
+ "mötley crüe|looks that kill": {
+  "id": "1606692940",
+  "name": "Looks That Kill",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|too young to fall in love": {
+  "id": "1606706532",
+  "name": "Too Young to Fall In Love",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|same ol' situation (s.o.s.)": {
+  "id": "1606706535",
+  "name": "Same Ol' Situation (S.O.S.)",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|smokin' in the boys room": {
+  "id": "1606701123",
+  "name": "Smokin' In the Boys Room",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|primal scream": {
+  "id": "1606701282",
+  "name": "Primal Scream",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|too fast for love": {
+  "id": "1606699482",
+  "name": "Too Fast for Love",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|don't go away mad (just go away)": {
+  "id": "1606701280",
+  "name": "Don't Go Away Mad (Just Go Away)",
+  "artist": "Mötley Crüe"
+ },
+ "mötley crüe|without you": {
+  "id": "1764396027",
+  "name": "Without You",
+  "artist": "Mötley Crüe"
+ },
+ "skid row|youth gone wild": {
+  "id": "1727790513",
+  "name": "Youth Gone Wild",
+  "artist": "Skid Row"
+ },
+ "skid row|18 and life": {
+  "id": "1727790507",
+  "name": "18 And Life",
+  "artist": "Skid Row"
+ },
+ "skid row|i remember you": {
+  "id": "1727790519",
+  "name": "I Remember You",
+  "artist": "Skid Row"
+ },
+ "skid row|monkey business": {
+  "id": "1727313194",
+  "name": "Monkey Business",
+  "artist": "Skid Row"
+ },
+ "skid row|slave to the grind": {
+  "id": "1727313677",
+  "name": "Slave to the Grind",
+  "artist": "Skid Row"
+ },
+ "skid row|wasted time": {
+  "id": "1727314036",
+  "name": "Wasted Time",
+  "artist": "Skid Row"
+ },
+ "skid row|piece of me": {
+  "id": "1727790505",
+  "name": "Piece of Me",
+  "artist": "Skid Row"
+ },
+ "skid row|big guns": {
+  "id": "1727790226",
+  "name": "Big Guns",
+  "artist": "Skid Row"
+ },
+ "skid row|sweet little sister": {
+  "id": "1727790502",
+  "name": "Sweet Little Sister",
+  "artist": "Skid Row"
+ },
+ "skid row|quicksand jesus": {
+  "id": "1727313694",
+  "name": "Quicksand Jesus",
+  "artist": "Skid Row"
+ },
+ "skid row|in a darkened room": {
+  "id": "1727314020",
+  "name": "In a Darkened Room",
+  "artist": "Skid Row"
+ },
+ "skid row|makin' a mess": {
+  "id": "1727790515",
+  "name": "Makin' a Mess",
+  "artist": "Skid Row"
+ },
+ "skid row|here i am": {
+  "id": "1727790514",
+  "name": "Here I Am",
+  "artist": "Skid Row"
+ },
+ "skid row|get the fuck out": null,
+ "skid row|riot act": {
+  "id": "1727313061",
+  "name": "Riot Act",
+  "artist": "Skid Row"
+ },
+ "poison|talk dirty to me": {
+  "id": "715750443",
+  "name": "Talk Dirty to Me",
+  "artist": "Poison"
+ },
+ "poison|nothin' but a good time": {
+  "id": "716552513",
+  "name": "Nothin' But a Good Time",
+  "artist": "Poison"
+ },
+ "poison|every rose has its thorn": {
+  "id": "716552556",
+  "name": "Every Rose Has Its Thorn",
+  "artist": "Poison"
+ },
+ "poison|fallen angel": {
+  "id": "1368866141",
+  "name": "Fallen Angel",
+  "artist": "Poison"
+ },
+ "poison|unskinny bop": {
+  "id": "715750592",
+  "name": "Unskinny Bop",
+  "artist": "Poison"
+ },
+ "poison|look what the cat dragged in": {
+  "id": "716014577",
+  "name": "Look What the Cat Dragged In",
+  "artist": "Poison"
+ },
+ "poison|i want action": {
+  "id": "715750449",
+  "name": "I Want Action",
+  "artist": "Poison"
+ },
+ "poison|cry tough": {
+  "id": "724758758",
+  "name": "Cry Tough",
+  "artist": "Poison"
+ },
+ "poison|something to believe in": {
+  "id": "723513376",
+  "name": "Something to Believe In",
+  "artist": "Poison"
+ },
+ "poison|ride the wind": {
+  "id": "723513331",
+  "name": "Ride the Wind",
+  "artist": "Poison"
+ },
+ "poison|your mama don't dance": {
+  "id": "715750586",
+  "name": "Your Mama Don't Dance",
+  "artist": "Poison"
+ },
+ "poison|life goes on": {
+  "id": "723513231",
+  "name": "Life Goes On",
+  "artist": "Poison"
+ },
+ "poison|i won't forget you": {
+  "id": "715750452",
+  "name": "I Won't Forget You",
+  "artist": "Poison"
+ },
+ "poison|stand": {
+  "id": "716347472",
+  "name": "Stand",
+  "artist": "Poison"
+ },
+ "poison|so tell me why": {
+  "id": "724758767",
+  "name": "So Tell Me Why",
+  "artist": "Poison"
+ },
+ "ratt|round and round": {
+  "id": "1727314454",
+  "name": "Round and Round",
+  "artist": "Ratt"
+ },
+ "ratt|lay it down": {
+  "id": "1727217036",
+  "name": "Lay It Down",
+  "artist": "Ratt"
+ },
+ "ratt|wanted man": {
+  "id": "1727314448",
+  "name": "Wanted Man",
+  "artist": "Ratt"
+ },
+ "ratt|back for more": {
+  "id": "1727314700",
+  "name": "Back for More",
+  "artist": "Ratt"
+ },
+ "ratt|you're in love": {
+  "id": "1727217022",
+  "name": "You're in Love",
+  "artist": "Ratt"
+ },
+ "ratt|dance": {
+  "id": "1727326638",
+  "name": "Dance (2007 Remaster)",
+  "artist": "Ratt"
+ },
+ "ratt|way cool jr.": {
+  "id": "1727230513",
+  "name": "Way Cool Jr.",
+  "artist": "Ratt"
+ },
+ "ratt|body talk": {
+  "id": "1727326292",
+  "name": "Body Talk (2007 Remaster)",
+  "artist": "Ratt"
+ },
+ "ratt|lack of communication": {
+  "id": "1727314698",
+  "name": "Lack of Communication",
+  "artist": "Ratt"
+ },
+ "ratt|slip of the lip": {
+  "id": "1727326661",
+  "name": "Slip of the Lip (2007 Remaster)",
+  "artist": "Ratt"
+ },
+ "ratt|i want a woman": {
+  "id": "1727230512",
+  "name": "I Want a Woman",
+  "artist": "Ratt"
+ },
+ "ratt|tell the world": {
+  "id": "269921523",
+  "name": "Tell the World",
+  "artist": "Ratt"
+ },
+ "ratt|you think you're tough": {
+  "id": "146152955",
+  "name": "You Think You're Tough",
+  "artist": "Mickey Ratt"
+ },
+ "ratt|shame shame shame": {
+  "id": "1727326797",
+  "name": "Shame Shame Shame (2007 Remaster)",
+  "artist": "Ratt"
+ },
+ "ratt|givin' yourself away": {
+  "id": "1727316147",
+  "name": "Givin' Yourself Away",
+  "artist": "Ratt"
+ },
+ "dokken|in my dreams": {
+  "id": "1727314647",
+  "name": "In My Dreams",
+  "artist": "Dokken"
+ },
+ "dokken|dream warriors": {
+  "id": "1727226284",
+  "name": "Dream Warriors",
+  "artist": "Dokken"
+ },
+ "dokken|alone again": {
+  "id": "1727790456",
+  "name": "Alone Again",
+  "artist": "Dokken"
+ },
+ "dokken|breaking the chains": {
+  "id": "1727218560",
+  "name": "Breaking the Chains",
+  "artist": "Dokken"
+ },
+ "dokken|tooth and nail": {
+  "id": "1727790310",
+  "name": "Tooth and Nail",
+  "artist": "Dokken"
+ },
+ "dokken|into the fire": {
+  "id": "1375523884",
+  "name": "Into the Fire",
+  "artist": "Dokken"
+ },
+ "dokken|it's not love": {
+  "id": "1727314826",
+  "name": "It's Not Love",
+  "artist": "Dokken"
+ },
+ "dokken|kiss of death": {
+  "id": "1727225223",
+  "name": "Kiss of Death",
+  "artist": "Dokken"
+ },
+ "dokken|just got lucky": {
+  "id": "1727790314",
+  "name": "Just Got Lucky",
+  "artist": "Dokken"
+ },
+ "dokken|unchain the night": {
+  "id": "1727314331",
+  "name": "Unchain the Night",
+  "artist": "Dokken"
+ },
+ "dokken|the hunter": {
+  "id": "1727314639",
+  "name": "The Hunter",
+  "artist": "Dokken"
+ },
+ "dokken|mr. scary": {
+  "id": "1727225230",
+  "name": "Mr. Scary",
+  "artist": "Dokken"
+ },
+ "dokken|burning like a flame": {
+  "id": "1727225901",
+  "name": "Burning Like a Flame",
+  "artist": "Dokken"
+ },
+ "dokken|heaven sent": {
+  "id": "1727225229",
+  "name": "Heaven Sent",
+  "artist": "Dokken"
+ },
+ "dokken|lightnin' strikes again": {
+  "id": "1727314817",
+  "name": "Lightnin' Strikes Again",
+  "artist": "Dokken"
+ },
+ "boston|peace of mind": {
+  "id": "913902141",
+  "name": "Peace of Mind",
+  "artist": "Boston"
+ },
+ "boston|foreplay/long time": {
+  "id": "913902278",
+  "name": "Foreplay / Long Time",
+  "artist": "Boston"
+ },
+ "boston|rock and roll band": {
+  "id": "913902280",
+  "name": "Rock & Roll Band",
+  "artist": "Boston"
+ },
+ "boston|smokin'": {
+  "id": "913902377",
+  "name": "Smokin'",
+  "artist": "Boston"
+ },
+ "boston|hitch a ride": {
+  "id": "913902458",
+  "name": "Hitch a Ride",
+  "artist": "Boston"
+ },
+ "boston|don't look back": {
+  "id": "158642243",
+  "name": "Don't Look Back",
+  "artist": "Boston"
+ },
+ "boston|feelin' satisfied": {
+  "id": "158642253",
+  "name": "Feelin' Satisfied",
+  "artist": "Boston"
+ },
+ "boston|a man i'll never be": {
+  "id": "158642250",
+  "name": "A Man I'll Never Be",
+  "artist": "Boston"
+ },
+ "boston|amanda": {
+  "id": "1440851313",
+  "name": "Amanda",
+  "artist": "Boston"
+ },
+ "boston|something about you": {
+  "id": "913902465",
+  "name": "Something About You",
+  "artist": "Boston"
+ },
+ "boston|let me take you home tonight": {
+  "id": "913902467",
+  "name": "Let Me Take You Home Tonight",
+  "artist": "Boston"
+ },
+ "boston|party": {
+  "id": "158642260",
+  "name": "Party",
+  "artist": "Boston"
+ },
+ "boston|cool the engines": {
+  "id": "1440851320",
+  "name": "Cool the Engines",
+  "artist": "Boston"
+ },
+ "boston|we're ready": {
+  "id": "1440851315",
+  "name": "We're Ready",
+  "artist": "Boston"
+ },
+ "boston|hollyann": {
+  "id": "1440851519",
+  "name": "Hollyann",
+  "artist": "Boston"
+ },
+ "foreigner|hot blooded": {
+  "id": "284531765",
+  "name": "Hot Blooded",
+  "artist": "Foreigner"
+ },
+ "foreigner|juke box hero": {
+  "id": "284531774",
+  "name": "Juke Box Hero",
+  "artist": "Foreigner"
+ },
+ "foreigner|cold as ice": {
+  "id": "284531755",
+  "name": "Cold As Ice",
+  "artist": "Foreigner"
+ },
+ "foreigner|feels like the first time": {
+  "id": "309576632",
+  "name": "Feels Like the First Time",
+  "artist": "Foreigner"
+ },
+ "foreigner|double vision": {
+  "id": "285143174",
+  "name": "Double Vision",
+  "artist": "Foreigner"
+ },
+ "foreigner|urgent": {
+  "id": "285143177",
+  "name": "Urgent",
+  "artist": "Foreigner"
+ },
+ "foreigner|head games": {
+  "id": "321973995",
+  "name": "Head Games",
+  "artist": "Foreigner"
+ },
+ "foreigner|long, long way from home": {
+  "id": "309576639",
+  "name": "Long, Long Way from Home",
+  "artist": "Foreigner"
+ },
+ "foreigner|dirty white boy": {
+  "id": "321973990",
+  "name": "Dirty White Boy",
+  "artist": "Foreigner"
+ },
+ "foreigner|waiting for a girl like you": {
+  "id": "284531777",
+  "name": "Waiting for a Girl Like You",
+  "artist": "Foreigner"
+ },
+ "foreigner|i want to know what love is": {
+  "id": "284531789",
+  "name": "I Want to Know What Love Is",
+  "artist": "Foreigner"
+ },
+ "foreigner|starrider": {
+  "id": "309576635",
+  "name": "Starrider",
+  "artist": "Foreigner"
+ },
+ "foreigner|blue morning, blue day": {
+  "id": "285143167",
+  "name": "Blue Morning, Blue Day",
+  "artist": "Foreigner"
+ },
+ "foreigner|break it up": {
+  "id": "924469124",
+  "name": "Break It Up",
+  "artist": "Foreigner"
+ },
+ "foreigner|say you will": {
+  "id": "296202675",
+  "name": "Say You Will",
+  "artist": "Foreigner"
+ },
+ "toto|hold the line": {
+  "id": "198227598",
+  "name": "Hold the Line",
+  "artist": "Toto"
+ },
+ "toto|rosanna": {
+  "id": "185716601",
+  "name": "Rosanna",
+  "artist": "Toto"
+ },
+ "toto|africa": {
+  "id": "185717604",
+  "name": "Africa",
+  "artist": "Toto"
+ },
+ "toto|georgy porgy": {
+  "id": "198226436",
+  "name": "Georgy Porgy",
+  "artist": "Toto"
+ },
+ "toto|99": {
+  "id": "186167310",
+  "name": "99",
+  "artist": "Toto"
+ },
+ "toto|i won't hold you back": {
+  "id": "185716734",
+  "name": "I Won't Hold You Back",
+  "artist": "Toto"
+ },
+ "toto|stop loving you": {
+  "id": "186708957",
+  "name": "Stop Loving You",
+  "artist": "Toto"
+ },
+ "toto|pamela": {
+  "id": "186708697",
+  "name": "Pamela",
+  "artist": "Toto"
+ },
+ "toto|gift with a golden gun": {
+  "id": "200241428",
+  "name": "Gift With a Golden Gun",
+  "artist": "Toto"
+ },
+ "toto|girl goodbye": {
+  "id": "198227020",
+  "name": "Girl Goodbye",
+  "artist": "Toto"
+ },
+ "toto|child's anthem": {
+  "id": "198226241",
+  "name": "Child's Anthem",
+  "artist": "Toto"
+ },
+ "toto|make believe": {
+  "id": "185716729",
+  "name": "Make Believe",
+  "artist": "Toto"
+ },
+ "toto|i'll be over you": {
+  "id": "200598090",
+  "name": "I'll Be Over You",
+  "artist": "Toto"
+ },
+ "toto|white sister": {
+  "id": "186167380",
+  "name": "White Sister",
+  "artist": "Toto"
+ },
+ "toto|goodbye elenore": {
+  "id": "200243348",
+  "name": "Goodbye Elenore",
+  "artist": "Toto"
+ },
+ "styx|come sail away": {
+  "id": "1440713347",
+  "name": "Come Sail Away",
+  "artist": "Styx"
+ },
+ "styx|renegade": {
+  "id": "1440911577",
+  "name": "Renegade",
+  "artist": "Styx"
+ },
+ "styx|too much time on my hands": {
+  "id": "1440911571",
+  "name": "Too Much Time On My Hands",
+  "artist": "Styx"
+ },
+ "styx|blue collar man (long nights)": {
+  "id": "1440911580",
+  "name": "Blue Collar Man (Long Nights)",
+  "artist": "Styx"
+ },
+ "styx|fooling yourself (the angry young man)": {
+  "id": "1440713343",
+  "name": "Fooling Yourself (The Angry Young Man)",
+  "artist": "Styx"
+ },
+ "styx|lady": {
+  "id": "1452798425",
+  "name": "Lady",
+  "artist": "Styx"
+ },
+ "styx|suite madame blue": {
+  "id": "1440911586",
+  "name": "Suite Madame Blue",
+  "artist": "Styx"
+ },
+ "styx|miss america": {
+  "id": "1440713348",
+  "name": "Miss America",
+  "artist": "Styx"
+ },
+ "styx|crystal ball": {
+  "id": "1440639868",
+  "name": "Crystal Ball",
+  "artist": "Styx"
+ },
+ "styx|the grand illusion": {
+  "id": "1440713342",
+  "name": "The Grand Illusion",
+  "artist": "Styx"
+ },
+ "styx|lorelei": {
+  "id": "1440645133",
+  "name": "Lorelei",
+  "artist": "Styx"
+ },
+ "styx|rockin' the paradise": {
+  "id": "1746840076",
+  "name": "Rockin' The Paradise",
+  "artist": "Styx"
+ },
+ "styx|snowblind": {
+  "id": "1746840295",
+  "name": "Snowblind",
+  "artist": "Styx"
+ },
+ "styx|half-penny, two-penny": {
+  "id": "1746840298",
+  "name": "Half Penny Two Penny",
+  "artist": "Styx"
+ },
+ "styx|light up": {
+  "id": "1440644940",
+  "name": "Light Up",
+  "artist": "Styx"
+ },
+ "reo speedwagon|ridin' the storm out": {
+  "id": "201870289",
+  "name": "Ridin' the Storm Out",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|keep on loving you": {
+  "id": "447759252",
+  "name": "Keep On Loving You",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|take it on the run": {
+  "id": "447759255",
+  "name": "Take It On the Run",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|roll with the changes": {
+  "id": "203769243",
+  "name": "Roll With the Changes",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|time for me to fly": {
+  "id": "203770231",
+  "name": "Time for Me to Fly",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|can't fight this feeling": {
+  "id": "200299602",
+  "name": "Can't Fight This Feeling",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|keep pushin'": {
+  "id": "645514279",
+  "name": "Keep Pushin'",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|don't let him go": {
+  "id": "447759251",
+  "name": "Don't Let Him Go",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|157 riverside avenue": {
+  "id": "364388231",
+  "name": "157 Riverside Avenue",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|back on the road again": {
+  "id": "187482657",
+  "name": "Back On the Road Again",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|in your letter": {
+  "id": "447759254",
+  "name": "In Your Letter",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|tough guys": {
+  "id": "447759256",
+  "name": "Tough Guys",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|golden country": {
+  "id": "365823538",
+  "name": "Golden Country",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|like you do": {
+  "id": "199994278",
+  "name": "Like You Do",
+  "artist": "REO Speedwagon"
+ },
+ "reo speedwagon|live every moment": null,
+ "heart|crazy on you": {
+  "id": "1440830911",
+  "name": "Crazy On You",
+  "artist": "Heart"
+ },
+ "heart|magic man": {
+  "id": "1440830903",
+  "name": "Magic Man",
+  "artist": "Heart"
+ },
+ "heart|straight on": {
+  "id": "526394924",
+  "name": "Straight On",
+  "artist": "Heart"
+ },
+ "heart|even it up": {
+  "id": "192484194",
+  "name": "Even It Up",
+  "artist": "Heart"
+ },
+ "heart|alone": {
+  "id": "725786574",
+  "name": "Alone",
+  "artist": "Heart"
+ },
+ "heart|these dreams": {
+  "id": "1441162329",
+  "name": "These Dreams",
+  "artist": "Heart"
+ },
+ "heart|what about love": {
+  "id": "1441162207",
+  "name": "What About Love?",
+  "artist": "Heart"
+ },
+ "heart|never": {
+  "id": "1441162301",
+  "name": "Never",
+  "artist": "Heart"
+ },
+ "heart|kick it out": {
+  "id": "193520254",
+  "name": "Kick It Out",
+  "artist": "Heart"
+ },
+ "heart|dog & butterfly": {
+  "id": "157276427",
+  "name": "Dog & Butterfly",
+  "artist": "Heart"
+ },
+ "heart|heartless": {
+  "id": "715599639",
+  "name": "Heartless",
+  "artist": "Heart"
+ },
+ "heart|dreamboat annie": {
+  "id": "1440830913",
+  "name": "Dreamboat Annie",
+  "artist": "Heart"
+ },
+ "heart|love alive": {
+  "id": "193520103",
+  "name": "Love Alive",
+  "artist": "Heart"
+ },
+ "heart|little queen": {
+  "id": "193520269",
+  "name": "Little Queen",
+  "artist": "Heart"
+ },
+ "heart|mistral wind": {
+  "id": "157276562",
+  "name": "Mistral Wind",
+  "artist": "Heart"
+ },
+ "rush|tom sawyer": {
+  "id": "1440656027",
+  "name": "Tom Sawyer",
+  "artist": "Rush"
+ },
+ "rush|limelight": {
+  "id": "1440656029",
+  "name": "Limelight",
+  "artist": "Rush"
+ },
+ "rush|the spirit of radio": {
+  "id": "1440783222",
+  "name": "The Spirit of Radio",
+  "artist": "Rush"
+ },
+ "rush|yyz": {
+  "id": "1440798890",
+  "name": "YYZ",
+  "artist": "Rush"
+ },
+ "rush|working man": {
+  "id": "1440783158",
+  "name": "Working Man (Remastered 2013)",
+  "artist": "Rush"
+ },
+ "rush|fly by night": {
+  "id": "1440724637",
+  "name": "Fly By Night",
+  "artist": "Rush"
+ },
+ "rush|closer to the heart": {
+  "id": "1440771622",
+  "name": "Closer To The Heart (Remastered 2013)",
+  "artist": "Rush"
+ },
+ "rush|freewill": {
+  "id": "1440783229",
+  "name": "Freewill",
+  "artist": "Rush"
+ },
+ "rush|red barchetta": {
+  "id": "1440798888",
+  "name": "Red Barchetta",
+  "artist": "Rush"
+ },
+ "rush|la villa strangiato": {
+  "id": "1440764229",
+  "name": "La Villa Strangiato (Remastered 2013)",
+  "artist": "Rush"
+ },
+ "rush|2112": null,
+ "rush|subdivisions": {
+  "id": "1440873470",
+  "name": "Subdivisions",
+  "artist": "Rush"
+ },
+ "rush|xanadu": {
+  "id": "1440910631",
+  "name": "Xanadu",
+  "artist": "Rush"
+ },
+ "rush|finding my way": {
+  "id": "1440783006",
+  "name": "Finding My Way (Remastered 2013)",
+  "artist": "Rush"
+ },
+ "rush|anthem": {
+  "id": "1440724419",
+  "name": "Anthem",
+  "artist": "Rush"
+ },
+ "yes|roundabout": {
+  "id": "1049009209",
+  "name": "Roundabout",
+  "artist": "Yes"
+ },
+ "yes|owner of a lonely heart": {
+  "id": "1082025496",
+  "name": "Owner of a Lonely Heart",
+  "artist": "Yes"
+ },
+ "yes|i've seen all good people": {
+  "id": "1822494321",
+  "name": "I’ve Seen All Good People",
+  "artist": "Yes"
+ },
+ "yes|starship trooper": {
+  "id": "1709540515",
+  "name": "Starship Trooper (Alternate Take) [2023 Remaster]",
+  "artist": "Yes"
+ },
+ "yes|yours is no disgrace": {
+  "id": "1049017159",
+  "name": "Yours Is No Disgrace",
+  "artist": "Yes"
+ },
+ "yes|heart of the sunrise": {
+  "id": "296746348",
+  "name": "Heart of the Sunrise",
+  "artist": "Yes"
+ },
+ "yes|long distance runaround": {
+  "id": "1049009214",
+  "name": "Long Distance Runaround",
+  "artist": "Yes"
+ },
+ "yes|siberian khatru": {
+  "id": "1049014552",
+  "name": "Siberian Khatru",
+  "artist": "Yes"
+ },
+ "yes|and you and i": {
+  "id": "1703230532",
+  "name": "And You and I (Part I) [Promo Radio Edit]",
+  "artist": "Yes"
+ },
+ "yes|close to the edge": {
+  "id": "1835074732",
+  "name": "Close to the Edge (I. The Solid Time of Change, II. Total Mass Retain, III. I Get up I Get Down, IV. Seasons of Man) [2013 Japan Remaster]",
+  "artist": "Yes"
+ },
+ "yes|mood for a day": {
+  "id": "1754935826",
+  "name": "Mood for a Day (2024 Remaster)",
+  "artist": "Yes"
+ },
+ "yes|clap": {
+  "id": "734724031",
+  "name": "The Clap",
+  "artist": "Yes"
+ },
+ "yes|leave it": {
+  "id": "1049010774",
+  "name": "Leave It",
+  "artist": "Yes"
+ },
+ "yes|perpetual change": {
+  "id": "1049017319",
+  "name": "Perpetual Change",
+  "artist": "Yes"
+ },
+ "yes|changes": {
+  "id": "1082025500",
+  "name": "Changes",
+  "artist": "Yes"
+ },
+ "king crimson|21st century schizoid man": {
+  "id": "918534776",
+  "name": "21st Century Schizoid Man (Including \"Mirrors\")",
+  "artist": "King Crimson"
+ },
+ "king crimson|red": {
+  "id": "918614495",
+  "name": "Red",
+  "artist": "King Crimson"
+ },
+ "king crimson|larks' tongues in aspic, part two": {
+  "id": "1481379581",
+  "name": "Larks Tongues in Aspic Pt. Two - Commentary (feat. David Singleton)",
+  "artist": "King Crimson"
+ },
+ "king crimson|starless": {
+  "id": "918614531",
+  "name": "Starless",
+  "artist": "King Crimson"
+ },
+ "king crimson|elephant talk": {
+  "id": "1090440359",
+  "name": "Elephant Talk",
+  "artist": "King Crimson"
+ },
+ "king crimson|frame by frame": {
+  "id": "1477535578",
+  "name": "Frame by Frame",
+  "artist": "King Crimson"
+ },
+ "king crimson|thela hun ginjeet": {
+  "id": "1090440363",
+  "name": "Thela Hun Ginjeet",
+  "artist": "King Crimson"
+ },
+ "king crimson|discipline": {
+  "id": "1090440365",
+  "name": "Discipline",
+  "artist": "King Crimson"
+ },
+ "king crimson|in the court of the crimson king": {
+  "id": "1477535444",
+  "name": "In the Court of the Crimson King (Abridged)",
+  "artist": "King Crimson"
+ },
+ "king crimson|epitaph": {
+  "id": "1477535443",
+  "name": "Epitaph",
+  "artist": "King Crimson"
+ },
+ "king crimson|fracture": {
+  "id": "978458012",
+  "name": "Fracture",
+  "artist": "King Crimson"
+ },
+ "king crimson|sleepless": {
+  "id": "1090449497",
+  "name": "Sleepless",
+  "artist": "King Crimson"
+ },
+ "king crimson|three of a perfect pair": {
+  "id": "1090449493",
+  "name": "Three of a Perfect Pair",
+  "artist": "King Crimson"
+ },
+ "king crimson|indiscipline": {
+  "id": "1090440362",
+  "name": "Indiscipline",
+  "artist": "King Crimson"
+ },
+ "king crimson|the great deceiver": {
+  "id": "978457987",
+  "name": "The Great Deceiver",
+  "artist": "King Crimson"
+ },
+ "lynyrd skynyrd|sweet home alabama": {
+  "id": "1413948381",
+  "name": "Sweet Home Alabama",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|simple man": {
+  "id": "1440838314",
+  "name": "Simple Man",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|tuesday's gone": {
+  "id": "1484424467",
+  "name": "Tuesday's Gone",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|gimme three steps": {
+  "id": "1413948383",
+  "name": "Gimme Three Steps",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|that smell": {
+  "id": "1469583632",
+  "name": "That Smell",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|saturday night special": {
+  "id": "1413948385",
+  "name": "Saturday Night Special",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|call me the breeze": {
+  "id": "1440846939",
+  "name": "Call Me the Breeze",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|what's your name": {
+  "id": "1484692850",
+  "name": "What's Your Name",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|the ballad of curtis loew": {
+  "id": "1413948387",
+  "name": "The Ballad of Curtis Loew",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|gimme back my bullets": {
+  "id": "1440842045",
+  "name": "Gimme Back My Bullets",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|you got that right": {
+  "id": "1484692858",
+  "name": "You Got That Right",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|i know a little": {
+  "id": "1484692856",
+  "name": "I Know a Little",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|workin' for mca": {
+  "id": "1440846926",
+  "name": "Workin' for MCA",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "lynyrd skynyrd|the needle and the spoon": {
+  "id": "1440846936",
+  "name": "The Needle and the Spoon",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "the allman brothers band|whipping post": {
+  "id": "1469584242",
+  "name": "Whipping Post",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|midnight rider": {
+  "id": "1469554755",
+  "name": "Midnight Rider",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|melissa": {
+  "id": "1469585322",
+  "name": "Melissa",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|ramblin' man": {
+  "id": "1455534880",
+  "name": "Ramblin' Man",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|in memory of elizabeth reed": {
+  "id": "1469554757",
+  "name": "In Memory of Elizabeth Reed",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|blue sky": {
+  "id": "1455533592",
+  "name": "Blue Sky",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|one way out": {
+  "id": "1455535025",
+  "name": "One Way Out (Rehearsal)",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|dreams": {
+  "id": "1440944725",
+  "name": "Dreams",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|southbound": {
+  "id": "1484896030",
+  "name": "Southbound",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|ain't wastin' time no more": {
+  "id": "1455533240",
+  "name": "Ain't Wastin' Time No More",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|little martha": {
+  "id": "1469585647",
+  "name": "Little Martha",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|jelly jelly": {
+  "id": "1469579393",
+  "name": "Jelly Jelly",
+  "artist": "The Allman Brothers Band"
+ },
+ "the allman brothers band|hot 'lanta": null,
+ "zz top|tush": {
+  "id": "1727391867",
+  "name": "Tush",
+  "artist": "ZZ Top"
+ },
+ "zz top|sharp dressed man": {
+  "id": "1728071582",
+  "name": "Sharp Dressed Man",
+  "artist": "ZZ Top"
+ },
+ "zz top|gimme all your lovin'": {
+  "id": "1728071499",
+  "name": "Gimme All Your Lovin'",
+  "artist": "ZZ Top"
+ },
+ "zz top|legs": {
+  "id": "1615128758",
+  "name": "Legs",
+  "artist": "ZZ Top"
+ },
+ "zz top|cheap sunglasses": {
+  "id": "1727328434",
+  "name": "Cheap Sunglasses",
+  "artist": "ZZ Top"
+ },
+ "zz top|jesus just left chicago": {
+  "id": "1728071294",
+  "name": "Jesus Just Left Chicago",
+  "artist": "ZZ Top"
+ },
+ "zz top|just got paid": {
+  "id": "1728076750",
+  "name": "Just Got Paid",
+  "artist": "ZZ Top"
+ },
+ "zz top|waitin' for the bus": {
+  "id": "1728071288",
+  "name": "Waitin' for the Bus",
+  "artist": "ZZ Top"
+ },
+ "zz top|i'm bad, i'm nationwide": {
+  "id": "1728071381",
+  "name": "I'm Bad, I'm Nationwide",
+  "artist": "ZZ Top"
+ },
+ "zz top|tube snake boogie": {
+  "id": "1727318042",
+  "name": "Tube Snake Boogie (2019 Remaster)",
+  "artist": "ZZ Top"
+ },
+ "zz top|blue jean blues": {
+  "id": "1615128760",
+  "name": "Blue Jean Blues",
+  "artist": "ZZ Top"
+ },
+ "zz top|beer drinkers & hell raisers": {
+  "id": "1728071600",
+  "name": "Beer Drinkers & Hell Raisers",
+  "artist": "ZZ Top"
+ },
+ "zz top|sleeping bag": {
+  "id": "1727791442",
+  "name": "Sleeping Bag",
+  "artist": "ZZ Top"
+ },
+ "zz top|viva las vegas": {
+  "id": "1727312807",
+  "name": "Viva Las Vegas",
+  "artist": "ZZ Top"
+ },
+ "zz top|heard it on the x": {
+  "id": "1628434602",
+  "name": "Heard It On the X",
+  "artist": "ZZ Top"
+ },
+ "santana|black magic woman / gypsy queen": {
+  "id": "871146600",
+  "name": "Black Magic Woman / Gypsy Queen",
+  "artist": "Santana"
+ },
+ "santana|oye como va": {
+  "id": "265816671",
+  "name": "Oye Como Va",
+  "artist": "Santana"
+ },
+ "santana|samba pa ti": {
+  "id": "871146612",
+  "name": "Samba Pa Ti",
+  "artist": "Santana"
+ },
+ "santana|europa (earth's cry heaven's smile)": {
+  "id": "265816838",
+  "name": "Europa (Earth's Cry Heaven's Smile)",
+  "artist": "Santana"
+ },
+ "santana|evil ways": {
+  "id": "871134137",
+  "name": "Evil Ways",
+  "artist": "Santana"
+ },
+ "santana|smooth": {
+  "id": "265816505",
+  "name": "Smooth (feat. Rob Thomas)",
+  "artist": "Santana"
+ },
+ "santana|maria maria": {
+  "id": "354579342",
+  "name": "Maria Maria (feat. The Product G&B) [Radio Mix]",
+  "artist": "Santana"
+ },
+ "santana|soul sacrifice": {
+  "id": "871134201",
+  "name": "Soul Sacrifice",
+  "artist": "Santana"
+ },
+ "santana|jingo": {
+  "id": "193611625",
+  "name": "Jingo",
+  "artist": "Santana"
+ },
+ "santana|no one to depend on": {
+  "id": "869161693",
+  "name": "No One to Depend On",
+  "artist": "Santana"
+ },
+ "santana|put your lights on": {
+  "id": "422304312",
+  "name": "Put Your Lights On (feat. Everlast)",
+  "artist": "Santana"
+ },
+ "santana|song of the wind": {
+  "id": "192657904",
+  "name": "Song of the Wind",
+  "artist": "Santana"
+ },
+ "santana|corazón espinado": {
+  "id": "354579371",
+  "name": "Corazón Espinado (feat. Maná)",
+  "artist": "Santana"
+ },
+ "santana|the game of love": {
+  "id": "265817839",
+  "name": "The Game of Love (feat. Michelle Branch) [Main/Radio Mix]",
+  "artist": "Santana"
+ },
+ "santana|incident at neshabur": {
+  "id": "871146602",
+  "name": "Incident at Neshabur",
+  "artist": "Santana"
+ },
+ "steely dan|reelin' in the years": {
+  "id": "1650885304",
+  "name": "Reelin' In The Years",
+  "artist": "Steely Dan"
+ },
+ "steely dan|kid charlemagne": {
+  "id": "1814734765",
+  "name": "Kid Charlemagne (2025 Remaster)",
+  "artist": "Steely Dan"
+ },
+ "steely dan|peg": {
+  "id": "1706428468",
+  "name": "Peg",
+  "artist": "Steely Dan"
+ },
+ "steely dan|josie": {
+  "id": "1706428474",
+  "name": "Josie",
+  "artist": "Steely Dan"
+ },
+ "steely dan|bodhisattva": {
+  "id": "1687587774",
+  "name": "Bodhisattva",
+  "artist": "Steely Dan"
+ },
+ "steely dan|hey nineteen": {
+  "id": "1715946512",
+  "name": "Hey Nineteen",
+  "artist": "Steely Dan"
+ },
+ "steely dan|black friday": {
+  "id": "1440504363",
+  "name": "Black Friday",
+  "artist": "Steely Dan"
+ },
+ "steely dan|don't take me alive": {
+  "id": "1814734767",
+  "name": "Don't Take Me Alive (2025 Remaster)",
+  "artist": "Steely Dan"
+ },
+ "steely dan|my old school": {
+  "id": "1440724774",
+  "name": "My Old School",
+  "artist": "Steely Dan"
+ },
+ "steely dan|do it again": {
+  "id": "1440724764",
+  "name": "Do It Again",
+  "artist": "Steely Dan"
+ },
+ "steely dan|deacon blues": {
+  "id": "1706428464",
+  "name": "Deacon Blues",
+  "artist": "Steely Dan"
+ },
+ "steely dan|aja": {
+  "id": "1706428462",
+  "name": "Aja",
+  "artist": "Steely Dan"
+ },
+ "steely dan|green earrings": {
+  "id": "1814734770",
+  "name": "Green Earrings (2025 Remaster)",
+  "artist": "Steely Dan"
+ },
+ "steely dan|home at last": {
+  "id": "1706428470",
+  "name": "Home At Last",
+  "artist": "Steely Dan"
+ },
+ "steely dan|black cow": {
+  "id": "1706428461",
+  "name": "Black Cow",
+  "artist": "Steely Dan"
+ },
+ "tom petty and the heartbreakers|american girl": {
+  "id": "1755217679",
+  "name": "American Girl",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|refugee": {
+  "id": "1469579568",
+  "name": "Refugee",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|breakdown": {
+  "id": "1755217501",
+  "name": "Breakdown",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|the waiting": {
+  "id": "1440853370",
+  "name": "The Waiting",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|mary jane's last dance": {
+  "id": "1465207045",
+  "name": "Mary Jane's Last Dance",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|learning to fly": {
+  "id": "1469579718",
+  "name": "Learning to Fly",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|don't do me like that": {
+  "id": "1440860643",
+  "name": "Don't Do Me Like That",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|even the losers": {
+  "id": "1440860626",
+  "name": "Even the Losers",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|you got lucky": {
+  "id": "1440855941",
+  "name": "You Got Lucky",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|don't come around here no more": {
+  "id": "1442440805",
+  "name": "Don't Come Around Here No More",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|here comes my girl": {
+  "id": "1440860379",
+  "name": "Here Comes My Girl",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|listen to her heart": {
+  "id": "1755217731",
+  "name": "Listen To Her Heart",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty and the heartbreakers|i need to know": {
+  "id": "1755217577",
+  "name": "I Need To Know",
+  "artist": "Tom Petty & The Heartbreakers"
+ },
+ "tom petty|runnin' down a dream": {
+  "id": "1469579712",
+  "name": "Runnin' Down a Dream",
+  "artist": "Tom Petty"
+ },
+ "tom petty|i won't back down": {
+  "id": "1465207311",
+  "name": "I Won't Back Down",
+  "artist": "Tom Petty"
+ },
+ "tom petty|you don't know how it feels": {
+  "id": "892018547",
+  "name": "You Don't Know How It Feels",
+  "artist": "Tom Petty"
+ },
+ "bruce springsteen|born to run": {
+  "id": "1045058681",
+  "name": "Born to Run",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|thunder road": {
+  "id": "310730206",
+  "name": "Thunder Road",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|badlands": {
+  "id": "400714036",
+  "name": "Badlands",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|prove it all night": {
+  "id": "400714225",
+  "name": "Prove It All Night",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|adam raised a cain": {
+  "id": "400714062",
+  "name": "Adam Raised a Cain",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|candy's room": {
+  "id": "400714065",
+  "name": "Candy's Room",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|the river": {
+  "id": "186065422",
+  "name": "The River",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|hungry heart": {
+  "id": "186065295",
+  "name": "Hungry Heart",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|atlantic city": {
+  "id": "1435854368",
+  "name": "Atlantic City",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|born in the u.s.a.": {
+  "id": "203708455",
+  "name": "Born In the U.S.A.",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|dancing in the dark": {
+  "id": "203709340",
+  "name": "Dancing In the Dark",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|glory days": {
+  "id": "203709191",
+  "name": "Glory Days",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|i'm on fire": {
+  "id": "203708893",
+  "name": "I'm On Fire",
+  "artist": "Bruce Springsteen"
+ },
+ "bruce springsteen|cover me": null,
+ "bruce springsteen|the promised land": {
+  "id": "400714180",
+  "name": "The Promised Land",
+  "artist": "Bruce Springsteen"
+ },
+ "john mellencamp|jack & diane": null,
+ "john mellencamp|hurts so good": null,
+ "john mellencamp|pink houses": null,
+ "john mellencamp|small town": null,
+ "john mellencamp|r.o.c.k. in the u.s.a.": null,
+ "john mellencamp|authority song": null,
+ "john mellencamp|crumblin' down": null,
+ "john mellencamp|lonely ol' night": null,
+ "john mellencamp|paper in fire": null,
+ "john mellencamp|cherry bomb": null,
+ "john mellencamp|rain on the scarecrow": {
+  "id": "1440716557",
+  "name": "Rain On the Scarecrow",
+  "artist": "John Mellencamp"
+ },
+ "john mellencamp|check it out": null,
+ "john mellencamp|wild night": {
+  "id": "1440725029",
+  "name": "Wild Night (feat. Meshell Ndegeocello)",
+  "artist": "John Mellencamp"
+ },
+ "john mellencamp|key west intermezzo (i saw you first)": {
+  "id": "1440752897",
+  "name": "Key West Intermezzo (I Saw You First)",
+  "artist": "John Mellencamp"
+ },
+ "john mellencamp|ain't even done with the night": null,
+ "bob seger & the silver bullet band|night moves": {
+  "id": "1440879569",
+  "name": "Night Moves",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger|turn the page": null,
+ "bob seger & the silver bullet band|old time rock & roll": {
+  "id": "1440879576",
+  "name": "Old Time Rock & Roll",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger & the silver bullet band|against the wind": {
+  "id": "1440880091",
+  "name": "Against the Wind",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger & the silver bullet band|hollywood nights": {
+  "id": "1440888096",
+  "name": "Hollywood Nights",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger & the silver bullet band|still the same": {
+  "id": "1440888099",
+  "name": "Still the Same",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger & the silver bullet band|mainstreet": {
+  "id": "1440877852",
+  "name": "Mainstreet",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger & the silver bullet band|like a rock": {
+  "id": "1440878298",
+  "name": "Like a Rock",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger|katmandu": {
+  "id": "1440825194",
+  "name": "Katmandu",
+  "artist": "Bob Seger"
+ },
+ "bob seger & the silver bullet band|rock and roll never forgets": {
+  "id": "1440877204",
+  "name": "Rock and Roll Never Forgets",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "the bob seger system|ramblin' gamblin' man": {
+  "id": "1440823449",
+  "name": "Ramblin' Gamblin' Man",
+  "artist": "The Bob Seger System"
+ },
+ "bob seger & the silver bullet band|fire lake": {
+  "id": "1440830930",
+  "name": "Fire Lake",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger & the silver bullet band|feel like a number": {
+  "id": "1440888256",
+  "name": "Feel Like a Number",
+  "artist": "Bob Seger & The Silver Bullet Band"
+ },
+ "bob seger|get out of denver": {
+  "id": "715827049",
+  "name": "Get Out of Denver",
+  "artist": "Bob Seger"
+ },
+ "bob seger|beautiful loser": {
+  "id": "1440825038",
+  "name": "Beautiful Loser",
+  "artist": "Bob Seger"
+ },
+ "b.b. king|every day i have the blues": {
+  "id": "1463873469",
+  "name": "Every Day I Have the Blues (Remastered)",
+  "artist": "B.B. King"
+ },
+ "b.b. king|sweet little angel": {
+  "id": "1541092591",
+  "name": "Sweet Little Angel",
+  "artist": "B.B. King"
+ },
+ "b.b. king|rock me baby": {
+  "id": "453184068",
+  "name": "Rock Me Baby",
+  "artist": "B.B. King"
+ },
+ "b.b. king|how blue can you get?": {
+  "id": "1483816468",
+  "name": "How Blue Can You Get? (Single Version)",
+  "artist": "B.B. King"
+ },
+ "b.b. king|paying the cost to be the boss": {
+  "id": "1471448134",
+  "name": "Paying the Cost to Be the Boss",
+  "artist": "B.B. King"
+ },
+ "b.b. king|three o'clock blues": {
+  "id": "1483816358",
+  "name": "Three O'Clock Blues",
+  "artist": "B.B. King"
+ },
+ "b.b. king|lucille": {
+  "id": "1440766822",
+  "name": "Lucille",
+  "artist": "B.B. King"
+ },
+ "b.b. king|you upset me baby": {
+  "id": "1434888135",
+  "name": "You Upset Me, Baby",
+  "artist": "B.B. King"
+ },
+ "b.b. king|why i sing the blues": {
+  "id": "1482700200",
+  "name": "Why I Sing the Blues",
+  "artist": "B.B. King"
+ },
+ "b.b. king|sweet sixteen": {
+  "id": "1482700213",
+  "name": "Sweet Sixteen",
+  "artist": "B.B. King"
+ },
+ "b.b. king|don't answer the door": {
+  "id": "1425260070",
+  "name": "Don't Answer the Door",
+  "artist": "B.B. King"
+ },
+ "b.b. king|chains and things": {
+  "id": "1434774579",
+  "name": "Chains and Things",
+  "artist": "B.B. King"
+ },
+ "b.b. king|ain't nobody home": {
+  "id": "1483679900",
+  "name": "Ain't Nobody Home",
+  "artist": "B.B. King"
+ },
+ "b.b. king|woke up this morning": {
+  "id": "1434888153",
+  "name": "Woke Up This Morning (My Baby She Was Gone)",
+  "artist": "B.B. King"
+ },
+ "b.b. king|never make your move too soon": null,
+ "joe satriani|surfing with the alien": {
+  "id": "405602056",
+  "name": "Surfing with the Alien",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|satch boogie": {
+  "id": "405602064",
+  "name": "Satch Boogie",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|always with me, always with you": {
+  "id": "405602063",
+  "name": "Always with Me, Always with You",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|summer song": {
+  "id": "157488350",
+  "name": "Summer Song",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|flying in a blue dream": {
+  "id": "407604343",
+  "name": "Flying In a Blue Dream",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|ice 9": {
+  "id": "405602057",
+  "name": "Ice 9",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|crushing day": {
+  "id": "405602061",
+  "name": "Crushing Day",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|big bad moon": {
+  "id": "407604797",
+  "name": "Big Bad Moon",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|the mystical potato head groove thing": {
+  "id": "399052037",
+  "name": "The Mystical Potato Head Groove Thing",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|friends": {
+  "id": "399052057",
+  "name": "Friends",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|cryin'": {
+  "id": "157488343",
+  "name": "Cryin'",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|not of this earth": {
+  "id": "192812559",
+  "name": "Not of This Earth",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|midnight": {
+  "id": "1492748613",
+  "name": "Midnight",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|circles": {
+  "id": "1492748608",
+  "name": "Circles",
+  "artist": "Joe Satriani"
+ },
+ "joe satriani|echo": {
+  "id": "1492748614",
+  "name": "Echo",
+  "artist": "Joe Satriani"
+ },
+ "steve vai|for the love of god": {
+  "id": "158718012",
+  "name": "For the Love of God",
+  "artist": "Steve Vai"
+ },
+ "steve vai|tender surrender": {
+  "id": "426326929",
+  "name": "Tender Surrender",
+  "artist": "Steve Vai"
+ },
+ "steve vai|the attitude song": {
+  "id": "1255263070",
+  "name": "The Attitude Song",
+  "artist": "Steve Vai"
+ },
+ "steve vai|bad horsie": {
+  "id": "426326922",
+  "name": "Bad Horsie",
+  "artist": "Steve Vai"
+ },
+ "steve vai|juice": {
+  "id": "426326923",
+  "name": "Juice",
+  "artist": "Steve Vai"
+ },
+ "steve vai|building the church": {
+  "id": "192711735",
+  "name": "Building the Church",
+  "artist": "Steve Vai"
+ },
+ "steve vai|die to live": null,
+ "steve vai|liberty": {
+  "id": "1114074235",
+  "name": "Liberty",
+  "artist": "Steve Vai"
+ },
+ "steve vai|the audience is listening": {
+  "id": "158718019",
+  "name": "The Audience Is Listening",
+  "artist": "Steve Vai"
+ },
+ "steve vai|answers": {
+  "id": "287319668",
+  "name": "Answers (Naked Track)",
+  "artist": "Steve Vai"
+ },
+ "steve vai|erotic nightmares": {
+  "id": "158717381",
+  "name": "Erotic Nightmares",
+  "artist": "Steve Vai"
+ },
+ "steve vai|whispering a prayer": {
+  "id": "425022472",
+  "name": "Whispering a Prayer",
+  "artist": "Steve Vai"
+ },
+ "steve vai|the crying machine": {
+  "id": "190372952",
+  "name": "The Crying Machine",
+  "artist": "Steve Vai"
+ },
+ "steve vai|gravity storm": {
+  "id": "933069834",
+  "name": "Gravity Storm",
+  "artist": "Steve Vai"
+ },
+ "steve vai|little alligator": {
+  "id": "190373621",
+  "name": "Little Alligator",
+  "artist": "Steve Vai"
+ },
+ "joe bonamassa|sloe gin": {
+  "id": "318564410",
+  "name": "Sloe Gin",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|the ballad of john henry": {
+  "id": "731073397",
+  "name": "The Ballad of John Henry",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|mountain time": {
+  "id": "318563205",
+  "name": "Mountain Time",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|dust bowl": {
+  "id": "425300107",
+  "name": "Dust Bowl",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|driving towards the daylight": {
+  "id": "719328993",
+  "name": "Driving Towards the Daylight",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|just got paid": null,
+ "joe bonamassa|django": {
+  "id": "318563334",
+  "name": "Django",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|blues deluxe": {
+  "id": "318564601",
+  "name": "Blues Deluxe",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|woke up dreaming": {
+  "id": "318564603",
+  "name": "Woke Up Dreaming",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|blue and evil": {
+  "id": "361850765",
+  "name": "Blue And Evil",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|different shades of blue": {
+  "id": "903588144",
+  "name": "Different Shades of Blue",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|this train": {
+  "id": "1076032489",
+  "name": "This Train",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|redemption": {
+  "id": "1402559354",
+  "name": "Redemption",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|last kiss": {
+  "id": "731073402",
+  "name": "Last Kiss",
+  "artist": "Joe Bonamassa"
+ },
+ "joe bonamassa|asking around for you": {
+  "id": "318563309",
+  "name": "Asking Around for You",
+  "artist": "Joe Bonamassa"
+ },
+ "buddy guy|damn right, i've got the blues": {
+  "id": "298384893",
+  "name": "Damn Right, I've Got the Blues",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|stone crazy": {
+  "id": "1573502363",
+  "name": "Stone Crazy",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|first time i met the blues": {
+  "id": "1573502370",
+  "name": "First Time I Met The Blues (Single Version)",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|mary had a little lamb": {
+  "id": "711647507",
+  "name": "Mary Had a Little Lamb",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|feels like rain": {
+  "id": "265624504",
+  "name": "Feels Like Rain",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|five long years": {
+  "id": "271747313",
+  "name": "Five Long Years",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|let me love you baby": {
+  "id": "1444150017",
+  "name": "Let Me Love You Baby (Single Version)",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|leave my girl alone": {
+  "id": "1444150573",
+  "name": "Leave My Girl Alone",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|skin deep": {
+  "id": "1006245526",
+  "name": "Skin Deep (feat. Derek Trucks)",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|born to play guitar": {
+  "id": "1011345785",
+  "name": "Born To Play Guitar",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|someone else is steppin' in": {
+  "id": "304769433",
+  "name": "Someone Else Is Steppin' In (Slippin' Out, Slippin' In)",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|she's nineteen years old": {
+  "id": "265624591",
+  "name": "She's Nineteen Years Old",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|midnight train": {
+  "id": "266701949",
+  "name": "Midnight Train",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|baby please don't leave me": {
+  "id": "1308938444",
+  "name": "Baby Please Don't Leave Me",
+  "artist": "Buddy Guy"
+ },
+ "buddy guy|my time after awhile": {
+  "id": "1483700674",
+  "name": "My Time After Awhile",
+  "artist": "Buddy Guy"
+ },
+ "albert king|the sky is crying": {
+  "id": "1440939245",
+  "name": "The Sky Is Crying",
+  "artist": "Albert King"
+ },
+ "albert king|crosscut saw": {
+  "id": "1443590839",
+  "name": "Crosscut Saw",
+  "artist": "Albert King"
+ },
+ "albert king|oh, pretty woman": {
+  "id": "1440938701",
+  "name": "Oh, Pretty Woman",
+  "artist": "Albert King"
+ },
+ "albert king|i'll play the blues for you": {
+  "id": "1885636373",
+  "name": "I'll Play The Blues For You (Parts 1 & 2 / Remastered 2026)",
+  "artist": "Albert King"
+ },
+ "albert king|laundromat blues": {
+  "id": "1458555807",
+  "name": "Laundromat Blues (Mono Mix)",
+  "artist": "Albert King"
+ },
+ "albert king|as the years go passing by": {
+  "id": "1469546931",
+  "name": "As The Years Go Passing By",
+  "artist": "Albert King"
+ },
+ "albert king|personal manager": {
+  "id": "1681211402",
+  "name": "Personal Manager",
+  "artist": "Albert King"
+ },
+ "albert king|kansas city": {
+  "id": "1458555558",
+  "name": "Kansas City (Mono Mix)",
+  "artist": "Albert King"
+ },
+ "albert king|blues power": {
+  "id": "1440927499",
+  "name": "Blues Power",
+  "artist": "Albert King"
+ },
+ "albert king|don't throw your love on me so strong": {
+  "id": "6830337642",
+  "name": "Don't Throw Your Love On Me So Strong",
+  "artist": "Albert King"
+ },
+ "albert king|answer to the laundromat blues": {
+  "id": "1444019361",
+  "name": "Answer to the Laundromat Blues",
+  "artist": "Albert King"
+ },
+ "albert king|i wanna get funky": {
+  "id": "1444104930",
+  "name": "I Wanna Get Funky",
+  "artist": "Albert King"
+ },
+ "albert king|breaking up somebody's home": {
+  "id": "1440940025",
+  "name": "Breaking Up Somebody's Home",
+  "artist": "Albert King"
+ },
+ "albert king|cadillac assembly line": null,
+ "freddie king|the stumble": {
+  "id": "276978698",
+  "name": "Stumble",
+  "artist": "Freddie King"
+ },
+ "freddie king|have you ever loved a woman": {
+  "id": "1828029126",
+  "name": "Have You Ever Loved a Woman",
+  "artist": "Freddie King"
+ },
+ "freddie king|going down": {
+  "id": "723415747",
+  "name": "Going Down",
+  "artist": "Freddie King"
+ },
+ "freddie king|i'm tore down": {
+  "id": "723415842",
+  "name": "I'm Tore Down",
+  "artist": "Freddie King"
+ },
+ "freddie king|san-ho-zay": null,
+ "freddie king|big legged woman": {
+  "id": "712793653",
+  "name": "Big Legged Woman",
+  "artist": "Freddie King"
+ },
+ "freddie king|palace of the king": {
+  "id": "723415852",
+  "name": "Palace of the King",
+  "artist": "Freddie King"
+ },
+ "freddie king|same old blues": {
+  "id": "723415688",
+  "name": "Same Old Blues",
+  "artist": "Freddie King"
+ },
+ "freddie king|lonesome whistle blues": null,
+ "freddie king|sen-sa-shun": null,
+ "freddie king|side tracked": null,
+ "freddie king|just pickin'": null,
+ "freddie king|woman across the river": {
+  "id": "723444011",
+  "name": "Woman Across the River",
+  "artist": "Freddie King"
+ },
+ "muddy waters|hoochie coochie man": {
+  "id": "1445668361",
+  "name": "(I'm Your) Hoochie Coochie Man",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|i just want to make love to you": {
+  "id": "1445668058",
+  "name": "I Just Want to Make Love to You",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|got my mojo working": {
+  "id": "1442742673",
+  "name": "Got My Mojo Working",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|rollin' stone": {
+  "id": "1530477029",
+  "name": "Rollin' Stone",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|i can't be satisfied": {
+  "id": "1434906101",
+  "name": "I Can't Be Satisfied",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|rollin' and tumblin'": {
+  "id": "1484104406",
+  "name": "Rollin' and Tumblin' (Pt. 1)",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|baby please don't go": {
+  "id": "1444532541",
+  "name": "Baby, Please Don't Go (Single Version)",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|trouble no more": {
+  "id": "1484105950",
+  "name": "Trouble No More",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|she's nineteen years old": {
+  "id": "1484106030",
+  "name": "She's Nineteen Years Old",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|champagne & reefer": {
+  "id": "193951401",
+  "name": "Champagne & Reefer",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|i'm ready": {
+  "id": "1445668329",
+  "name": "I'm Ready",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|louisiana blues": {
+  "id": "1530477087",
+  "name": "Louisiana Blues",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|long distance call": {
+  "id": "1445668316",
+  "name": "Long Distance Call",
+  "artist": "Muddy Waters"
+ },
+ "muddy waters|still a fool": {
+  "id": "1530477504",
+  "name": "Still A Fool",
+  "artist": "Muddy Waters"
+ },
+ "stone temple pilots|interstate love song": {
+  "id": "3631594",
+  "name": "Interstate Love Song",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|vasoline": {
+  "id": "1466652602",
+  "name": "Vasoline",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|sex type thing": {
+  "id": "1263219666",
+  "name": "Sex Type Thing",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|creep": {
+  "id": "3631572",
+  "name": "Creep",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|big empty": {
+  "id": "1466652611",
+  "name": "Big Empty",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|trippin' on a hole in a paper heart": {
+  "id": "302229819",
+  "name": "Trippin' On a Hole In a Paper Heart",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|wicked garden": {
+  "id": "3631553",
+  "name": "Wicked Garden",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|sour girl": {
+  "id": "300205980",
+  "name": "Sour Girl",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|dead & bloated": {
+  "id": "1263219657",
+  "name": "Dead & Bloated",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|lady picture show": {
+  "id": "302228306",
+  "name": "Lady Picture Show",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|down": {
+  "id": "300205976",
+  "name": "Down",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|silvergun superman": {
+  "id": "1483793241",
+  "name": "Silvergun Superman (2019 Remaster)",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|unglued": {
+  "id": "1466652613",
+  "name": "Unglued",
+  "artist": "Stone Temple Pilots"
+ },
+ "stone temple pilots|big bang baby": {
+  "id": "1558522384",
+  "name": "Big Bang Baby (2021 Remaster)",
+  "artist": "Stone Temple Pilots"
+ },
+ "rage against the machine|guerrilla radio": null,
+ "rage against the machine|sleep now in the fire": {
+  "id": "192816780",
+  "name": "Sleep Now In the Fire",
+  "artist": "Rage Against the Machine"
+ },
+ "rage against the machine|know your enemy": null,
+ "rage against the machine|bombtrack": null,
+ "rage against the machine|freedom": {
+  "id": "578028976",
+  "name": "Freedom",
+  "artist": "Rage Against the Machine"
+ },
+ "rage against the machine|bullet in the head": null,
+ "rage against the machine|people of the sun": {
+  "id": "390538383",
+  "name": "People of the Sun",
+  "artist": "Rage Against the Machine"
+ },
+ "rage against the machine|calm like a bomb": {
+  "id": "192816705",
+  "name": "Calm Like a Bomb",
+  "artist": "Rage Against the Machine"
+ },
+ "rage against the machine|renegades of funk": {
+  "id": "269457995",
+  "name": "Renegades of Funk",
+  "artist": "Rage Against the Machine"
+ },
+ "rage against the machine|township rebellion": null,
+ "rage against the machine|vietnow": null,
+ "rage against the machine|down rodeo": null,
+ "system of a down|aerials": {
+  "id": "273714765",
+  "name": "Aerials",
+  "artist": "System Of A Down"
+ },
+ "system of a down|b.y.o.b.": null,
+ "system of a down|sugar": {
+  "id": "158528586",
+  "name": "Sugar (Clean Version)",
+  "artist": "System Of A Down"
+ },
+ "system of a down|spiders": {
+  "id": "158528663",
+  "name": "Spiders",
+  "artist": "System Of A Down"
+ },
+ "system of a down|hypnotize": {
+  "id": "159457273",
+  "name": "Hypnotize",
+  "artist": "System Of A Down"
+ },
+ "system of a down|lonely day": {
+  "id": "159457722",
+  "name": "Lonely Day",
+  "artist": "System Of A Down"
+ },
+ "system of a down|question!": {
+  "id": "187472735",
+  "name": "Question!",
+  "artist": "System Of A Down"
+ },
+ "system of a down|prison song": {
+  "id": "273714525",
+  "name": "Prison Song",
+  "artist": "System Of A Down"
+ },
+ "system of a down|psycho": {
+  "id": "273714741",
+  "name": "Psycho",
+  "artist": "System Of A Down"
+ },
+ "system of a down|needles": null,
+ "system of a down|atwa": {
+  "id": "273714669",
+  "name": "ATWA",
+  "artist": "System Of A Down"
+ },
+ "system of a down|radio/video": {
+  "id": "187472710",
+  "name": "Radio/Video",
+  "artist": "System Of A Down"
+ },
+ "system of a down|forest": {
+  "id": "273714659",
+  "name": "Forest",
+  "artist": "System Of A Down"
+ },
+ "system of a down|lost in hollywood": {
+  "id": "187472869",
+  "name": "Lost In Hollywood",
+  "artist": "System Of A Down"
+ },
+ "system of a down|kill rock 'n roll": {
+  "id": "159505923",
+  "name": "Kill Rock 'n Roll (Clean)",
+  "artist": "System Of A Down"
+ },
+ "linkin park|in the end": {
+  "id": "590431785",
+  "name": "In the End",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|numb": {
+  "id": "590423552",
+  "name": "Numb",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|faint": {
+  "id": "590423286",
+  "name": "Faint",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|crawling": {
+  "id": "590431782",
+  "name": "Crawling",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|one step closer": {
+  "id": "528437411",
+  "name": "One Step Closer",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|papercut": {
+  "id": "528436568",
+  "name": "Papercut",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|somewhere i belong": {
+  "id": "590423282",
+  "name": "Somewhere I Belong",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|breaking the habit": {
+  "id": "590423288",
+  "name": "Breaking the Habit",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|what i've done": {
+  "id": "590427450",
+  "name": "What I've Done",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|given up": {
+  "id": "1622308445",
+  "name": "Given Up (Third Encore Session)",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|bleed it out": {
+  "id": "590424164",
+  "name": "Bleed It Out",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|points of authority": {
+  "id": "528437424",
+  "name": "Points of Authority",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|lying from you": {
+  "id": "590423283",
+  "name": "Lying from You",
+  "artist": "LINKIN PARK"
+ },
+ "linkin park|new divide": {
+  "id": "318875933",
+  "name": "New Divide",
+  "artist": "LINKIN PARK"
+ },
+ "limp bizkit|break stuff": {
+  "id": "1443925862",
+  "name": "Break Stuff",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|rollin' (air raid vehicle)": {
+  "id": "1440847024",
+  "name": "Rollin' (Air Raid Vehicle)",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|my way": {
+  "id": "1443740144",
+  "name": "My Way (DJ Premier Way Remix - Expicit)",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|nookie": {
+  "id": "1443925859",
+  "name": "Nookie",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|my generation": {
+  "id": "1440847002",
+  "name": "My Generation",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|re-arranged": {
+  "id": "1443925867",
+  "name": "Re-Arranged",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|faith": {
+  "id": "1443256039",
+  "name": "Faith",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|take a look around": {
+  "id": "1440847271",
+  "name": "Take a Look Around",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|boiler": {
+  "id": "1440843513",
+  "name": "Boiler",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|counterfeit": {
+  "id": "1443256032",
+  "name": "Counterfeit",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|behind blue eyes": {
+  "id": "1440874577",
+  "name": "Behind Blue Eyes",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|hot dog": {
+  "id": "1784372772",
+  "name": "Hot Dog",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|full nelson": {
+  "id": "1784372776",
+  "name": "Full Nelson",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|livin' it up": {
+  "id": "1784372936",
+  "name": "Livin' It Up",
+  "artist": "Limp Bizkit"
+ },
+ "limp bizkit|gold cobra": {
+  "id": "1443124301",
+  "name": "Gold Cobra",
+  "artist": "Limp Bizkit"
+ },
+ "papa roach|last resort": {
+  "id": "1492001883",
+  "name": "Last Resort",
+  "artist": "Papa Roach"
+ },
+ "papa roach|between angels and insects": {
+  "id": "1492002098",
+  "name": "Between Angels and Insects",
+  "artist": "Papa Roach"
+ },
+ "papa roach|scars": {
+  "id": "1440769664",
+  "name": "Scars",
+  "artist": "Papa Roach"
+ },
+ "papa roach|getting away with murder": {
+  "id": "1440827603",
+  "name": "Getting Away with Murder",
+  "artist": "Papa Roach"
+ },
+ "papa roach|broken home": {
+  "id": "1450006256",
+  "name": "Broken Home",
+  "artist": "Papa Roach"
+ },
+ "papa roach|she loves me not": {
+  "id": "1442907634",
+  "name": "She Loves Me Not",
+  "artist": "Papa Roach"
+ },
+ "papa roach|born for greatness": {
+  "id": "1699433087",
+  "name": "Born for Greatness (Cymek Remix)",
+  "artist": "Papa Roach"
+ },
+ "papa roach|forever": {
+  "id": "1442808196",
+  "name": "Forever",
+  "artist": "Papa Roach"
+ },
+ "papa roach|...to be loved": {
+  "id": "1442907852",
+  "name": "...To Be Loved",
+  "artist": "Papa Roach"
+ },
+ "papa roach|time and time again": {
+  "id": "1442907633",
+  "name": "Time and Time Again",
+  "artist": "Papa Roach"
+ },
+ "papa roach|lifeline": {
+  "id": "1444018119",
+  "name": "Lifeline",
+  "artist": "Papa Roach"
+ },
+ "papa roach|blood brothers": {
+  "id": "1450006275",
+  "name": "Blood Brothers",
+  "artist": "Papa Roach"
+ },
+ "papa roach|infest": {
+  "id": "1492001881",
+  "name": "Infest",
+  "artist": "Papa Roach"
+ },
+ "papa roach|hollywood whore": {
+  "id": "1440786157",
+  "name": "Hollywood Whore",
+  "artist": "Papa Roach"
+ },
+ "papa roach|help": {
+  "id": "1699431734",
+  "name": "Help",
+  "artist": "Papa Roach"
+ },
+ "disturbed|down with the sickness": {
+  "id": "310530469",
+  "name": "Down with the Sickness (Clean Version)",
+  "artist": "Disturbed"
+ },
+ "disturbed|stricken": {
+  "id": "1030228537",
+  "name": "Stricken",
+  "artist": "Disturbed"
+ },
+ "disturbed|indestructible": {
+  "id": "1029764904",
+  "name": "Indestructible",
+  "artist": "Disturbed"
+ },
+ "disturbed|inside the fire": {
+  "id": "1029755291",
+  "name": "Inside the Fire",
+  "artist": "Disturbed"
+ },
+ "disturbed|the game": null,
+ "disturbed|stupify": null,
+ "disturbed|voices": {
+  "id": "1030601024",
+  "name": "Voices",
+  "artist": "Disturbed"
+ },
+ "disturbed|prayer": {
+  "id": "1030144488",
+  "name": "Prayer",
+  "artist": "Disturbed"
+ },
+ "disturbed|remember": {
+  "id": "1030144492",
+  "name": "Remember",
+  "artist": "Disturbed"
+ },
+ "disturbed|ten thousand fists": {
+  "id": "1030227633",
+  "name": "Ten Thousand Fists",
+  "artist": "Disturbed"
+ },
+ "disturbed|land of confusion": {
+  "id": "1030228543",
+  "name": "Land of Confusion",
+  "artist": "Disturbed"
+ },
+ "disturbed|another way to die": {
+  "id": "1030168613",
+  "name": "Another Way to Die",
+  "artist": "Disturbed"
+ },
+ "disturbed|the vengeful one": {
+  "id": "1006937451",
+  "name": "The Vengeful One",
+  "artist": "Disturbed"
+ },
+ "disturbed|liberate": null,
+ "disturbed|decadence": {
+  "id": "1030228541",
+  "name": "Decadence",
+  "artist": "Disturbed"
+ },
+ "avenged sevenfold|bat country": {
+  "id": "65621021",
+  "name": "Bat Country",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|beast and the harlot": {
+  "id": "65620971",
+  "name": "Beast and the Harlot",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|afterlife": {
+  "id": "266024329",
+  "name": "Afterlife",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|nightmare": {
+  "id": "378658742",
+  "name": "Nightmare",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|hail to the king": {
+  "id": "672046422",
+  "name": "Hail to the King",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|almost easy": {
+  "id": "266024190",
+  "name": "Almost Easy",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|unholy confessions": {
+  "id": "898356745",
+  "name": "Unholy Confessions",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|seize the day": {
+  "id": "65621034",
+  "name": "Seize the Day",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|so far away": {
+  "id": "378658669",
+  "name": "So Far Away",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|buried alive": {
+  "id": "378658745",
+  "name": "Buried Alive",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|dear god": {
+  "id": "266025462",
+  "name": "Dear God",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|critical acclaim": {
+  "id": "266612994",
+  "name": "Critical Acclaim",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|shepherd of fire": {
+  "id": "672046421",
+  "name": "Shepherd of Fire",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|this means war": {
+  "id": "672046424",
+  "name": "This Means War",
+  "artist": "Avenged Sevenfold"
+ },
+ "avenged sevenfold|scream": {
+  "id": "266024261",
+  "name": "Scream",
+  "artist": "Avenged Sevenfold"
+ },
+ "trivium|pull harder on the strings of your martyr": {
+  "id": "697728142",
+  "name": "Pull Harder On the Strings of Your Martyr",
+  "artist": "Trivium"
+ },
+ "trivium|in waves": {
+  "id": "446308614",
+  "name": "In Waves",
+  "artist": "Trivium"
+ },
+ "trivium|down from the sky": null,
+ "trivium|shogun": {
+  "id": "291309304",
+  "name": "Shogun",
+  "artist": "Trivium"
+ },
+ "trivium|like light to the flies": {
+  "id": "214472180",
+  "name": "Like Light to the Flies",
+  "artist": "Trivium"
+ },
+ "trivium|a gunshot to the head of trepidation": {
+  "id": "214472124",
+  "name": "A Gunshot to the Head of Trepidation",
+  "artist": "Trivium"
+ },
+ "trivium|dying in your arms": {
+  "id": "214472238",
+  "name": "Dying In Your Arms",
+  "artist": "Trivium"
+ },
+ "trivium|built to fall": {
+  "id": "446308622",
+  "name": "Built to Fall",
+  "artist": "Trivium"
+ },
+ "trivium|strife": {
+  "id": "689026232",
+  "name": "Strife",
+  "artist": "Trivium"
+ },
+ "trivium|silence in the snow": {
+  "id": "1022897949",
+  "name": "Silence In the Snow",
+  "artist": "Trivium"
+ },
+ "trivium|until the world goes cold": {
+  "id": "1022897954",
+  "name": "Until the World Goes Cold",
+  "artist": "Trivium"
+ },
+ "trivium|the heart from your hate": {
+  "id": "1272940631",
+  "name": "The Heart from Your Hate",
+  "artist": "Trivium"
+ },
+ "trivium|throes of perdition": {
+  "id": "291309201",
+  "name": "Throes of Perdition",
+  "artist": "Trivium"
+ },
+ "trivium|entrance of the conflagration": {
+  "id": "305683187",
+  "name": "Entrance of the Conflagration",
+  "artist": "Trivium"
+ },
+ "trivium|catastrophist": {
+  "id": "1499575039",
+  "name": "Catastrophist",
+  "artist": "Trivium"
+ },
+ "bullet for my valentine|tears don't fall": null,
+ "bullet for my valentine|waking the demon": null,
+ "bullet for my valentine|scream aim fire": null,
+ "bullet for my valentine|hand of blood": {
+  "id": "1870967953",
+  "name": "Hand Of Blood",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|your betrayal": {
+  "id": "363206509",
+  "name": "Your Betrayal",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|suffocating under words of sorrow (what can i do)": {
+  "id": "362420535",
+  "name": "Suffocating Under Words of Sorrow (What Can I Do)",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|all these things i hate (revolve around me)": {
+  "id": "362420657",
+  "name": "All These Things I Hate (Revolve Around Me)",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|4 words (to choke upon)": {
+  "id": "362420431",
+  "name": "4 Words (To Choke Upon)",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|the poison": {
+  "id": "362420696",
+  "name": "The Poison",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|hearts burst into fire": null,
+ "bullet for my valentine|alone": {
+  "id": "363206552",
+  "name": "Alone",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|temper temper": {
+  "id": "572482254",
+  "name": "Temper Temper",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|venom": {
+  "id": "1008315909",
+  "name": "Venom",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|you want a battle? (here's a war)": {
+  "id": "1008315906",
+  "name": "You Want a Battle? (Here's a War)",
+  "artist": "Bullet for My Valentine"
+ },
+ "bullet for my valentine|knives": {
+  "id": "1660290591",
+  "name": "Knives",
+  "artist": "Bullet for My Valentine"
+ },
+ "dream theater|pull me under": {
+  "id": "282703594",
+  "name": "Pull Me Under",
+  "artist": "Dream Theater"
+ },
+ "dream theater|metropolis—part i: \"the miracle and the sleeper\"": null,
+ "dream theater|another day": {
+  "id": "282703606",
+  "name": "Another Day",
+  "artist": "Dream Theater"
+ },
+ "dream theater|under a glass moon": {
+  "id": "282703634",
+  "name": "Under a Glass Moon",
+  "artist": "Dream Theater"
+ },
+ "dream theater|take the time": {
+  "id": "282703625",
+  "name": "Take the Time",
+  "artist": "Dream Theater"
+ },
+ "dream theater|panic attack": {
+  "id": "323771279",
+  "name": "Panic Attack",
+  "artist": "Dream Theater"
+ },
+ "dream theater|the glass prison": {
+  "id": "282703309",
+  "name": "The Glass Prison",
+  "artist": "Dream Theater"
+ },
+ "dream theater|as i am": null,
+ "dream theater|constant motion": {
+  "id": "1069556804",
+  "name": "Constant Motion",
+  "artist": "Dream Theater"
+ },
+ "dream theater|the spirit carries on": {
+  "id": "276476395",
+  "name": "The Spirit Carries On",
+  "artist": "Dream Theater"
+ },
+ "dream theater|home": {
+  "id": "276476378",
+  "name": "Home (Edited Version)",
+  "artist": "Dream Theater"
+ },
+ "dream theater|fatal tragedy": {
+  "id": "1698730412",
+  "name": "Fatal Tragedy (Writing, Basic Tracks & Vocals)",
+  "artist": "Dream Theater"
+ },
+ "dream theater|erotomania": {
+  "id": "282819308",
+  "name": "Erotomania",
+  "artist": "Dream Theater"
+ },
+ "dream theater|stream of consciousness": {
+  "id": "3631434",
+  "name": "Stream of Consciousness",
+  "artist": "Dream Theater"
+ },
+ "dream theater|endless sacrifice": {
+  "id": "3631370",
+  "name": "Endless Sacrifice",
+  "artist": "Dream Theater"
+ },
+ "green day|longview": null,
+ "green day|when i come around": {
+  "id": "1160082350",
+  "name": "When I Come Around",
+  "artist": "Green Day"
+ },
+ "green day|welcome to paradise": {
+  "id": "1160082104",
+  "name": "Welcome to Paradise",
+  "artist": "Green Day"
+ },
+ "green day|american idiot": null,
+ "green day|boulevard of broken dreams": null,
+ "green day|holiday": {
+  "id": "1161539473",
+  "name": "Holiday",
+  "artist": "Green Day"
+ },
+ "green day|wake me up when september ends": {
+  "id": "207192838",
+  "name": "Wake Me Up When September Ends",
+  "artist": "Green Day"
+ },
+ "green day|brain stew": {
+  "id": "205699231",
+  "name": "Brain Stew (The Godzilla Remix)",
+  "artist": "Green Day"
+ },
+ "green day|jesus of suburbia": null,
+ "green day|know your enemy": {
+  "id": "315611301",
+  "name": "Know Your Enemy",
+  "artist": "Green Day"
+ },
+ "green day|21 guns": {
+  "id": "315611467",
+  "name": "21 Guns",
+  "artist": "Green Day"
+ },
+ "green day|minority": null,
+ "green day|hitchin' a ride": {
+  "id": "1159778217",
+  "name": "Hitchin' a Ride",
+  "artist": "Green Day"
+ },
+ "green day|warning": {
+  "id": "1160081239",
+  "name": "Warning",
+  "artist": "Green Day"
+ },
+ "blink-182|all the small things": {
+  "id": "1440840510",
+  "name": "All the Small Things",
+  "artist": "blink-182"
+ },
+ "blink-182|what's my age again?": {
+  "id": "1444118643",
+  "name": "What's My Age Again?",
+  "artist": "blink-182"
+ },
+ "blink-182|adam's song": {
+  "id": "1444118646",
+  "name": "Adam's Song",
+  "artist": "blink-182"
+ },
+ "blink-182|first date": {
+  "id": "1440844995",
+  "name": "First Date",
+  "artist": "blink-182"
+ },
+ "blink-182|i miss you": {
+  "id": "1440846785",
+  "name": "I Miss You",
+  "artist": "blink-182"
+ },
+ "blink-182|dammit": {
+  "id": "1531763457",
+  "name": "Dammit",
+  "artist": "blink-182"
+ },
+ "blink-182|feeling this": {
+  "id": "1442997227",
+  "name": "Feeling This",
+  "artist": "blink-182"
+ },
+ "blink-182|the rock show": {
+  "id": "1531763865",
+  "name": "The Rock Show",
+  "artist": "blink-182"
+ },
+ "blink-182|stay together for the kids": {
+  "id": "1443272088",
+  "name": "Stay Together for the Kids",
+  "artist": "blink-182"
+ },
+ "blink-182|down": {
+  "id": "1440846949",
+  "name": "Down",
+  "artist": "blink-182"
+ },
+ "blink-182|always": {
+  "id": "1440846959",
+  "name": "Always",
+  "artist": "blink-182"
+ },
+ "blink-182|josie": {
+  "id": "1440844835",
+  "name": "Josie",
+  "artist": "blink-182"
+ },
+ "blink-182|man overboard": {
+  "id": "1531763862",
+  "name": "Man Overboard",
+  "artist": "blink-182"
+ },
+ "blink-182|anthem part two": null,
+ "blink-182|reckless abandon": {
+  "id": "1443272107",
+  "name": "Reckless Abandon",
+  "artist": "blink-182"
+ },
+ "paramore|misery business": {
+  "id": "604863246",
+  "name": "Misery Business",
+  "artist": "Paramore"
+ },
+ "paramore|decode": {
+  "id": "294342487",
+  "name": "Decode",
+  "artist": "Paramore"
+ },
+ "paramore|ignorance": {
+  "id": "604800415",
+  "name": "Ignorance",
+  "artist": "Paramore"
+ },
+ "paramore|crushcrushcrush": {
+  "id": "604863305",
+  "name": "Crushcrushcrush",
+  "artist": "Paramore"
+ },
+ "paramore|that's what you get": {
+  "id": "604804761",
+  "name": "That's What You Get",
+  "artist": "Paramore"
+ },
+ "paramore|brick by boring brick": {
+  "id": "607337423",
+  "name": "Brick By Boring Brick",
+  "artist": "Paramore"
+ },
+ "paramore|the only exception": {
+  "id": "604800419",
+  "name": "The Only Exception",
+  "artist": "Paramore"
+ },
+ "paramore|still into you": {
+  "id": "593148441",
+  "name": "Still Into You",
+  "artist": "Paramore"
+ },
+ "paramore|ain't it fun": {
+  "id": "593148438",
+  "name": "Ain't It Fun",
+  "artist": "Paramore"
+ },
+ "paramore|hard times": {
+  "id": "1227049868",
+  "name": "Hard Times",
+  "artist": "Paramore"
+ },
+ "paramore|emergency": {
+  "id": "607041755",
+  "name": "Emergency",
+  "artist": "Paramore"
+ },
+ "paramore|pressure": {
+  "id": "606661205",
+  "name": "Pressure",
+  "artist": "Paramore"
+ },
+ "paramore|let the flames begin": {
+  "id": "604804765",
+  "name": "Let the Flames Begin",
+  "artist": "Paramore"
+ },
+ "paramore|monster": {
+  "id": "440880925",
+  "name": "Monster",
+  "artist": "Paramore"
+ },
+ "paramore|playing god": {
+  "id": "607337422",
+  "name": "Playing God",
+  "artist": "Paramore"
+ },
+ "oasis|don't look back in anger": {
+  "id": "1517520396",
+  "name": "Don't Look Back In Anger",
+  "artist": "Oasis"
+ },
+ "oasis|champagne supernova": {
+  "id": "1517447869",
+  "name": "Champagne Supernova",
+  "artist": "Oasis"
+ },
+ "oasis|live forever": null,
+ "oasis|supersonic": {
+  "id": "1517507089",
+  "name": "Supersonic",
+  "artist": "Oasis"
+ },
+ "oasis|some might say": {
+  "id": "1525933500",
+  "name": "Some Might Say (Remastered)",
+  "artist": "Oasis"
+ },
+ "oasis|cigarettes & alcohol": {
+  "id": "1525936204",
+  "name": "Cigarettes & Alcohol (Remastered)",
+  "artist": "Oasis"
+ },
+ "oasis|rock 'n' roll star": {
+  "id": "1517506686",
+  "name": "Rock 'n' Roll Star",
+  "artist": "Oasis"
+ },
+ "oasis|morning glory": {
+  "id": "1517447858",
+  "name": "Morning Glory",
+  "artist": "Oasis"
+ },
+ "oasis|slide away": {
+  "id": "1517507454",
+  "name": "Slide Away",
+  "artist": "Oasis"
+ },
+ "oasis|stop crying your heart out": {
+  "id": "1517508236",
+  "name": "Stop Crying Your Heart Out",
+  "artist": "Oasis"
+ },
+ "oasis|stand by me": {
+  "id": "1517475374",
+  "name": "Stand By Me",
+  "artist": "Oasis"
+ },
+ "oasis|the masterplan": {
+  "id": "1517454194",
+  "name": "The Masterplan",
+  "artist": "Oasis"
+ },
+ "oasis|lyla": {
+  "id": "1517526091",
+  "name": "Lyla",
+  "artist": "Oasis"
+ },
+ "oasis|shakermaker": {
+  "id": "1744419691",
+  "name": "Shakermaker (Monnow Valley Version)",
+  "artist": "Oasis"
+ },
+ "arctic monkeys|do i wanna know?": {
+  "id": "663097965",
+  "name": "Do I Wanna Know?",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|r u mine?": {
+  "id": "505538191",
+  "name": "R U Mine?",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|i bet you look good on the dancefloor": {
+  "id": "308734614",
+  "name": "I Bet You Look Good On the Dancefloor",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|505": {
+  "id": "251499791",
+  "name": "505",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|fluorescent adolescent": {
+  "id": "262575741",
+  "name": "Fluorescent Adolescent",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|brianstorm": {
+  "id": "251499239",
+  "name": "Brianstorm",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|arabella": {
+  "id": "663097968",
+  "name": "Arabella",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|why'd you only call me when you're high?": {
+  "id": "663098056",
+  "name": "Why'd You Only Call Me When You're High?",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|crying lightning": {
+  "id": "330283278",
+  "name": "Crying Lightning",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|mardy bum": {
+  "id": "111153641",
+  "name": "Mardy Bum",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|when the sun goes down": {
+  "id": "108067623",
+  "name": "When the Sun Goes Down",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|teddy picker": null,
+ "arctic monkeys|snap out of it": {
+  "id": "663098063",
+  "name": "Snap Out of It",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|cornerstone": {
+  "id": "330283361",
+  "name": "Cornerstone",
+  "artist": "Arctic Monkeys"
+ },
+ "arctic monkeys|don't sit down 'cause i've moved your chair": {
+  "id": "429803453",
+  "name": "Don't Sit Down 'Cause I've Moved Your Chair",
+  "artist": "Arctic Monkeys"
+ },
+ "the strokes|reptilia": {
+  "id": "302987569",
+  "name": "Reptilia",
+  "artist": "The Strokes"
+ },
+ "the strokes|someday": {
+  "id": "266376993",
+  "name": "Someday",
+  "artist": "The Strokes"
+ },
+ "the strokes|hard to explain": {
+  "id": "266377055",
+  "name": "Hard to Explain",
+  "artist": "The Strokes"
+ },
+ "the strokes|12:51": null,
+ "the strokes|you only live once": null,
+ "the strokes|is this it": {
+  "id": "266376961",
+  "name": "Is This It",
+  "artist": "The Strokes"
+ },
+ "the strokes|the modern age": {
+  "id": "266376973",
+  "name": "The Modern Age",
+  "artist": "The Strokes"
+ },
+ "the strokes|juicebox": {
+  "id": "299740528",
+  "name": "Juicebox",
+  "artist": "The Strokes"
+ },
+ "the strokes|under cover of darkness": null,
+ "the strokes|new york city cops": null,
+ "the strokes|barely legal": null,
+ "the strokes|heart in a cage": null,
+ "the strokes|what ever happened?": {
+  "id": "302987568",
+  "name": "What Ever Happened?",
+  "artist": "The Strokes"
+ },
+ "the strokes|ode to the mets": null,
+ "the killers|somebody told me": {
+  "id": "1526194195",
+  "name": "Somebody Told Me",
+  "artist": "The Killers"
+ },
+ "the killers|when you were young": {
+  "id": "1440891558",
+  "name": "When You Were Young",
+  "artist": "The Killers"
+ },
+ "the killers|human": {
+  "id": "1440864350",
+  "name": "Human",
+  "artist": "The Killers"
+ },
+ "the killers|read my mind": {
+  "id": "1440891182",
+  "name": "Read My Mind",
+  "artist": "The Killers"
+ },
+ "the killers|all these things that i've done": {
+  "id": "1526194197",
+  "name": "All These Things That I've Done",
+  "artist": "The Killers"
+ },
+ "the killers|smile like you mean it": {
+  "id": "1526194193",
+  "name": "Smile Like You Mean It",
+  "artist": "The Killers"
+ },
+ "the killers|spaceman": {
+  "id": "1440864356",
+  "name": "Spaceman",
+  "artist": "The Killers"
+ },
+ "the killers|runaways": {
+  "id": "1440891189",
+  "name": "Runaways",
+  "artist": "The Killers"
+ },
+ "the killers|for reasons unknown": {
+  "id": "1440891566",
+  "name": "For Reasons Unknown",
+  "artist": "The Killers"
+ },
+ "the killers|bones": {
+  "id": "1440891579",
+  "name": "Bones",
+  "artist": "The Killers"
+ },
+ "the killers|jenny was a friend of mine": {
+  "id": "1526194191",
+  "name": "Jenny Was a Friend of Mine",
+  "artist": "The Killers"
+ },
+ "the killers|shot at the night": {
+  "id": "1440891343",
+  "name": "Shot At the Night",
+  "artist": "The Killers"
+ },
+ "the killers|the man": {
+  "id": "1440900406",
+  "name": "The Man",
+  "artist": "The Killers"
+ },
+ "the killers|caution": {
+  "id": "1502453962",
+  "name": "Caution",
+  "artist": "The Killers"
+ },
+ "kings of leon|sex on fire": {
+  "id": "290303003",
+  "name": "Sex On Fire",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|use somebody": {
+  "id": "290303018",
+  "name": "Use Somebody",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|molly's chambers": {
+  "id": "255388757",
+  "name": "Molly's Chambers",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|closer": {
+  "id": "290302928",
+  "name": "Closer",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|crawl": {
+  "id": "290303002",
+  "name": "Crawl",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|notion": {
+  "id": "290303027",
+  "name": "Notion",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|revelry": {
+  "id": "290303022",
+  "name": "Revelry",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|pyro": {
+  "id": "457503078",
+  "name": "Pyro",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|radioactive": {
+  "id": "457503076",
+  "name": "Radioactive",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|supersoaker": {
+  "id": "1435640191",
+  "name": "Supersoaker",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|waste a moment": {
+  "id": "1487726835",
+  "name": "Waste a Moment",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|charmer": {
+  "id": "266229596",
+  "name": "Charmer",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|taper jean girl": null,
+ "kings of leon|the bucket": {
+  "id": "1496346264",
+  "name": "The Bucket",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|four kicks": {
+  "id": "1482424966",
+  "name": "Four Kicks",
+  "artist": "Kings of Leon"
+ },
+ "kings of leon|on call": {
+  "id": "1436364871",
+  "name": "On Call",
+  "artist": "Kings of Leon"
+ },
+ "franz ferdinand|take me out": {
+  "id": "315844084",
+  "name": "Take Me Out",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|do you want to": {
+  "id": "488187906",
+  "name": "Do You Want To",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|the dark of the matinée": {
+  "id": "315844089",
+  "name": "The Dark of the Matinée",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|this fire": {
+  "id": "315844111",
+  "name": "This Fire",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|michael": {
+  "id": "315844118",
+  "name": "Michael",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|no you girls": {
+  "id": "1698970681",
+  "name": "No You Girls",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|ulysses": {
+  "id": "1698970680",
+  "name": "Ulysses",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|walk away": {
+  "id": "1840261509",
+  "name": "Walk Away (Remastered)",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|jacqueline": {
+  "id": "315844010",
+  "name": "Jacqueline",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|the fallen": {
+  "id": "80970742",
+  "name": "The Fallen",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|right action": {
+  "id": "810706123",
+  "name": "Right Action",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|evil and a heathen": {
+  "id": "80970756",
+  "name": "Evil and a Heathen",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|lucid dreams": {
+  "id": "1698970679",
+  "name": "Lucid Dreams",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|auf achse": {
+  "id": "315844092",
+  "name": "Auf Achse",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|love illumination": {
+  "id": "660405914",
+  "name": "Love Illumination",
+  "artist": "Franz Ferdinand"
+ },
+ "franz ferdinand|40'": {
+  "id": "315844157",
+  "name": "40'",
+  "artist": "Franz Ferdinand"
+ },
+ "royal blood|figure it out": {
+  "id": "900459313",
+  "name": "Figure It Out",
+  "artist": "Royal Blood"
+ },
+ "royal blood|little monster": {
+  "id": "900459316",
+  "name": "Little Monster",
+  "artist": "Royal Blood"
+ },
+ "royal blood|out of the black": {
+  "id": "900457024",
+  "name": "Out of the Black",
+  "artist": "Royal Blood"
+ },
+ "royal blood|come on over": {
+  "id": "900459312",
+  "name": "Come On Over",
+  "artist": "Royal Blood"
+ },
+ "royal blood|ten tonne skeleton": {
+  "id": "900459319",
+  "name": "Ten Tonne Skeleton",
+  "artist": "Royal Blood"
+ },
+ "royal blood|loose change": {
+  "id": "900459317",
+  "name": "Loose Change",
+  "artist": "Royal Blood"
+ },
+ "royal blood|lights out": {
+  "id": "1222707128",
+  "name": "Lights Out",
+  "artist": "Royal Blood"
+ },
+ "royal blood|how did we get so dark?": {
+  "id": "1222707127",
+  "name": "How Did We Get So Dark?",
+  "artist": "Royal Blood"
+ },
+ "royal blood|i only lie when i love you": {
+  "id": "1222707521",
+  "name": "I Only Lie When I Love You",
+  "artist": "Royal Blood"
+ },
+ "royal blood|typhoons": {
+  "id": "1547968987",
+  "name": "Typhoons",
+  "artist": "Royal Blood"
+ },
+ "royal blood|trouble's coming": {
+  "id": "1547968625",
+  "name": "Trouble's Coming",
+  "artist": "Royal Blood"
+ },
+ "royal blood|boilermaker": {
+  "id": "1547968992",
+  "name": "Boilermaker",
+  "artist": "Royal Blood"
+ },
+ "royal blood|limbo": {
+  "id": "1547968990",
+  "name": "Limbo",
+  "artist": "Royal Blood"
+ },
+ "royal blood|mountains at midnight": {
+  "id": "1687698520",
+  "name": "Mountains At Midnight",
+  "artist": "Royal Blood"
+ },
+ "greta van fleet|highway tune": {
+  "id": "1440900539",
+  "name": "Highway Tune",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|safari song": {
+  "id": "1440900404",
+  "name": "Safari Song",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|black smoke rising": {
+  "id": "1440900719",
+  "name": "Black Smoke Rising",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|when the curtain falls": {
+  "id": "1435351493",
+  "name": "When the Curtain Falls",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|heat above": {
+  "id": "1543008225",
+  "name": "Heat Above",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|age of machine": {
+  "id": "1543008237",
+  "name": "Age of Machine",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|you're the one": {
+  "id": "1435351497",
+  "name": "You're the One",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|lover, leaver (taker, believer)": {
+  "id": "1435351503",
+  "name": "Lover, Leaver (Taker, Believer)",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|meeting the master": {
+  "id": "1680068807",
+  "name": "Meeting The Master",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|sacred the thread": {
+  "id": "1680068686",
+  "name": "Sacred The Thread",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|built by nations": {
+  "id": "1543008232",
+  "name": "Built By Nations",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|edge of darkness": {
+  "id": "1440900521",
+  "name": "Edge of Darkness",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|flower power": {
+  "id": "1440900528",
+  "name": "Flower Power",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|watching over": {
+  "id": "1435351494",
+  "name": "Watching Over",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|light my love": {
+  "id": "1543008609",
+  "name": "Light My Love",
+  "artist": "Greta Van Fleet"
+ },
+ "greta van fleet|caravel": {
+  "id": "1543008611",
+  "name": "Caravel",
+  "artist": "Greta Van Fleet"
+ },
+ "ghost|square hammer": {
+  "id": "1440946831",
+  "name": "Square Hammer",
+  "artist": "Ghost"
+ },
+ "ghost|mary on a cross": {
+  "id": "1767041431",
+  "name": "Mary On A Cross",
+  "artist": "Ghost"
+ },
+ "ghost|cirice": {
+  "id": "1440952303",
+  "name": "Cirice",
+  "artist": "Ghost"
+ },
+ "ghost|dance macabre": {
+  "id": "1368198008",
+  "name": "Dance Macabre",
+  "artist": "Ghost"
+ },
+ "ghost|rats": {
+  "id": "1368197063",
+  "name": "Rats",
+  "artist": "Ghost"
+ },
+ "ghost|kaisarion": {
+  "id": "1603122394",
+  "name": "Kaisarion",
+  "artist": "Ghost"
+ },
+ "ghost|from the pinnacle to the pit": {
+  "id": "1440952301",
+  "name": "From the Pinnacle to the Pit",
+  "artist": "Ghost"
+ },
+ "ghost|year zero": null,
+ "ghost|ritual": {
+  "id": "965388195",
+  "name": "Ritual",
+  "artist": "Ghost"
+ },
+ "ghost|he is": {
+  "id": "1440952307",
+  "name": "He Is",
+  "artist": "Ghost"
+ },
+ "ghost|spillways": {
+  "id": "1603122616",
+  "name": "Spillways",
+  "artist": "Ghost"
+ },
+ "ghost|call me little sunshine": {
+  "id": "1603122623",
+  "name": "Call Me Little Sunshine",
+  "artist": "Ghost"
+ },
+ "ghost|elizabeth": {
+  "id": "965388196",
+  "name": "Elizabeth",
+  "artist": "Ghost"
+ },
+ "ghost|satan prayer": {
+  "id": "965388204",
+  "name": "Satan Prayer",
+  "artist": "Ghost"
+ },
+ "ghost|faith": {
+  "id": "1368197641",
+  "name": "Faith",
+  "artist": "Ghost"
+ },
+ "rammstein|du hast": {
+  "id": "1390562691",
+  "name": "Du hast",
+  "artist": "Rammstein"
+ },
+ "rammstein|sonne": {
+  "id": "1440771250",
+  "name": "Sonne",
+  "artist": "Rammstein"
+ },
+ "rammstein|engel": {
+  "id": "1390562683",
+  "name": "Engel",
+  "artist": "Rammstein"
+ },
+ "rammstein|ich will": {
+  "id": "1440771494",
+  "name": "Ich will",
+  "artist": "Rammstein"
+ },
+ "rammstein|feuer frei!": {
+  "id": "1440771498",
+  "name": "Feuer frei",
+  "artist": "Rammstein"
+ },
+ "rammstein|links 2 3 4": {
+  "id": "1440771243",
+  "name": "Links 2 3 4",
+  "artist": "Rammstein"
+ },
+ "rammstein|mein herz brennt": {
+  "id": "1440771222",
+  "name": "Mein Herz brennt",
+  "artist": "Rammstein"
+ },
+ "rammstein|amerika": {
+  "id": "1440734692",
+  "name": "Amerika",
+  "artist": "Rammstein"
+ },
+ "rammstein|keine lust": {
+  "id": "1440734686",
+  "name": "Keine Lust",
+  "artist": "Rammstein"
+ },
+ "rammstein|rammstein": {
+  "id": "1532029835",
+  "name": "Rammstein",
+  "artist": "Rammstein"
+ },
+ "rammstein|mein teil": {
+  "id": "1440734495",
+  "name": "Mein Teil",
+  "artist": "Rammstein"
+ },
+ "rammstein|ohne dich": {
+  "id": "1440734776",
+  "name": "Ohne dich",
+  "artist": "Rammstein"
+ },
+ "rammstein|benzin": {
+  "id": "1440786146",
+  "name": "Benzin",
+  "artist": "Rammstein"
+ },
+ "rammstein|radio": {
+  "id": "1456790073",
+  "name": "Radio",
+  "artist": "Rammstein"
+ },
+ "rammstein|zick zack": {
+  "id": "1612052149",
+  "name": "Zick Zack",
+  "artist": "Rammstein"
+ },
+ "sabaton|primo victoria": {
+  "id": "1463554292",
+  "name": "Primo Victoria (Sabaton Cruise, 2014, 2nd Set)",
+  "artist": "Sabaton"
+ },
+ "sabaton|the last stand": {
+  "id": "1463626023",
+  "name": "The Last Stand",
+  "artist": "Sabaton"
+ },
+ "sabaton|ghost division": {
+  "id": "1463553670",
+  "name": "Ghost Division (Sabaton Cruise, 2014, 2nd Set)",
+  "artist": "Sabaton"
+ },
+ "sabaton|carolus rex": {
+  "id": "1463553338",
+  "name": "Carolus Rex (Sabaton Cruise, 2014, 1st Set)",
+  "artist": "Sabaton"
+ },
+ "sabaton|swedish pagans": {
+  "id": "1463554093",
+  "name": "Swedish Pagans (Sabaton Cruise, 2014, 2nd Set)",
+  "artist": "Sabaton"
+ },
+ "sabaton|the red baron": {
+  "id": "1459267618",
+  "name": "The Red Baron",
+  "artist": "Sabaton"
+ },
+ "sabaton|bismarck": {
+  "id": "6793164828",
+  "name": "Bismarck",
+  "artist": "Sabaton"
+ },
+ "sabaton|night witches": {
+  "id": "1463552862",
+  "name": "Night Witches (Sabaton Cruise, 2014, 1st Set)",
+  "artist": "Sabaton"
+ },
+ "sabaton|shiroyama": {
+  "id": "1463626219",
+  "name": "Shiroyama",
+  "artist": "Sabaton"
+ },
+ "sabaton|to hell and back": {
+  "id": "1463582585",
+  "name": "To Hell and Back",
+  "artist": "Sabaton"
+ },
+ "sabaton|the price of a mile": {
+  "id": "1463554082",
+  "name": "The Price of a Mile (Sabaton Cruise, 2014, 2nd Set)",
+  "artist": "Sabaton"
+ },
+ "sabaton|attack of the dead men": {
+  "id": "1459267526",
+  "name": "The Attack of the Dead Men",
+  "artist": "Sabaton"
+ },
+ "sabaton|panzerkampf": {
+  "id": "1463624588",
+  "name": "Panzerkampf",
+  "artist": "Sabaton"
+ },
+ "sabaton|40:1": {
+  "id": "1463553805",
+  "name": "40:1 (Sabaton Cruise, 2014, 2nd Set)",
+  "artist": "Sabaton"
+ },
+ "sabaton|uprising": {
+  "id": "1456954201",
+  "name": "Uprising",
+  "artist": "Sabaton"
+ },
+ "halestorm|i miss the misery": {
+  "id": "513677117",
+  "name": "I Miss the Misery",
+  "artist": "Halestorm"
+ },
+ "halestorm|love bites (so do i)": {
+  "id": "513677115",
+  "name": "Love Bites (So Do I)",
+  "artist": "Halestorm"
+ },
+ "halestorm|freak like me": {
+  "id": "629916009",
+  "name": "Freak Like Me",
+  "artist": "Halestorm"
+ },
+ "halestorm|it's not you": {
+  "id": "316138187",
+  "name": "It's Not You",
+  "artist": "Halestorm"
+ },
+ "halestorm|i get off": {
+  "id": "316138208",
+  "name": "I Get Off",
+  "artist": "Halestorm"
+ },
+ "halestorm|mz. hyde": {
+  "id": "513677116",
+  "name": "Mz. Hyde",
+  "artist": "Halestorm"
+ },
+ "halestorm|apocalyptic": {
+  "id": "955207025",
+  "name": "Apocalyptic",
+  "artist": "Halestorm"
+ },
+ "halestorm|amen": {
+  "id": "955207018",
+  "name": "Amen",
+  "artist": "Halestorm"
+ },
+ "halestorm|uncomfortable": {
+  "id": "1389398632",
+  "name": "Uncomfortable",
+  "artist": "Halestorm"
+ },
+ "halestorm|back from the dead": {
+  "id": "1607348397",
+  "name": "Back From The Dead",
+  "artist": "Halestorm"
+ },
+ "halestorm|do not disturb": {
+  "id": "1389160984",
+  "name": "Do Not Disturb",
+  "artist": "Halestorm"
+ },
+ "halestorm|i am the fire": {
+  "id": "955207016",
+  "name": "I Am the Fire",
+  "artist": "Halestorm"
+ },
+ "halestorm|familiar taste of poison": {
+  "id": "316138196",
+  "name": "Familiar Taste of Poison",
+  "artist": "Halestorm"
+ },
+ "halestorm|here's to us": {
+  "id": "513676638",
+  "name": "Here's to Us",
+  "artist": "Halestorm"
+ },
+ "halestorm|mayhem": {
+  "id": "955207021",
+  "name": "Mayhem",
+  "artist": "Halestorm"
+ },
+ "shinedown|45": {
+  "id": "1883873",
+  "name": "45",
+  "artist": "Shinedown"
+ },
+ "shinedown|second chance": {
+  "id": "279812225",
+  "name": "Second Chance",
+  "artist": "Shinedown"
+ },
+ "shinedown|sound of madness": {
+  "id": "279812223",
+  "name": "Sound of Madness",
+  "artist": "Shinedown"
+ },
+ "shinedown|cut the cord": {
+  "id": "1025208844",
+  "name": "Cut the Cord",
+  "artist": "Shinedown"
+ },
+ "shinedown|devour": {
+  "id": "279812100",
+  "name": "Devour",
+  "artist": "Shinedown"
+ },
+ "shinedown|enemies": {
+  "id": "499945674",
+  "name": "Enemies",
+  "artist": "Shinedown"
+ },
+ "shinedown|diamond eyes (boom-lay boom-lay boom)": {
+  "id": "406008438",
+  "name": "Diamond Eyes (Boom-Lay Boom-Lay Boom)",
+  "artist": "Shinedown"
+ },
+ "shinedown|bully": {
+  "id": "499945671",
+  "name": "Bully",
+  "artist": "Shinedown"
+ },
+ "shinedown|simple man": {
+  "id": "321038562",
+  "name": "Simple Man (Rock Version)",
+  "artist": "Shinedown"
+ },
+ "shinedown|fly from the inside": {
+  "id": "321038348",
+  "name": "Fly from the Inside",
+  "artist": "Shinedown"
+ },
+ "shinedown|save me": {
+  "id": "80809256",
+  "name": "Save Me",
+  "artist": "Shinedown"
+ },
+ "shinedown|monsters": {
+  "id": "1352572895",
+  "name": "MONSTERS",
+  "artist": "Shinedown"
+ },
+ "shinedown|burn it down": null,
+ "shinedown|call me": {
+  "id": "279812315",
+  "name": "Call Me",
+  "artist": "Shinedown"
+ },
+ "shinedown|planet zero": {
+  "id": "1606457287",
+  "name": "Planet Zero",
+  "artist": "Shinedown"
+ },
+ "breaking benjamin|the diary of jane": {
+  "id": "1440870739",
+  "name": "The Diary of Jane (Single Version)",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|breath": {
+  "id": "1440872268",
+  "name": "Breath",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|so cold": {
+  "id": "1440809397",
+  "name": "So Cold",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|i will not bow": {
+  "id": "1440809138",
+  "name": "I Will Not Bow",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|polyamorous": {
+  "id": "1440871782",
+  "name": "Polyamorous",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|blow me away": {
+  "id": "1445150297",
+  "name": "Blow Me Away",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|failure": {
+  "id": "1440811201",
+  "name": "Failure",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|sooner or later": {
+  "id": "1440809518",
+  "name": "Sooner or Later",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|until the end": {
+  "id": "1440872286",
+  "name": "Until the End",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|dance with the devil": {
+  "id": "1440872561",
+  "name": "Dance with the Devil",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|angels fall": {
+  "id": "1440811205",
+  "name": "Angels Fall",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|torn in two": {
+  "id": "1428768263",
+  "name": "Torn In Two",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|give me a sign": {
+  "id": "1440809414",
+  "name": "Give Me a Sign",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|red cold river": {
+  "id": "1428766629",
+  "name": "Red Cold River",
+  "artist": "Breaking Benjamin"
+ },
+ "breaking benjamin|ashes of eden": {
+  "id": "1440811263",
+  "name": "Ashes of Eden",
+  "artist": "Breaking Benjamin"
+ },
+ "3 doors down|kryptonite": {
+  "id": "1440664900",
+  "name": "Kryptonite",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|loser": {
+  "id": "1440665092",
+  "name": "Loser",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|duck and run": {
+  "id": "1552033287",
+  "name": "Duck And Run",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|be like that": {
+  "id": "1440831378",
+  "name": "Be Like That",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|when i'm gone": {
+  "id": "1440831116",
+  "name": "When I'm Gone",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|here without you": {
+  "id": "1440831121",
+  "name": "Here Without You",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|away from the sun": {
+  "id": "1440739831",
+  "name": "Away from the Sun",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|the road i'm on": {
+  "id": "1699719169",
+  "name": "The Road I'm On (2023 Remaster)",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|it's not my time": {
+  "id": "1440791127",
+  "name": "It's Not My Time",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|let me go": {
+  "id": "1440831375",
+  "name": "Let Me Go",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|behind those eyes": {
+  "id": "1440784282",
+  "name": "Behind Those Eyes",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|citizen/soldier": {
+  "id": "1440791123",
+  "name": "Citizen/Soldier",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|train": {
+  "id": "1440791119",
+  "name": "Train",
+  "artist": "3 Doors Down"
+ },
+ "3 doors down|better life": {
+  "id": "1452012101",
+  "name": "Better Life",
+  "artist": "3 Doors Down"
+ },
+ "the smashing pumpkins|1979": {
+  "id": "721224621",
+  "name": "1979 (Remastered 2012)",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|bullet with butterfly wings": {
+  "id": "721224400",
+  "name": "Bullet With Butterfly Wings (Remastered 2012)",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|zero": {
+  "id": "1455510955",
+  "name": "Zero (Synth Mix)",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|disarm": {
+  "id": "721207807",
+  "name": "Disarm",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|tonight, tonight": {
+  "id": "721224384",
+  "name": "Tonight, Tonight (Remastered 2012)",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|mayonaise": {
+  "id": "721207988",
+  "name": "Mayonaise",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|siva": {
+  "id": "712732572",
+  "name": "Siva",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|rhinoceros": {
+  "id": "712732575",
+  "name": "Rhinoceros (Edit)",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|geek u.s.a.": {
+  "id": "721207943",
+  "name": "Geek U.S.A.",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|soma": {
+  "id": "721207815",
+  "name": "Soma",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|hummer": {
+  "id": "721207678",
+  "name": "Hummer",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|ava adore": {
+  "id": "1440818949",
+  "name": "Ava Adore",
+  "artist": "The Smashing Pumpkins"
+ },
+ "the smashing pumpkins|stand inside your love": {
+  "id": "712756043",
+  "name": "Stand Inside Your Love",
+  "artist": "The Smashing Pumpkins"
+ },
+ "pixies|where is my mind?": {
+  "id": "1027465608",
+  "name": "Where Is My Mind? (2007 Remaster)",
+  "artist": "Pixies"
+ },
+ "pixies|here comes your man": {
+  "id": "7060447",
+  "name": "Here Comes Your Man",
+  "artist": "Pixies"
+ },
+ "pixies|debaser": {
+  "id": "7060439",
+  "name": "Debaser",
+  "artist": "Pixies"
+ },
+ "pixies|monkey gone to heaven": {
+  "id": "7060451",
+  "name": "Monkey Gone to Heaven",
+  "artist": "Pixies"
+ },
+ "pixies|wave of mutilation": {
+  "id": "7060443",
+  "name": "Wave of Mutilation",
+  "artist": "Pixies"
+ },
+ "pixies|gigantic": {
+  "id": "1027465600",
+  "name": "Gigantic (2007 Remaster)",
+  "artist": "Pixies"
+ },
+ "pixies|hey": {
+  "id": "1025318599",
+  "name": "Hey",
+  "artist": "Pixies"
+ },
+ "pixies|bone machine": {
+  "id": "1027465083",
+  "name": "Bone Machine (2007 Remaster)",
+  "artist": "Pixies"
+ },
+ "pixies|gouge away": {
+  "id": "7060467",
+  "name": "Gouge Away",
+  "artist": "Pixies"
+ },
+ "pixies|velouria": {
+  "id": "1025319106",
+  "name": "Velouria",
+  "artist": "Pixies"
+ },
+ "pixies|caribou": {
+  "id": "266192062",
+  "name": "Caribou",
+  "artist": "Pixies"
+ },
+ "pixies|vamos": {
+  "id": "1027465663",
+  "name": "Vamos (Surfer Rosa) [2007 Remaster]",
+  "artist": "Pixies"
+ },
+ "pixies|u-mass": {
+  "id": "6778538836",
+  "name": "U-Mass (2026 Remaster)",
+  "artist": "Pixies"
+ },
+ "pixies|tame": {
+  "id": "7060441",
+  "name": "Tame",
+  "artist": "Pixies"
+ },
+ "pixies|dig for fire": {
+  "id": "175976571",
+  "name": "Dig for Fire",
+  "artist": "Pixies"
+ },
+ "dinosaur jr.|freak scene": null,
+ "dinosaur jr.|feel the pain": {
+  "id": "1765550586",
+  "name": "Feel the Pain",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|start choppin'": {
+  "id": "1765552008",
+  "name": "Start Choppin'",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|out there": {
+  "id": "1765552005",
+  "name": "Out There",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|the wagon": {
+  "id": "1765554031",
+  "name": "The Wagon",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|little fury things": {
+  "id": "1497701144",
+  "name": "Little Fury Things",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|just like heaven": {
+  "id": "1497701601",
+  "name": "Just Like Heaven",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|get me": {
+  "id": "1765555035",
+  "name": "Get Me (2019 Remaster)",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|budge": {
+  "id": "1481701155",
+  "name": "Budge",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|sludgefeast": {
+  "id": "1497701165",
+  "name": "SludgeFeast",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|kracked": {
+  "id": "1497701151",
+  "name": "Kracked",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|in a jar": {
+  "id": "1497701336",
+  "name": "In a Jar",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|repulsion": {
+  "id": "1481701464",
+  "name": "Repulsion",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|almost ready": {
+  "id": "1481888765",
+  "name": "Almost Ready",
+  "artist": "Dinosaur Jr."
+ },
+ "dinosaur jr.|watch the corners": {
+  "id": "546791511",
+  "name": "Watch the Corners",
+  "artist": "Dinosaur Jr."
+ },
+ "the smiths|how soon is now?": {
+  "id": "803460064",
+  "name": "How Soon Is Now? (Single Edit)",
+  "artist": "The Smiths"
+ },
+ "the smiths|this charming man": {
+  "id": "799995891",
+  "name": "This Charming Man",
+  "artist": "The Smiths"
+ },
+ "the smiths|there is a light that never goes out": {
+  "id": "800157892",
+  "name": "There Is a Light That Never Goes Out",
+  "artist": "The Smiths"
+ },
+ "the smiths|bigmouth strikes again": {
+  "id": "1257810946",
+  "name": "Bigmouth Strikes Again",
+  "artist": "The Smiths"
+ },
+ "the smiths|panic": {
+  "id": "802231070",
+  "name": "Panic",
+  "artist": "The Smiths"
+ },
+ "the smiths|the boy with the thorn in his side": {
+  "id": "800145908",
+  "name": "The Boy with the Thorn In His Side",
+  "artist": "The Smiths"
+ },
+ "the smiths|heaven knows i'm miserable now": {
+  "id": "799980298",
+  "name": "Heaven Knows I'm Miserable Now",
+  "artist": "The Smiths"
+ },
+ "the smiths|ask": {
+  "id": "802231077",
+  "name": "Ask (Remix)",
+  "artist": "The Smiths"
+ },
+ "the smiths|william, it was really nothing": {
+  "id": "799969776",
+  "name": "William, It Was Really Nothing",
+  "artist": "The Smiths"
+ },
+ "the smiths|what difference does it make?": {
+  "id": "799995894",
+  "name": "What Difference Does It Make?",
+  "artist": "The Smiths"
+ },
+ "the smiths|still ill": {
+  "id": "803460029",
+  "name": "Still Ill (John Peel Session, 9/14/83)",
+  "artist": "The Smiths"
+ },
+ "the smiths|hand in glove": {
+  "id": "799995893",
+  "name": "Hand In Glove",
+  "artist": "The Smiths"
+ },
+ "the smiths|girlfriend in a coma": {
+  "id": "799980762",
+  "name": "Girlfriend In a Coma",
+  "artist": "The Smiths"
+ },
+ "the smiths|shoplifters of the world unite": {
+  "id": "802231066",
+  "name": "Shoplifters of the World Unite",
+  "artist": "The Smiths"
+ },
+ "the smiths|stop me if you think you've heard this one before": {
+  "id": "799980763",
+  "name": "Stop Me If You Think You've Heard This One Before",
+  "artist": "The Smiths"
+ },
+ "the police|every breath you take": {
+  "id": "1440882897",
+  "name": "Every Breath You Take",
+  "artist": "The Police"
+ },
+ "the police|message in a bottle": {
+  "id": "1440744163",
+  "name": "Message In A Bottle (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|roxanne": {
+  "id": "1440883524",
+  "name": "Roxanne",
+  "artist": "The Police"
+ },
+ "the police|walking on the moon": {
+  "id": "1440744171",
+  "name": "Walking On The Moon (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|every little thing she does is magic": {
+  "id": "1440754954",
+  "name": "Every Little Thing She Does Is Magic (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|don't stand so close to me": {
+  "id": "1440637314",
+  "name": "Don't Stand So Close to Me (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|synchronicity ii": {
+  "id": "1440674159",
+  "name": "Synchronicity II (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|king of pain": {
+  "id": "1440674163",
+  "name": "King Of Pain (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|so lonely": {
+  "id": "1440797607",
+  "name": "So Lonely (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|can't stand losing you": {
+  "id": "1471250282",
+  "name": "Can't Stand Losing You",
+  "artist": "The Police"
+ },
+ "the police|spirits in the material world": {
+  "id": "1440754951",
+  "name": "Spirits in the Material World (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|driven to tears": {
+  "id": "1440637318",
+  "name": "Driven to Tears (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|next to you": {
+  "id": "1440797197",
+  "name": "Next To You (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|bring on the night": {
+  "id": "1440744167",
+  "name": "Bring On The Night (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "the police|de do do do, de da da da": {
+  "id": "1440637648",
+  "name": "De Do Do Do, De Da Da Da (Remastered 2003)",
+  "artist": "The Police"
+ },
+ "sex pistols|anarchy in the u.k.": {
+  "id": "266317279",
+  "name": "Anarchy In the U.K.",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|god save the queen": {
+  "id": "266317271",
+  "name": "God Save the Queen",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|pretty vacant": {
+  "id": "266317301",
+  "name": "Pretty Vacant",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|holidays in the sun": {
+  "id": "266317246",
+  "name": "Holidays In the Sun",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|bodies": {
+  "id": "1625725460",
+  "name": "Bodies (Remastered 2007)",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|no feelings": {
+  "id": "266317260",
+  "name": "No Feelings",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|emi": {
+  "id": "266317434",
+  "name": "EMI",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|problems": {
+  "id": "266317265",
+  "name": "Problems",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|liar": {
+  "id": "266317262",
+  "name": "Liar",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|submission": {
+  "id": "266317288",
+  "name": "Submission",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|new york": {
+  "id": "1625725819",
+  "name": "New York (Remastered 2007)",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|seventeen": {
+  "id": "266317277",
+  "name": "Seventeen",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|silly thing": {
+  "id": "1440807227",
+  "name": "Silly Thing",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|satellite": {
+  "id": "1625726068",
+  "name": "Satellite (Remastered 2012)",
+  "artist": "Sex Pistols"
+ },
+ "sex pistols|something else": {
+  "id": "1440807233",
+  "name": "Something Else",
+  "artist": "Sex Pistols"
+ },
+ "bob dylan|blowin' in the wind": {
+  "id": "190758932",
+  "name": "Blowin' In the Wind",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|the times they are a-changin'": {
+  "id": "159476284",
+  "name": "The Times They Are A-Changin'",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|don't think twice, it's all right": {
+  "id": "190759866",
+  "name": "Don't Think Twice, It's All Right",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|knockin' on heaven's door": {
+  "id": "717157149",
+  "name": "Knockin' On Heaven's Door",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|mr. tambourine man": {
+  "id": "177965612",
+  "name": "Mr. Tambourine Man",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|all along the watchtower": {
+  "id": "181457445",
+  "name": "All Along the Watchtower",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|tangled up in blue": {
+  "id": "158320843",
+  "name": "Tangled Up In Blue",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|it ain't me babe": {
+  "id": "198163598",
+  "name": "It Ain't Me Babe",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|girl from the north country": {
+  "id": "190758937",
+  "name": "Girl from the North Country",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|shelter from the storm": {
+  "id": "158321362",
+  "name": "Shelter from the Storm",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|hurricane": {
+  "id": "157451654",
+  "name": "Hurricane",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|lay lady lay": {
+  "id": "177981171",
+  "name": "Lay, Lady, Lay",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|like a rolling stone": {
+  "id": "201281527",
+  "name": "Like a Rolling Stone",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|subterranean homesick blues": {
+  "id": "177964600",
+  "name": "Subterranean Homesick Blues",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|highway 61 revisited": {
+  "id": "201283479",
+  "name": "Highway 61 Revisited",
+  "artist": "Bob Dylan"
+ },
+ "bob dylan|just like a woman": {
+  "id": "178051228",
+  "name": "Just Like a Woman",
+  "artist": "Bob Dylan"
+ },
+ "simon & garfunkel|mrs. robinson": {
+  "id": "1463652181",
+  "name": "Mrs. Robinson (From \"The Graduate\" Soundtrack)",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|scarborough fair/canticle": {
+  "id": "1467438670",
+  "name": "Scarborough Fair / Canticle",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|the boxer": {
+  "id": "324127939",
+  "name": "The Boxer",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|cecilia": {
+  "id": "324127936",
+  "name": "Cecilia",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|april come she will": {
+  "id": "192480540",
+  "name": "April Come She Will",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|homeward bound": {
+  "id": "1467438677",
+  "name": "Homeward Bound",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|kathy's song": {
+  "id": "192480401",
+  "name": "Kathy's Song",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|the 59th street bridge song (feelin' groovy)": {
+  "id": "1467438682",
+  "name": "The 59th Street Bridge Song (Feelin' Groovy)",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|america": {
+  "id": "203303587",
+  "name": "America",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|leaves that are green": {
+  "id": "192480374",
+  "name": "Leaves That Are Green",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|for emily, whenever i may find her": {
+  "id": "1463665132",
+  "name": "For Emily, Whenever I May Find Her",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|anji": {
+  "id": "192480432",
+  "name": "Anji",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|bookends theme": {
+  "id": "203304137",
+  "name": "Bookends Theme",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|i am a rock": {
+  "id": "192480546",
+  "name": "I Am a Rock",
+  "artist": "Simon & Garfunkel"
+ },
+ "simon & garfunkel|a hazy shade of winter": {
+  "id": "203304629",
+  "name": "A Hazy Shade of Winter",
+  "artist": "Simon & Garfunkel"
+ },
+ "cat stevens|father and son": {
+  "id": "1535561410",
+  "name": "Father and Son",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|moonshadow": {
+  "id": "1586793881",
+  "name": "Moonshadow",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|peace train": {
+  "id": "1586832573",
+  "name": "Peace Train",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|morning has broken": {
+  "id": "1586832570",
+  "name": "Morning Has Broken",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|the first cut is the deepest": {
+  "id": "1547618672",
+  "name": "The First Cut Is The Deepest",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|lady d'arbanville": {
+  "id": "1535551598",
+  "name": "Lady D'Arbanville (Remastered 2020)",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|where do the children play?": {
+  "id": "1535560796",
+  "name": "Where Do the Children Play?",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|hard headed woman": {
+  "id": "1535558725",
+  "name": "Hard Headed Woman (Remastered 2020)",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|trouble": {
+  "id": "1535546908",
+  "name": "Trouble",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|if you want to sing out, sing out": {
+  "id": "1535560533",
+  "name": "If You Want To Sing Out, Sing Out",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|oh very young": {
+  "id": "1652311499",
+  "name": "Oh Very Young",
+  "artist": "Cat Stevens Experience"
+ },
+ "cat stevens|how can i tell you": {
+  "id": "1831557362",
+  "name": "How Can I Tell You (Remastered 2021)",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|miles from nowhere": {
+  "id": "1535559513",
+  "name": "Miles from Nowhere",
+  "artist": "Cat Stevens"
+ },
+ "cat stevens|into white": {
+  "id": "1535561528",
+  "name": "Into White (Cat Stevens in Concert / 1971)",
+  "artist": "Cat Stevens"
+ },
+ "james taylor|fire and rain": {
+  "id": "1480026462",
+  "name": "Fire and Rain",
+  "artist": "James Taylor"
+ },
+ "james taylor|carolina in my mind": {
+  "id": "320083852",
+  "name": "Carolina In My Mind (1976 Version)",
+  "artist": "James Taylor"
+ },
+ "james taylor|sweet baby james": {
+  "id": "1480026455",
+  "name": "Sweet Baby James",
+  "artist": "James Taylor"
+ },
+ "james taylor|country road": {
+  "id": "1480026460",
+  "name": "Country Road",
+  "artist": "James Taylor"
+ },
+ "james taylor|you've got a friend": {
+  "id": "1485665387",
+  "name": "You've Got a Friend",
+  "artist": "James Taylor"
+ },
+ "james taylor|shower the people": {
+  "id": "320084037",
+  "name": "Shower the People",
+  "artist": "James Taylor"
+ },
+ "james taylor|something in the way she moves": {
+  "id": "320083843",
+  "name": "Something In the Way She Moves (1976 Version)",
+  "artist": "James Taylor"
+ },
+ "james taylor|copperline": {
+  "id": "169612866",
+  "name": "Copperline",
+  "artist": "James Taylor"
+ },
+ "james taylor|mexico": {
+  "id": "320084033",
+  "name": "Mexico",
+  "artist": "James Taylor"
+ },
+ "james taylor|handy man": {
+  "id": "190448698",
+  "name": "Handy Man",
+  "artist": "James Taylor"
+ },
+ "james taylor|don't let me be lonely tonight": {
+  "id": "1485664650",
+  "name": "Don't Let Me Be Lonely Tonight",
+  "artist": "James Taylor"
+ },
+ "james taylor|long ago and far away": {
+  "id": "1463855944",
+  "name": "Long Ago and Far Away",
+  "artist": "James Taylor"
+ },
+ "james taylor|your smiling face": {
+  "id": "190448243",
+  "name": "Your Smiling Face",
+  "artist": "James Taylor"
+ },
+ "james taylor|how sweet it is (to be loved by you)": {
+  "id": "320084024",
+  "name": "How Sweet It Is (To Be Loved By You)",
+  "artist": "James Taylor"
+ },
+ "james taylor|steamroller": {
+  "id": "1480026459",
+  "name": "Steamroller",
+  "artist": "James Taylor"
+ },
+ "ed sheeran|the a team": {
+  "id": "448213995",
+  "name": "The A Team",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|perfect": {
+  "id": "1193701400",
+  "name": "Perfect",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|photograph": {
+  "id": "1050204626",
+  "name": "Photograph",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|lego house": {
+  "id": "448214023",
+  "name": "Lego House",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|give me love": {
+  "id": "448214026",
+  "name": "Give Me Love",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|sing": {
+  "id": "1050204619",
+  "name": "Sing",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|don't": {
+  "id": "1050204624",
+  "name": "Don't",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|tenerife sea": {
+  "id": "1050204628",
+  "name": "Tenerife Sea",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|kiss me": {
+  "id": "448214025",
+  "name": "Kiss Me",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|happier": {
+  "id": "1193701439",
+  "name": "Happier",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|afterglow": {
+  "id": "1545341251",
+  "name": "Afterglow",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|galway girl": {
+  "id": "1193701436",
+  "name": "Galway Girl",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|you need me, i don't need you": null,
+ "ed sheeran|thinking out loud": {
+  "id": "1050204631",
+  "name": "Thinking Out Loud",
+  "artist": "Ed Sheeran"
+ },
+ "ed sheeran|castle on the hill": {
+  "id": "1193701328",
+  "name": "Castle on the Hill",
+  "artist": "Ed Sheeran"
+ },
+ "jack johnson|better together": {
+  "id": "1440857786",
+  "name": "Better Together",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|banana pancakes": {
+  "id": "1440857795",
+  "name": "Banana Pancakes",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|upside down": {
+  "id": "1469577741",
+  "name": "Upside Down",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|sitting, waiting, wishing": {
+  "id": "1440768770",
+  "name": "Sitting, Waiting, Wishing",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|flake": {
+  "id": "906900983",
+  "name": "Flake",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|bubble toes": {
+  "id": "906900985",
+  "name": "Bubble Toes",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|taylor": {
+  "id": "1440854052",
+  "name": "Taylor",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|constellations": {
+  "id": "1440857918",
+  "name": "Constellations",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|do you remember": {
+  "id": "1440768943",
+  "name": "Do You Remember",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|never know": {
+  "id": "1440768700",
+  "name": "Never Know",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|mudfootball": {
+  "id": "906901030",
+  "name": "Mudfootball (For Moe Lerner)",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|times like these": {
+  "id": "1440764260",
+  "name": "Times Like These",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|good people": {
+  "id": "1440857797",
+  "name": "Good People",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|breakdown": {
+  "id": "1440857908",
+  "name": "Breakdown",
+  "artist": "Jack Johnson"
+ },
+ "jack johnson|if i had eyes": {
+  "id": "1440855373",
+  "name": "If I Had Eyes",
+  "artist": "Jack Johnson"
+ },
+ "coldplay|yellow": {
+  "id": "1122782283",
+  "name": "Yellow",
+  "artist": "Coldplay"
+ },
+ "coldplay|shiver": {
+  "id": "1122782278",
+  "name": "Shiver",
+  "artist": "Coldplay"
+ },
+ "coldplay|don't panic": {
+  "id": "1122782218",
+  "name": "Don't Panic",
+  "artist": "Coldplay"
+ },
+ "coldplay|sparks": {
+  "id": "1122782281",
+  "name": "Sparks",
+  "artist": "Coldplay"
+ },
+ "coldplay|in my place": {
+  "id": "1122776153",
+  "name": "In My Place",
+  "artist": "Coldplay"
+ },
+ "coldplay|god put a smile upon your face": {
+  "id": "1122776154",
+  "name": "God Put a Smile Upon Your Face",
+  "artist": "Coldplay"
+ },
+ "coldplay|clocks": {
+  "id": "1122776156",
+  "name": "Clocks",
+  "artist": "Coldplay"
+ },
+ "coldplay|the scientist": {
+  "id": "1122776155",
+  "name": "The Scientist",
+  "artist": "Coldplay"
+ },
+ "coldplay|fix you": {
+  "id": "1123076826",
+  "name": "Fix You",
+  "artist": "Coldplay"
+ },
+ "coldplay|speed of sound": {
+  "id": "1123076830",
+  "name": "Speed of Sound",
+  "artist": "Coldplay"
+ },
+ "coldplay|talk": {
+  "id": "1123076827",
+  "name": "Talk",
+  "artist": "Coldplay"
+ },
+ "coldplay|viva la vida": {
+  "id": "1122773680",
+  "name": "Viva La Vida",
+  "artist": "Coldplay"
+ },
+ "coldplay|violet hill": {
+  "id": "1122778618",
+  "name": "Violet Hill",
+  "artist": "Coldplay"
+ },
+ "coldplay|lovers in japan": {
+  "id": "1122778650",
+  "name": "Lovers In Japan (Osaka Sun Mix)",
+  "artist": "Coldplay"
+ },
+ "coldplay|charlie brown": {
+  "id": "726373150",
+  "name": "Charlie Brown",
+  "artist": "Coldplay"
+ },
+ "snow patrol|chasing cars": {
+  "id": "1440758864",
+  "name": "Chasing Cars",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|run": {
+  "id": "1673626838",
+  "name": "Run",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|spitting games": {
+  "id": "1440792763",
+  "name": "Spitting Games",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|chocolate": {
+  "id": "1673626837",
+  "name": "Chocolate",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|signal fire": {
+  "id": "1440792595",
+  "name": "Signal Fire",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|open your eyes": {
+  "id": "1440759164",
+  "name": "Open Your Eyes",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|hands open": {
+  "id": "1442491767",
+  "name": "Hands Open",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|you're all i have": {
+  "id": "1443301181",
+  "name": "You're All I Have",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|take back the city": {
+  "id": "1452851028",
+  "name": "Take Back the City",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|shut your eyes": {
+  "id": "1443301197",
+  "name": "Shut Your Eyes",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|set the fire to the third bar": {
+  "id": "1440759061",
+  "name": "Set the Fire to the Third Bar (feat. Martha Wainwright)",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|crack the shutters": {
+  "id": "1452865427",
+  "name": "Crack the Shutters",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|called out in the dark": {
+  "id": "1440795884",
+  "name": "Called Out in the Dark",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|make this go on forever": {
+  "id": "1443301362",
+  "name": "Make This Go On Forever",
+  "artist": "Snow Patrol"
+ },
+ "snow patrol|how to be dead": {
+  "id": "1673626821",
+  "name": "How To Be Dead",
+  "artist": "Snow Patrol"
+ },
+ "joan jett & the blackhearts|real wild child (wild one)": {
+  "id": "1871157026",
+  "name": "Real Wild Child",
+  "artist": "Joan Jett & The Blackhearts"
+ },
+ "pat benatar|hit me with your best shot": {
+  "id": "721229923",
+  "name": "Hit Me With Your Best Shot",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|heartbreaker": {
+  "id": "721229947",
+  "name": "Heartbreaker",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|love is a battlefield": {
+  "id": "1445835626",
+  "name": "Love Is a Battlefield (Remastered)",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|we belong": {
+  "id": "716136071",
+  "name": "We Belong",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|promises in the dark": {
+  "id": "1443184881",
+  "name": "Promises in the Dark",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|shadows of the night": {
+  "id": "724213624",
+  "name": "Shadows of the Night",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|treat me right": {
+  "id": "1440822797",
+  "name": "Treat Me Right",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|fire and ice": {
+  "id": "1455386506",
+  "name": "Fire and Ice",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|invincible": {
+  "id": "721229935",
+  "name": "Invincible",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|hell is for children": {
+  "id": "1440822814",
+  "name": "Hell Is For Children",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|you better run": {
+  "id": "1440822803",
+  "name": "You Better Run",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|all fired up": {
+  "id": "716013593",
+  "name": "All Fired Up",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|sex as a weapon": {
+  "id": "721299394",
+  "name": "Sex As a Weapon",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|no you don't": {
+  "id": "1445878082",
+  "name": "No You Don't",
+  "artist": "Pat Benatar"
+ },
+ "pat benatar|little too late": {
+  "id": "1450444284",
+  "name": "Little Too Late (Remastered)",
+  "artist": "Pat Benatar"
+ },
+ "alice cooper|i'm eighteen": {
+  "id": "40458539",
+  "name": "I'm Eighteen",
+  "artist": "Alice Cooper"
+ },
+ "alice cooper|under my wheels": {
+  "id": "40458513",
+  "name": "Under My Wheels",
+  "artist": "Alice Cooper"
+ },
+ "alice cooper|billion dollar babies": {
+  "id": "40458493",
+  "name": "Billion Dollar Babies",
+  "artist": "Alice Cooper"
+ },
+ "alice cooper|elected": {
+  "id": "1445281956",
+  "name": "Elected (Alice Cooper for President 2016)",
+  "artist": "Alice Cooper"
+ },
+ "alice cooper|be my lover": {
+  "id": "40458516",
+  "name": "Be My Lover",
+  "artist": "Alice Cooper"
+ },
+ "alice cooper|is it my body": {
+  "id": "380050992",
+  "name": "Is It My Body",
+  "artist": "Alice Cooper"
+ },
+ "alice cooper|ballad of dwight fry": {
+  "id": "40458553",
+  "name": "Ballad of Dwight Fry",
+  "artist": "Alice Cooper"
+ },
+ "bad company|can't get enough": {
+  "id": "968636447",
+  "name": "Can't Get Enough",
+  "artist": "Bad Company"
+ },
+ "bad company|feel like makin' love": {
+  "id": "968637158",
+  "name": "Feel Like Makin' Love",
+  "artist": "Bad Company"
+ },
+ "bad company|shooting star": {
+  "id": "968637160",
+  "name": "Shooting Star",
+  "artist": "Bad Company"
+ },
+ "bad company|bad company": {
+  "id": "978942755",
+  "name": "Bad Company",
+  "artist": "Bad Company"
+ },
+ "bad company|rock 'n' roll fantasy": {
+  "id": "318619655",
+  "name": "Rock 'N' Roll Fantasy",
+  "artist": "Bad Company"
+ },
+ "bad company|ready for love": {
+  "id": "978942693",
+  "name": "Ready for Love",
+  "artist": "Bad Company"
+ },
+ "bad company|movin' on": {
+  "id": "968636453",
+  "name": "Movin' On",
+  "artist": "Bad Company"
+ },
+ "bad company|good lovin' gone bad": {
+  "id": "968637157",
+  "name": "Good Lovin' Gone Bad",
+  "artist": "Bad Company"
+ },
+ "bad company|run with the pack": {
+  "id": "1210195426",
+  "name": "Run With the Pack (Remastered)",
+  "artist": "Bad Company"
+ },
+ "bad company|burnin' sky": {
+  "id": "1210195655",
+  "name": "Burnin' Sky (Remastered)",
+  "artist": "Bad Company"
+ },
+ "bad company|silver, blue & gold": {
+  "id": "1210195427",
+  "name": "Silver, Blue & Gold (Remastered)",
+  "artist": "Bad Company"
+ },
+ "bad company|seagull": {
+  "id": "978942758",
+  "name": "Seagull",
+  "artist": "Bad Company"
+ },
+ "bad company|honey child": {
+  "id": "1210195441",
+  "name": "Honey Child (Early Mix, Alternative Guitar Solo)",
+  "artist": "Bad Company"
+ },
+ "bad company|rock steady": {
+  "id": "968636448",
+  "name": "Rock Steady",
+  "artist": "Bad Company"
+ },
+ "bad company|live for the music": null,
+ "free|all right now": {
+  "id": "1440833833",
+  "name": "All Right Now",
+  "artist": "Free"
+ },
+ "free|wishing well": {
+  "id": "1443134752",
+  "name": "Wishing Well",
+  "artist": "Free"
+ },
+ "free|fire and water": {
+  "id": "1440913475",
+  "name": "Fire and Water",
+  "artist": "Free"
+ },
+ "free|the hunter": {
+  "id": "1442950726",
+  "name": "The Hunter",
+  "artist": "Free"
+ },
+ "free|mr. big": {
+  "id": "1440833733",
+  "name": "Mr. Big",
+  "artist": "Free"
+ },
+ "free|be my friend": {
+  "id": "1445887093",
+  "name": "Be My Friend",
+  "artist": "Free"
+ },
+ "free|the stealer": {
+  "id": "1440913677",
+  "name": "The Stealer",
+  "artist": "Free"
+ },
+ "free|my brother jake": {
+  "id": "1445887421",
+  "name": "My Brother Jake (Single Mono Mix)",
+  "artist": "Free"
+ },
+ "free|little bit of love": {
+  "id": "1443209127",
+  "name": "Little Bit of Love",
+  "artist": "Free"
+ },
+ "free|i'm a mover": {
+  "id": "1440913178",
+  "name": "I'm a Mover",
+  "artist": "Free"
+ },
+ "free|heavy load": {
+  "id": "1440833725",
+  "name": "Heavy Load",
+  "artist": "Free"
+ },
+ "free|walk in my shadow": {
+  "id": "1440913464",
+  "name": "Walk In My Shadow",
+  "artist": "Free"
+ },
+ "free|oh i wept": {
+  "id": "1452856686",
+  "name": "Oh I Wept",
+  "artist": "Free"
+ },
+ "free|woman": {
+  "id": "1444193874",
+  "name": "Woman",
+  "artist": "Free"
+ },
+ "free|come together in the morning": {
+  "id": "1440913855",
+  "name": "Come Together In the Morning",
+  "artist": "Free"
+ },
+ "mountain|mississippi queen": {
+  "id": "157308057",
+  "name": "Mississippi Queen",
+  "artist": "Mountain"
+ },
+ "mountain|nantucket sleighride": {
+  "id": "197898700",
+  "name": "Nantucket Sleighride (To Owen Coffin)",
+  "artist": "Mountain"
+ },
+ "mountain|never in my life": {
+  "id": "157308079",
+  "name": "Never In My Life",
+  "artist": "Mountain"
+ },
+ "mountain|theme for an imaginary western": {
+  "id": "157430897",
+  "name": "Theme for an Imaginary Western",
+  "artist": "Mountain"
+ },
+ "mountain|for yasgur's farm": {
+  "id": "157308098",
+  "name": "For Yasgur's Farm",
+  "artist": "Mountain"
+ },
+ "mountain|long red": {
+  "id": "178075492",
+  "name": "Long Red",
+  "artist": "Mountain"
+ },
+ "mountain|don't look around": {
+  "id": "178074992",
+  "name": "Don't Look Around",
+  "artist": "Mountain"
+ },
+ "mountain|travellin' in the dark": {
+  "id": "197898712",
+  "name": "Travellin' In the Dark (To E.M.P.)",
+  "artist": "Mountain"
+ },
+ "mountain|sittin' on a rainbow": {
+  "id": "157308331",
+  "name": "Sittin' On a Rainbow",
+  "artist": "Mountain"
+ },
+ "mountain|silver paper": {
+  "id": "178075823",
+  "name": "Silver Paper",
+  "artist": "Mountain"
+ },
+ "mountain|southbound train": {
+  "id": "157449878",
+  "name": "Southbound Train",
+  "artist": "Mountain"
+ },
+ "mountain|crossroader": {
+  "id": "178075308",
+  "name": "Crossroader",
+  "artist": "Mountain"
+ },
+ "mountain|dreams of milk and honey": {
+  "id": "170477812",
+  "name": "Dreams Of Milk And Honey",
+  "artist": "Mountain"
+ },
+ "mountain|blood of the sun": {
+  "id": "157431030",
+  "name": "Blood of the Sun",
+  "artist": "Mountain"
+ },
+ "mountain|taunta (sammy's tune)": {
+  "id": "178074280",
+  "name": "Taunta (Sammy's Tune)",
+  "artist": "Mountain"
+ },
+ "steppenwolf|magic carpet ride": {
+  "id": "1442852056",
+  "name": "Magic Carpet Ride",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|the pusher": {
+  "id": "1440860186",
+  "name": "The Pusher",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|sookie sookie": {
+  "id": "1440859877",
+  "name": "Sookie Sookie",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|rock me": {
+  "id": "1443110269",
+  "name": "Rock Me",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|monster": {
+  "id": "1425254226",
+  "name": "Monster",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|hey lawdy mama": {
+  "id": "1425254221",
+  "name": "Hey Lawdy Mama",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|snowblind friend": {
+  "id": "1442983642",
+  "name": "Snowblind Friend (feat. John Kay)",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|move over": {
+  "id": "1469579142",
+  "name": "Move Over",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|screaming night hog": {
+  "id": "1425254537",
+  "name": "Screaming Night Hog",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|desperation": {
+  "id": "1440860184",
+  "name": "Desperation",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|jupiter's child": {
+  "id": "1434895494",
+  "name": "Jupiter's Child",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|it's never too late": {
+  "id": "1425255431",
+  "name": "It's Never Too Late",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|tighten up your wig": {
+  "id": "1442851687",
+  "name": "Tighten Up Your Wig",
+  "artist": "Steppenwolf"
+ },
+ "steppenwolf|don't step on the grass, sam": {
+  "id": "1444490343",
+  "name": "Don't Step On the Grass, Sam",
+  "artist": "Steppenwolf"
+ },
+ "grand funk railroad|we're an american band": {
+  "id": "724670493",
+  "name": "We're An American Band (Remastered 2002)",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|i'm your captain / closer to home": {
+  "id": "715528729",
+  "name": "I'm Your Captain / Closer to Home (Medley)",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|some kind of wonderful": {
+  "id": "715534872",
+  "name": "Some Kind of Wonderful",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|the loco-motion": {
+  "id": "715534889",
+  "name": "The Loco-Motion",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|footstompin' music": {
+  "id": "724773189",
+  "name": "Footstompin' Music",
+  "artist": "Grand Funk"
+ },
+ "grand funk railroad|inside looking out": {
+  "id": "723537344",
+  "name": "Inside Looking Out",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|heartbreaker": {
+  "id": "724475824",
+  "name": "Heartbreaker",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|mean mistreater": {
+  "id": "716330589",
+  "name": "Mean Mistreater",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|time machine": {
+  "id": "716330068",
+  "name": "Time Machine",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|are you ready": {
+  "id": "724475594",
+  "name": "Are You Ready",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|paranoid": {
+  "id": "723537263",
+  "name": "Paranoid",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|bad time": {
+  "id": "724530169",
+  "name": "Bad Time",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|walk like a man": {
+  "id": "724670741",
+  "name": "Walk Like A Man (You Can Call Me Your Man) [Remastered 2002]",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|shinin' on": {
+  "id": "724793970",
+  "name": "Shinin' On (2002 Remix)",
+  "artist": "Grand Funk Railroad"
+ },
+ "grand funk railroad|rock & roll soul": {
+  "id": "715534887",
+  "name": "Rock & Roll Soul",
+  "artist": "Grand Funk Railroad"
+ },
+ "ted nugent|stranglehold": {
+  "id": "197914626",
+  "name": "Stranglehold",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|cat scratch fever": {
+  "id": "260302358",
+  "name": "Cat Scratch Fever",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|wango tango": {
+  "id": "197914792",
+  "name": "Wango Tango",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|free-for-all": {
+  "id": "158702041",
+  "name": "Free-for-All",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|great white buffalo": {
+  "id": "103021686",
+  "name": "The Great White Buffalo",
+  "artist": "Ted Nugent & The Amboy Dukes"
+ },
+ "ted nugent|dog eat dog": {
+  "id": "399053837",
+  "name": "Dog Eat Dog",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|motor city madhouse": {
+  "id": "405596560",
+  "name": "Motor City Madhouse",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|just what the doctor ordered": {
+  "id": "405596556",
+  "name": "Just What the Doctor Ordered",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|hey baby": {
+  "id": "197914634",
+  "name": "Hey Baby",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|snakeskin cowboys": {
+  "id": "405596557",
+  "name": "Snakeskin Cowboys",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|paralyzed": {
+  "id": "158504292",
+  "name": "Paralyzed",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|yank me, crank me": {
+  "id": "171108017",
+  "name": "Yank Me, Crank Me",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|wang dang sweet poontang": {
+  "id": "157436711",
+  "name": "Wang Dang Sweet Poontang",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|stormtroopin'": {
+  "id": "405596554",
+  "name": "Stormtroopin'",
+  "artist": "Ted Nugent"
+ },
+ "ted nugent|turn it up": {
+  "id": "1663579737",
+  "name": "Turn It Up (Ted Guide Vocal)",
+  "artist": "Ted Nugent"
+ },
+ "golden earring|radar love": {
+  "id": "81667968",
+  "name": "Radar Love",
+  "artist": "Golden Earring"
+ },
+ "golden earring|twilight zone": {
+  "id": "98590213",
+  "name": "Twilight Zone",
+  "artist": "Golden Earring"
+ },
+ "golden earring|when the lady smiles": {
+  "id": "1775143317",
+  "name": "When the Lady Smiles (Remastered)",
+  "artist": "Golden Earring"
+ },
+ "golden earring|candy's going bad": {
+  "id": "1468208648",
+  "name": "Candy's Going Bad",
+  "artist": "Golden Earring"
+ },
+ "golden earring|she flies on strange wings": {
+  "id": "139104867",
+  "name": "She Flies On Strange Wings",
+  "artist": "Golden Earring"
+ },
+ "golden earring|back home": {
+  "id": "81489130",
+  "name": "Back Home",
+  "artist": "Golden Earring"
+ },
+ "golden earring|going to the run": {
+  "id": "297374420",
+  "name": "Going to the Run",
+  "artist": "Golden Earring"
+ },
+ "golden earring|long blond animal": {
+  "id": "98589117",
+  "name": "Long Blond Animal",
+  "artist": "Golden Earring"
+ },
+ "golden earring|vanilla queen": {
+  "id": "1600691245",
+  "name": "Vanilla Queen (Remastered)",
+  "artist": "Golden Earring"
+ },
+ "golden earring|kill me (ce soir)": {
+  "id": "1807768972",
+  "name": "Kill Me (Ce Soir) [Remastered]",
+  "artist": "Golden Earring"
+ },
+ "golden earring|bombay": {
+  "id": "98588038",
+  "name": "Bombay",
+  "artist": "Golden Earring"
+ },
+ "status quo|pictures of matchstick men": {
+  "id": "947061085",
+  "name": "Pictures of Matchstick Men (Aquostic Studio Version)",
+  "artist": "Status Quo"
+ },
+ "status quo|caroline": {
+  "id": "1443185706",
+  "name": "Caroline",
+  "artist": "Status Quo"
+ },
+ "status quo|down down": {
+  "id": "1443160719",
+  "name": "Down Down",
+  "artist": "Status Quo"
+ },
+ "status quo|whatever you want": {
+  "id": "1845835717",
+  "name": "Whatever You Want",
+  "artist": "Status Quo"
+ },
+ "status quo|rockin' all over the world": {
+  "id": "1845835721",
+  "name": "Rockin' All over the World",
+  "artist": "Status Quo"
+ },
+ "status quo|paper plane": {
+  "id": "1845835723",
+  "name": "Paper Plane",
+  "artist": "Status Quo"
+ },
+ "status quo|roll over lay down": {
+  "id": "1845835725",
+  "name": "Roll over Lay Down",
+  "artist": "Status Quo"
+ },
+ "status quo|rain": {
+  "id": "1845835728",
+  "name": "Rain",
+  "artist": "Status Quo"
+ },
+ "status quo|mystery song": {
+  "id": "1845835722",
+  "name": "Mystery Song",
+  "artist": "Status Quo"
+ },
+ "status quo|break the rules": {
+  "id": "1845835724",
+  "name": "Break the Rules",
+  "artist": "Status Quo"
+ },
+ "status quo|again and again": {
+  "id": "1845835729",
+  "name": "Again and Again",
+  "artist": "Status Quo"
+ },
+ "status quo|down the dustpipe": {
+  "id": "1439491210",
+  "name": "Down the Dustpipe",
+  "artist": "Status Quo"
+ },
+ "status quo|big fat mama": null,
+ "status quo|in the army now": {
+  "id": "1845835732",
+  "name": "In the Army Now",
+  "artist": "Status Quo"
+ },
+ "status quo|don't waste my time": null,
+ "ufo|doctor doctor": {
+  "id": "1629180396",
+  "name": "Doctor Doctor",
+  "artist": "UFO"
+ },
+ "ufo|rock bottom": {
+  "id": "1629116606",
+  "name": "Rock Bottom",
+  "artist": "UFO"
+ },
+ "ufo|lights out": {
+  "id": "1629182019",
+  "name": "Lights Out",
+  "artist": "UFO"
+ },
+ "ufo|too hot to handle": {
+  "id": "1629187539",
+  "name": "Too Hot to Handle",
+  "artist": "UFO"
+ },
+ "ufo|only you can rock me": {
+  "id": "1629178823",
+  "name": "Only You Can Rock Me",
+  "artist": "UFO"
+ },
+ "ufo|natural thing": {
+  "id": "1629178904",
+  "name": "Natural Thing",
+  "artist": "UFO"
+ },
+ "ufo|love to love": {
+  "id": "1629182025",
+  "name": "Love to Love",
+  "artist": "UFO"
+ },
+ "ufo|shoot shoot": {
+  "id": "1629183593",
+  "name": "Shoot Shoot",
+  "artist": "UFO"
+ },
+ "ufo|mother mary": {
+  "id": "1629183597",
+  "name": "Mother Mary",
+  "artist": "UFO"
+ },
+ "ufo|let it roll": {
+  "id": "1629183592",
+  "name": "Let It Roll",
+  "artist": "UFO"
+ },
+ "ufo|belladonna": {
+  "id": "1629181296",
+  "name": "Belladonna",
+  "artist": "UFO"
+ },
+ "ufo|cherry": {
+  "id": "1629181546",
+  "name": "Cherry",
+  "artist": "UFO"
+ },
+ "ufo|this kids": {
+  "id": "1629187560",
+  "name": "This Kid's",
+  "artist": "UFO"
+ },
+ "ufo|lookin' out for no. 1": {
+  "id": "1629181548",
+  "name": "Lookin' Out for No. 1 (Reprise)",
+  "artist": "UFO"
+ },
+ "ufo|out in the street": {
+  "id": "1629522696",
+  "name": "Out In the Street",
+  "artist": "UFO"
+ },
+ "saxon|wheels of steel": {
+  "id": "1437350961",
+  "name": "Wheels of Steel (7\" Version) [1997 Remaster]",
+  "artist": "Saxon"
+ },
+ "saxon|747 (strangers in the night)": {
+  "id": "1437350963",
+  "name": "747 (Strangers in the Night) [Edit]",
+  "artist": "Saxon"
+ },
+ "saxon|princess of the night": {
+  "id": "1437350972",
+  "name": "Princess of the Night",
+  "artist": "Saxon"
+ },
+ "saxon|denim and leather": {
+  "id": "1437466867",
+  "name": "Denim and Leather",
+  "artist": "Saxon"
+ },
+ "saxon|strong arm of the law": {
+  "id": "1437332238",
+  "name": "Strong Arm of the Law (2009 Remaster)",
+  "artist": "Saxon"
+ },
+ "saxon|motorcycle man": {
+  "id": "1444744662",
+  "name": "Motorcycle Man (BBC Session) [1998 Remaster]",
+  "artist": "Saxon"
+ },
+ "saxon|crusader": {
+  "id": "1437338292",
+  "name": "Crusader",
+  "artist": "Saxon"
+ },
+ "saxon|and the bands played on": {
+  "id": "1437466864",
+  "name": "And the Bands Played on",
+  "artist": "Saxon"
+ },
+ "saxon|never surrender": {
+  "id": "1437466860",
+  "name": "Never Surrender",
+  "artist": "Saxon"
+ },
+ "saxon|power and the glory": {
+  "id": "1437343030",
+  "name": "Power and the Glory",
+  "artist": "Saxon"
+ },
+ "saxon|dallas 1 pm": {
+  "id": "1437350968",
+  "name": "Dallas 1PM (1997 Remaster)",
+  "artist": "Saxon"
+ },
+ "saxon|heavy metal thunder": {
+  "id": "1437332234",
+  "name": "Heavy Metal Thunder (2009 Remaster)",
+  "artist": "Saxon"
+ },
+ "saxon|stand up and be counted": {
+  "id": "1439499529",
+  "name": "Stand up and Be Counted (2009 Remaster)",
+  "artist": "Saxon"
+ },
+ "saxon|solid ball of rock": {
+  "id": "1690333511",
+  "name": "Solid Ball of Rock",
+  "artist": "Saxon"
+ },
+ "saxon|machine gun": {
+  "id": "1439499536",
+  "name": "Machine Gun (2009 Remaster)",
+  "artist": "Saxon"
+ },
+ "testament|over the wall": {
+  "id": "1458859407",
+  "name": "Over the Wall",
+  "artist": "Testament"
+ },
+ "testament|the new order": {
+  "id": "1746690102",
+  "name": "The New Order (Remastered 2024)",
+  "artist": "Testament"
+ },
+ "testament|practice what you preach": {
+  "id": "1756527440",
+  "name": "Practice What You Preach",
+  "artist": "Testament"
+ },
+ "testament|into the pit": {
+  "id": "1458859242",
+  "name": "Into the Pit",
+  "artist": "Testament"
+ },
+ "testament|disciples of the watch": {
+  "id": "1746690710",
+  "name": "Disciples of the Watch (Remastered 2024)",
+  "artist": "Testament"
+ },
+ "testament|trial by fire": {
+  "id": "1746690415",
+  "name": "Trial By Fire (Remastered 2024)",
+  "artist": "Testament"
+ },
+ "testament|souls of black": {
+  "id": "1834889608",
+  "name": "Souls of Black",
+  "artist": "Testament"
+ },
+ "testament|the legacy": {
+  "id": "1834889631",
+  "name": "The Legacy",
+  "artist": "Testament"
+ },
+ "testament|electric crown": {
+  "id": "281708873",
+  "name": "Electric Crown",
+  "artist": "Testament"
+ },
+ "testament|burnt offerings": {
+  "id": "1692635476",
+  "name": "Burnt Offerings",
+  "artist": "Testament"
+ },
+ "testament|alone in the dark": {
+  "id": "1458859419",
+  "name": "Alone in the Dark",
+  "artist": "Testament"
+ },
+ "testament|low": {
+  "id": "300977019",
+  "name": "Low",
+  "artist": "Testament"
+ },
+ "testament|d.n.r. (do not resuscitate)": {
+  "id": "1460462942",
+  "name": "D.N.R. (Do Not Resuscitate)",
+  "artist": "Testament"
+ },
+ "testament|more than meets the eye": {
+  "id": "1456969674",
+  "name": "More Than Meets the Eye",
+  "artist": "Testament"
+ },
+ "testament|the preacher": {
+  "id": "1458859247",
+  "name": "The Preacher",
+  "artist": "Testament"
+ },
+ "testament|dark roots of earth": {
+  "id": "1456969337",
+  "name": "Dark Roots of Earth",
+  "artist": "Testament"
+ },
+ "exodus|bonded by blood": {
+  "id": "1004702049",
+  "name": "Bonded by Blood",
+  "artist": "Exodus"
+ },
+ "exodus|piranha": {
+  "id": "1004702063",
+  "name": "Piranha",
+  "artist": "Exodus"
+ },
+ "exodus|a lesson in violence": {
+  "id": "932631362",
+  "name": "A Lesson in Violence (Re-Recorded)",
+  "artist": "Exodus"
+ },
+ "exodus|strike of the beast": {
+  "id": "1004702069",
+  "name": "Strike of the Beast",
+  "artist": "Exodus"
+ },
+ "exodus|and then there were none": {
+  "id": "932631360",
+  "name": "And Then There Were None (Re-Recorded)",
+  "artist": "Exodus"
+ },
+ "exodus|metal command": {
+  "id": "932631364",
+  "name": "Metal Command (Re-Recorded)",
+  "artist": "Exodus"
+ },
+ "exodus|exodus": {
+  "id": "1004702053",
+  "name": "Exodus",
+  "artist": "Exodus"
+ },
+ "exodus|the toxic waltz": {
+  "id": "1004702305",
+  "name": "The Toxic Waltz",
+  "artist": "Exodus"
+ },
+ "exodus|fabulous disaster": null,
+ "exodus|brain dead": {
+  "id": "1004703005",
+  "name": "Brain Dead",
+  "artist": "Exodus"
+ }
 }

@@ -73,18 +73,19 @@ p { text-wrap: pretty; }
 @media (min-width: 760px) { .nav .nav-hide { display: inline-flex; } }
 
 /* Buttons */
-.btn {
+/* :where(main): keeps these off the shared header's .btn (app.css), same specificity as before. */
+:where(main) .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 52px; padding: 0 24px; border-radius: 999px;
   font: 600 17px/1 var(--font); text-decoration: none; cursor: pointer; border: 0;
   transition: transform .15s var(--ease), box-shadow .15s var(--ease), background-color .15s var(--ease), opacity .15s;
 }
-.btn:hover { text-decoration: none; }
-.btn:active { opacity: .85; }
+:where(main) .btn:hover { text-decoration: none; }
+:where(main) .btn:active { opacity: .85; }
 .btn-primary { background: var(--fill); color: var(--on-primary); box-shadow: 0 6px 18px color-mix(in srgb, var(--fill) 30%, transparent); }
 .btn-primary:hover { box-shadow: 0 8px 24px color-mix(in srgb, var(--fill) 40%, transparent); }
 .btn-secondary { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
-.btn svg { width: 20px; height: 20px; flex: none; }
+:where(main) .btn svg { width: 20px; height: 20px; flex: none; }
 .soon {
   display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 20px 0 14px;
   border-radius: 999px; background: var(--fill); color: var(--on-primary); font-weight: 600; font-size: 17px;
@@ -127,7 +128,7 @@ section { padding: 64px 0; }
 .section-head { max-width: 640px; margin-bottom: 36px; }
 .section-head h2 { font-size: clamp(32px, 6vw, 48px); font-weight: 800; }
 .section-head p { color: var(--text2); font-size: 19px; margin: 14px 0 0; }
-.kicker { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text3); margin: 0 0 12px; }
+.kicker { font-size: 14px; font-weight: 700; color: var(--text3); margin: 0 0 12px; }
 
 /* Cards */
 .card { background: var(--surface); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
@@ -204,7 +205,7 @@ section { padding: 64px 0; }
 .steps p { margin: 2px 0 0; color: var(--text2); font-size: 15px; line-height: 1.45; }
 .how-art { position: relative; display: flex; justify-content: center; }
 .how-art .phone { width: min(70vw, 284px); }
-.how-art .hero-glow { inset: 8% -10% 0; }
+.how-art .hero-glow { inset: 8% 0 0; }
 @media (min-width: 900px) {
   .how-grid { grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 48px; }
   .how-art .phone { width: 306px; }
@@ -244,6 +245,8 @@ section { padding: 64px 0; }
 
 /* Document pages (privacy, terms, support) */
 .doc { padding: 40px 0 72px; }
+/* Under the fixed header: app.css main.pad is 64px and can load after this file, so this needs the higher specificity. */
+main.doc.pad { padding-top: 104px; }
 .doc .wrap { max-width: 760px; }
 .doc h1 { font-size: clamp(36px, 7vw, 52px); font-weight: 800; letter-spacing: -0.03em; }
 .doc .meta { color: var(--text3); font-size: 15px; margin: 12px 0 28px; }
@@ -262,7 +265,7 @@ section { padding: 64px 0; }
 .doc .callout h2 { margin-top: 0; }
 .doc .callout > :last-child { margin-bottom: 0; }
 .toc { background: var(--surface); border-radius: var(--radius-sm); box-shadow: var(--shadow); padding: 18px 20px; margin: 0 0 8px; }
-.toc p { margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text3); }
+.toc p { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--text3); }
 .toc ol { margin: 0; padding-left: 20px; columns: 1; column-gap: 32px; }
 @media (min-width: 640px) { .toc ol { columns: 2; } }
 .toc li { margin: 0 0 6px; break-inside: avoid; font-size: 15px; }

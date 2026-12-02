@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { chordsFor, fretMidi, scaleRun, voicing, degreeLabel, fretNotes, noteName, positions, sameNotes, scaleSlug, scaleTitle, soloShapes, spelled, type ShapeId } from './theory';
+import { chordsFor, fretMidi, scaleRun, voicing, degreeLabel, fretNotes, noteName, positions, sameNotes, scaleSlug, scaleTitle, soloShapes, spelled, STANDARD, tuningShift, type ShapeId } from './theory';
 
 const names = (shape: ShapeId, root: number) => spelled(shape, root).map(noteName).join(' ');
 const frets = (ids: number[], string: number) => ids.filter((id) => Math.floor(id / 100) === string).map((id) => id % 100);
@@ -101,5 +101,28 @@ describe('pitches to play', () => {
   it('voices chords low to high from the root', () => {
     expect(voicing(4, [0, 3, 7])).toEqual([40, 43, 47, 52, 55]);
     expect(voicing(9, [0, 7])).toEqual([45, 52, 57, 64]);
+  });
+});
+
+describe('songs in other tunings', () => {
+  it('finds a uniform shift, null when strings move differently', () => {
+    expect(tuningShift('Eb Ab Db Gb Bb Eb')).toBe(-1);
+    expect(tuningShift('D G C F A D')).toBe(-2);
+    expect(tuningShift('C F A# D# G C')).toBe(-4);
+    expect(tuningShift('E A D G B E', 2)).toBe(2);
+    expect(tuningShift(null)).toBeNull();
+    expect(tuningShift('D A D G B E')).toBeNull();
+    expect(tuningShift('(x) G D G B D')).toBeNull();
+  });
+  it('standard shapes on the shifted root land on the same frets as the real tuning', () => {
+    // Sweet Child O' Mine: D♭ major, half step down → play D major pentatonic shapes.
+    const shift = tuningShift('Eb Ab Db Gb Bb Eb')!;
+    const frets = (ns: { string: number; fret: number }[]) => ns.map((n) => n.string * 100 + n.fret);
+    expect(frets(fretNotes('majorPentatonic', 1 - shift))).toEqual(frets(fretNotes('majorPentatonic', 1, 15, STANDARD.map((m) => m + shift))));
+    expect(1 - shift).toBe(2);
+  });
+  it('spells the blues ♭5 the way guitarists read it', () => {
+    expect(spelled('blues', 3).map(noteName)[3]).toBe('A');
+    expect(spelled('blues', 10).map(noteName)[3]).toBe('E');
   });
 });

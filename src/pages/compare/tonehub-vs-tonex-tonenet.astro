@@ -11,6 +11,7 @@
 //   https://apps.apple.com/us/app/amplitube-tonex/id1613359930   free iOS app with in-app purchases; ToneNET browsing
 // Sale prices left out (temporary). Not verified: whether song/artist browsing covers Tone Models or only preset rigs.
 import Compare from '@/components/Compare.astro';
+import { AMPS } from '@/lib/amp/gear';
 export const prerender = true;
 ---
 <Compare
@@ -25,7 +26,7 @@ export const prerender = true;
     rows: [
       ['What you get', 'Amp settings measured from the recording; in the app, also guitar, pickup position and suggested pedals', 'Tone Models (captures) and presets shared by players, IK and partners'],
       ['How you play it', 'On your own amp; you set the knobs', 'Through TONEX software, the iOS app or TONEX hardware'],
-      ['Gear', 'Settings for <a href="/amps">319 amps and modelers</a>, any brand', 'TONEX software and devices'],
+      ['Gear', `Settings for <a href="/amps">${AMPS.length} amps and modelers</a>, any brand`, 'TONEX software and devices'],
       ['Song coverage', 'Any song you have a clip of', 'Rigs browsable by song and artist, where shared'],
       ['Price', 'Free, no ads', 'ToneNET downloads free; TONEX 2 CS free, SE $99.99; hardware from $149.99 list (Plug)'],
       ['Account', 'None', 'IK account'],

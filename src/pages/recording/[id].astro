@@ -12,7 +12,9 @@ export const prerender = false;
 const id = Astro.params.id ?? '';
 if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id)) return Astro.rewrite('/404');
 let rec: Awaited<ReturnType<typeof getRecording>> = null;
-try { rec = await getRecording(id); } catch (e) { console.error('recording failed:', (e as Error).message); }
+let failed = false;
+try { rec = await getRecording(id); } catch (e) { failed = true; console.error('recording failed:', (e as Error).message); }
+if (failed) return Astro.rewrite('/unavailable');
 if (!rec) return Astro.rewrite('/404');
 
 let song: Song | null = null;

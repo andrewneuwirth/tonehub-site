@@ -7,7 +7,9 @@ import { artistPath, byDisc, getRelease, mmss, recordingPath, releasePath } from
 
 const mbid = (Astro.params.slug ?? '').match(/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/)?.[1];
 let r: Awaited<ReturnType<typeof getRelease>> = null;
-if (mbid) { try { r = await getRelease(mbid); } catch (e) { console.error('album failed:', (e as Error).message); } }
+let failed = false;
+if (mbid) { try { r = await getRelease(mbid); } catch (e) { failed = true; console.error('album failed:', (e as Error).message); } }
+if (failed) return Astro.rewrite('/unavailable');
 if (!r) return Astro.rewrite('/404');
 if (Astro.url.pathname !== releasePath(r)) return Astro.redirect(releasePath(r), 301);
 // "Nov 25, 2026" / "Nov 2026" / "2026" from MusicBrainz's YYYY[-MM[-DD]].

@@ -19,7 +19,7 @@ const cacheable = (req: Request, url: URL) => req.method === 'GET' && !url.pathn
 export const onRequest = defineMiddleware(async (ctx, next) => {
   const m = ctx.url.pathname.match(OLD);
   if (m) return ctx.redirect(m[1] === 'index' ? '/' : `/${m[1]}`, 301);
-  const cache = cacheable(ctx.request, ctx.url) ? edge() : null;
+  const cache = !import.meta.env.DEV && cacheable(ctx.request, ctx.url) ? edge() : null;   // dev: always fresh
   const key = cache ? new Request(`${ctx.url.origin}${ctx.url.pathname}${ctx.url.search}${ctx.url.search ? '&' : '?'}__b=${import.meta.env.BUILD_ID}`) : null;
   const hit = key ? await cache!.match(key) : undefined;
   if (hit) return hit;

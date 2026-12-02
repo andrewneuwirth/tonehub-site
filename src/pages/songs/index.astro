@@ -17,12 +17,18 @@ const TYPES = show === 'albums' ? { '': 'Albums, EPs and singles', Album: 'Album
   : { '': 'From any release', Album: 'From albums', EP: 'From EPs', Single: 'From singles' } as const;
 const KEYS = ['genre', 'decade', 'type'] as const;
 const sort = q.get('sort') && q.get('sort')! in SORTS ? q.get('sort')! : 'popular';
-const filtered = KEYS.some((k) => q.get(k));
 // Browse is the default (owner, 2026-12-02); Lists is /songs?view=lists.
 const view = q.get('view') === 'lists' ? 'lists' : 'browse';
 const PER = 48;
 const page = Math.max(0, (Number(q.get('page')) || 1) - 1);
 const f: BrowseFilter = { sort, ...Object.fromEntries(KEYS.flatMap((k) => (q.get(k) ? [[k, q.get(k)!.slice(0, 80)]] : []))) };
+// An unknown genre (an old link, "heavy metal" for "heavy metal music") matches its "… music" tag or is dropped, so the
+// Genre dropdown always shows what is filtered.
+if (f.genre && view === 'browse') {
+  const known = await browseOptions().then((o) => o.genres.map((g) => g.value)).catch(() => null);
+  if (known && !known.includes(f.genre)) f.genre = known.includes(`${f.genre} music`) ? `${f.genre} music` : undefined;
+}
+const filtered = KEYS.some((k) => f[k]);
 let data = { more: false, items: [] as Awaited<ReturnType<typeof browse>>['items'] };
 let songs: { more: boolean; items: SongRef[] } = { more: false, items: [] };
 let opts: Awaited<ReturnType<typeof browseOptions>> | null = null;
@@ -43,7 +49,7 @@ const href = (p: number) => `/songs?${new URLSearchParams([...q].filter(([k]) =>
 const pages = page + 1 + Number(show === 'albums' ? data.more : songs.more);
 const count = failed ? "Browse isn't loading right now. Try again in a minute."
   : show === 'albums' ? `Albums, EPs and singles${filtered ? ', filtered' : ''}, ${SORTS[sort].toLowerCase()} first.`
-  : sort === 'popular' ? `Every artist's best-known songs first${filtered ? ', filtered' : ''}.` : `Songs by release date, ${sort} first${filtered ? ', filtered' : ''}.`;
+  : sort === 'popular' ? `Guitar songs first, then every artist's songs${filtered ? ', filtered' : ''}.` : `Songs by release date, ${sort} first${filtered ? ', filtered' : ''}.`;
 const clearHref = `/songs?${new URLSearchParams([...(show === 'albums' ? [['show', 'albums']] : []), ...(sort !== 'popular' ? [['sort', sort]] : [])])}`.replace(/\?$/, '');
 const empty = show === 'albums' ? !data.items.length : !songs.items.length;
 ---
@@ -77,7 +83,7 @@ const empty = show === 'albums' ? !data.items.length : !songs.items.length;
       <>
         <form class="filters" method="get" action="/songs" aria-label="Filter" data-live>
           <Select client:idle label="Sort" name="sort" size="sm" showLabel="inline" submit value={sort} options={Object.entries(SORTS).map(([value, label]) => ({ value, label }))} />
-          {FILTERS.map((x) => <Select client:idle label={x.label} name={x.name} size="sm" showLabel="inline" submit value={q.get(x.name) ?? ''} options={x.options} />)}
+          {FILTERS.map((x) => <Select client:idle label={x.label} name={x.name} size="sm" showLabel="inline" submit value={f[x.name as (typeof KEYS)[number]] ?? ''} options={x.options} />)}
           {show === 'albums' && <input type="hidden" name="show" value="albums" />}
           <noscript><button class="btn sm" type="submit">Apply</button></noscript>
           <span data-live-region="clear">{filtered && <a class="clear" href={clearHref}>Clear filters</a>}</span>
@@ -101,7 +107,7 @@ const empty = show === 'albums' ? !data.items.length : !songs.items.length;
               </a></li>
             ))}
           </ul>
-        ) : !failed && empty && <p class="panel empty" data-live-region="grid">{page > 0 ? <>No more results. <a href={href(0)}>Back to the first page</a></> : <>Nothing matches these filters. <a href={clearHref}>Clear filters</a></>}</p>}
+        ) : !failed && empty && <p class="panel empty" data-live-region="grid">{page > 0 ? <>No more results. <a href={href(0)}>Back to the first page</a></> : <>Nothing matches these filters.</>}</p>}
         <nav class="pager" aria-label="Pages" data-live-region="pager" hidden={pages < 2}>
           {page > 0 && <a class="btn sm" href={href(page - 1)}>Previous</a>}
           <span class="muted">Page {page + 1}</span>

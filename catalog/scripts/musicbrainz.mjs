@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Streams MusicBrainz JSON dumps (CC0 core data only) and builds the guitar-song catalog TSVs. Nothing big touches disk.
 //   node scripts/musicbrainz.mjs release-group [dumpDir]  studio Album/EP/Single release groups of data/wikidata/artists.tsv
+//     (+ secondary types; finish adds official = the group has an Official release)
 //   node scripts/musicbrainz.mjs release [dumpDir]        one 22 GB pass: compact candidates (gzip) + best release per group
 //   node scripts/musicbrainz.mjs finish                   candidates -> data/out/*.tsv (sort-based dedupe, low memory)
 //   node scripts/musicbrainz.mjs --self-test
@@ -95,7 +96,7 @@ async function releaseGroups(dir) {
     const main = keepReleaseGroup(rg, artists);
     if (!main) continue;
     for (const c of rg['artist-credit']) if (artists.has(c.artist?.id)) names.set(c.artist.id, c.artist.name);
-    await writeAll(out, row(rg.id, rg.title, rg['primary-type'], rg['first-release-date'], acText(rg['artist-credit']), main));
+    await writeAll(out, row(rg.id, rg.title, rg['primary-type'], rg['first-release-date'], acText(rg['artist-credit']), main, pgArray(rg['secondary-types'] ?? [])));
     kept++;
   }
   await close(out);
@@ -148,12 +149,14 @@ async function finish() {
   const credTmp = createWriteStream(`${WORK}credits.unsorted.tsv`);
   const links = createWriteStream(`${OUT}recording_release_groups.tsv`);
   const relCred = createWriteStream(`${OUT}release_credits.tsv`);
+  const statusOf = new Map(); // rg -> chosen release's status; Official sorts first, so not Official = the group has no Official release
   let n = 0, linkRows = 0;
   for await (const line of createInterface({ input: createReadStream(`${WORK}candidates.ndjson.gz`).pipe(createGunzip()), crlfDelay: Infinity })) {
     if (!line.includes(`"id":"`)) continue;
     const c = JSON.parse(line);
     if (chosen.get(c.id) !== c.rg) continue;
     n++;
+    statusOf.set(c.rg, c.status);
     const [, , type, date] = rgs.get(c.rg);
     const rank = primaryRank(type, date === '\\N' ? null : date, c.rg);
     for (const [rec, title, len, isrcs, disc, pos, ac, main, cr] of c.tracks) {
@@ -169,9 +172,9 @@ async function finish() {
   execFileSync('bash', ['-c', `awk -F'\\t' -v OFS='\\t' '$1 != prev { prev = $1; $2 = ""; sub(/\\t\\t/, "\\t"); print }' "$W/recordings.sorted.tsv" > "$O/tracks.tsv"`], { env: { ...process.env, W: WORK, O: OUT } });
   sortFile('-u', `${WORK}credits.unsorted.tsv`, `${OUT}credits.tsv`);
   for (const f of ['recordings.unsorted.tsv', 'recordings.sorted.tsv', 'credits.unsorted.tsv']) rmSync(`${WORK}${f}`);
-  // Release groups with their chosen release; artists that head at least one kept group, named as MusicBrainz names them.
+  // Release groups with their chosen release, official flag and secondary types; artists that head at least one kept group, named as MusicBrainz names them.
   const relOf = new Map([...chosen].map(([id, rg]) => [rg, id]));
-  writeFileSync(`${OUT}release_groups.tsv`, [...rgs.values()].filter((r) => relOf.has(r[0])).map((r) => [...r, relOf.get(r[0])].join('\t') + '\n').join(''));
+  writeFileSync(`${OUT}release_groups.tsv`, [...rgs.values()].filter((r) => relOf.has(r[0])).map((r) => [...r.slice(0, 6), relOf.get(r[0]), statusOf.get(r[0]) === 'Official' ? 't' : 'f', r[6] ?? '{}'].join('\t') + '\n').join(''));
   const mbName = new Map(readTsv(`${WORK}mb_artist_names.tsv`));
   const heads = new Set([...rgs.values()].map((r) => r[5]));
   const art = readTsv(`${DATA}wikidata/artists.tsv`).filter((r) => heads.has(r[0]));

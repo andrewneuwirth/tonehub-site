@@ -12,20 +12,26 @@ import { roleForPanelKnob } from '@/lib/amp/translator';
 export const prerender = true;
 export function getStaticPaths() { return AMPS.map((a) => ({ params: { slug: a.slug } })); }
 const amp = ampBySlug(Astro.params.slug)!;
-const rows = settingsFor(amp.slug);
+// One row per song: the data can hold two releases of the same song (same name and artist); measured rows come first.
+const seen = new Set<string>();
+const rows = settingsFor(amp.slug).filter((r) => { const k = `${r.name}|${r.artist}`.toLowerCase(); return !seen.has(k) && !!seen.add(k); });
 const name = `${amp.brand} ${amp.model}`;
 // Columns: the panel knobs the translation sets, in printed order (a Deluxe Reverb's Volume carries its gain).
 const cols = amp.panel.filter((l) => rows.some((r) => r.knobs[l]));
-const channels = rows.some((r) => r.channel);
 const DIALS: Record<string, string> = { '0-10': '0–10', '1-10': '1–10', '0-12': '0–12', '1-12': '1–12', clock: '7:00–5:00', center: 'centre detent', selector: 'selector' };
 const dials = [...new Set(amp.knobs.map((k) => k.dial).filter((d) => DIALS[d]))].map((d) => DIALS[d]);
 const translated = amp.panel.filter((l) => roleForPanelKnob(l) !== null);
-// Sections by the song's gain on the reference amp (0-10): measured, or the estimated main part's.
-const GROUPS = [
-  { id: 'clean', title: 'Clean', range: 'gain 0–3.5', test: (g: number) => g < 3.5 },
-  { id: 'crunch', title: 'Crunch', range: 'gain 3.5–6.5', test: (g: number) => g >= 3.5 && g < 6.5 },
-  { id: 'high', title: 'High gain', range: 'gain 6.5+', test: (g: number) => g >= 6.5 },
-].map((g) => ({ ...g, rows: rows.filter((r) => g.test(r.gain)) })).filter((g) => g.rows.length);
+// Panel words in title case; short codes (OD, CH. II, HBE, JC) stay as printed.
+const titleCase = (s: string) => s.replace(/[A-Z]+/g, (w) => (w.length > 3 || ['ONE', 'TWO', 'RED', 'TOP'].includes(w) ? w[0] + w.slice(1).toLowerCase() : w));
+// Sections by what each row shows: its channel on this amp, else this amp's own gain knob (thirds of its travel).
+const gainCol = cols.find((c) => roleForPanelKnob(c) === 'gain');
+const level = (r: (typeof rows)[number]) => gainCol ? (r.knobs[gainCol]?.pos ?? 0.5) * 10 : r.gain;
+const keyOf = (r: (typeof rows)[number]) => r.channel ? titleCase(r.channel) : level(r) < 3.5 ? 'Clean' : level(r) < 6.5 ? 'Crunch' : 'High gain';
+const byKey = new Map<string, typeof rows>();
+for (const r of rows) byKey.set(keyOf(r), [...(byKey.get(keyOf(r)) ?? []), r]);
+const mean = (rs: typeof rows) => rs.reduce((t, r) => t + r.gain, 0) / rs.length;
+// Cleanest section first (channels by their songs' average gain).
+const GROUPS = [...byKey].map(([title, rs]) => ({ title, rows: rs })).sort((a, b) => mean(a.rows) - mean(b.rows));
 ---
 <Base title={`${name} settings for songs · ToneHub`} description={`${name} knob settings for songs, on its own controls: ${amp.panel.join(', ')}.`} back={{ href: '/amps', label: 'Amp settings by amp' }} noindex={!rows.length}>
   <div class="wrap amp-page">
@@ -33,7 +39,7 @@ const GROUPS = [
       <header class="page-head">
         <p class="brand">{amp.brand}</p>
         <h1>{amp.model}</h1>
-        <div class="amp-facts">{[TYPE_LABEL[amp.type], amp.tech, `${amp.knobs.length} controls`, rows.length ? `settings for ${rows.length} songs` : null].filter(Boolean).join(' · ')}</div>
+        <div class="amp-facts">{[TYPE_LABEL[amp.type], amp.tech, `${amp.knobs.length} controls`].filter(Boolean).join(' · ')}</div>
         {rows.length > 0 && <a class="btn primary go" href="#songs">Settings for songs</a>}
       </header>
       <div class="art"><AmpArt slug={amp.slug} brand={amp.brand} model={amp.model} illustration={amp.illustration} finish={amp.finish} knobs={amp.panel} tech={amp.tech} size="hero" /></div>
@@ -41,13 +47,14 @@ const GROUPS = [
 
     <section class="panel-wrap">
       <div class="block-head"><h2>Controls</h2>{dials.length > 0 && <span>dials {dials.join(', ')}</span>}</div>
-      <div class="scroll"><div class="face"><AmpPanel knobs={amp.knobs} title={`${name} front panel`} /></div></div>
-      <p class="small muted">{amp.verified ? 'Controls checked against the maker’s manual or product page.' : 'Controls as listed in the ToneHub gear catalog; not yet checked against the manual.'}{amp.channels.length > 0 && ` Channels: ${amp.channels.join(', ')}.`}</p>
+      <div class="scroll wide"><div class="face"><AmpPanel knobs={amp.knobs} title={`${name} front panel`} /></div></div>
+      <div class="narrow"><AmpPanel knobs={amp.knobs} perRow={4} title={`${name} front panel`} /></div>
+      <p class="small muted">{amp.verified ? 'Controls checked against the maker’s manual or product page.' : 'Controls as listed in the ToneHub gear catalog; not yet checked against the manual.'}{amp.channels.length > 0 && ` Channels: ${amp.channels.map(titleCase).join(', ')}.`}</p>
     </section>
 
     <section class="section" id="songs">
-      <div class="block-head"><h2>Settings for songs</h2>{rows.length > 0 && <span>{rows.length} songs · {translated.join(', ')}</span>}</div>
-      {!amp.tone && <div class="empty"><h3>No song settings for this amp yet</h3><p>The app has no tone-stack data for it yet.</p></div>}
+      <div class="block-head"><h2>Settings for songs</h2>{rows.length > 0 && <span>{translated.join(', ')}</span>}</div>
+      {!amp.tone && <div class="empty"><h3>No song settings for this amp yet</h3><p>Its controls are above. Song settings for it will come later.</p></div>}
       {amp.tone && !rows.length && <div class="empty"><h3>No song settings for this amp yet</h3><p>{translated.length ? `Settings will use its ${translated.join(', ')} knobs.` : 'Its panel has no gain or tone knobs to set.'}</p></div>}
       {rows.length > 0 && (
         <div class="tools-row">
@@ -58,16 +65,15 @@ const GROUPS = [
       )}
       {GROUPS.map((g, gi) => (
         <details class="grp" open={gi === 0} data-grp>
-          <summary><b>{g.title}</b><span class="muted">{g.range} · <span data-n>{g.rows.length}</span> songs</span></summary>
+          <summary><b>{g.title}</b><span class="muted"><span data-n>{g.rows.length}</span> songs</span></summary>
           <div class="tscroll">
             <table class="tbl settings">
-              <thead><tr><th>Song</th>{channels && <th>Channel</th>}{cols.map((c) => <th class="num">{c}</th>)}<th></th></tr></thead>
+              <thead><tr><th>Song</th>{cols.map((c) => <th class="num">{c}</th>)}<th></th></tr></thead>
               <tbody>
               {g.rows.map((r) => (
                   <tr data-q={`${r.name} ${r.artist}`.toLowerCase()}>
                     <td><a href={`/song/${r.songSlug}`}><b>{r.name}</b></a><span class="artist">{r.artist}{!r.estimated && <span class="mixed">Measured</span>}{!r.estimated && r.confidence === 'low' && <span class="mixed">Mixed parts in the preview</span>}</span></td>
-                    {channels && <td class="ch" data-label="Channel">{r.channel ?? ''}</td>}
-                    {cols.map((c) => <td class="num" data-label={c}><span class="dial" style={`--a:${-135 + 270 * (r.knobs[c]?.pos ?? 0.5)}deg`} aria-hidden="true"></span>{r.knobs[c]?.text ?? '–'}</td>)}
+                                        {cols.map((c) => <td class="num" data-label={c}><span class="dial" style={`--a:${-135 + 270 * (r.knobs[c]?.pos ?? 0.5)}deg`} aria-hidden="true"></span>{r.knobs[c]?.text ?? '–'}</td>)}
                     <td class="note">{r.note ?? ''}</td>
                   </tr>
                 ))}
@@ -78,7 +84,6 @@ const GROUPS = [
       ))}
       <p class="none-found small muted" hidden data-none>No songs match.</p>
       {rows.length > 0 && <p class="measured">{rows.some((r) => !r.estimated) ? 'Songs marked Measured come from the recording’s preview; the rest are estimated settings for the main part.' : 'Estimated settings for each song’s main part.'} Every part is on the song’s page. <a href="/match">Fine-tune with Match a tone</a></p>}
-      {amp.tone && <p class="source">Tone model: {amp.tone.basis}. {amp.tone.confidence === 'from-schematic' ? 'Values from a published schematic.' : 'Values typical of its circuit family.'} Gain ranges are estimates.</p>}
     </section>
   </div>
 </Base>
@@ -115,18 +120,21 @@ const GROUPS = [
   .grp summary b { font: 800 19px var(--font-round); }
   .grp summary span { font-size: 14px; }
   .settings tr[hidden] { display: none; }
-  .brand { margin: 0 0 4px !important; font-size: 14px !important; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .brand { margin: 0 0 4px !important; font-size: 15px !important; font-weight: 800; color: var(--muted); }
   .amp-facts { margin-top: 10px; font-size: 16px; color: var(--muted); }
   .panel-wrap { margin-top: 40px; }
   .scroll { overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
   .face { min-width: 560px; max-width: 1000px; }
+  /* Phones: the same panel four knobs per row, at full width, instead of a sideways scroller. */
+  .narrow { display: none; }
+  @media (max-width: 640px) { .wide { display: none; } .narrow { display: block; } }
   .panel-wrap p { margin: 10px 0 0; }
   .section { margin-top: 48px; }
   .tscroll { overflow-x: auto; overflow-y: hidden; border: 1px solid var(--divider); border-radius: var(--radius); background: var(--surface); }
   .settings { min-width: 520px; }
   .settings th, .settings td { padding: 12px 16px; border-bottom: 1px solid var(--divider); text-align: left; white-space: nowrap; }
   .settings tr:last-child td { border-bottom: 0; }
-  .settings th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .settings th { font-size: 13px; color: var(--muted); }
   .settings td a { color: var(--text); text-decoration: none; }
   .settings td a:hover b { text-decoration: underline; }
   .artist { display: block; font-size: 13px; color: var(--muted); }
@@ -134,7 +142,6 @@ const GROUPS = [
   .settings th.num { font: 700 12px var(--font); }
   .dial { display: inline-block; width: 16px; height: 16px; margin-right: 6px; vertical-align: -2px; border-radius: 50%; border: 2px solid var(--outline); position: relative; }
   .dial::after { content: ''; position: absolute; left: 50%; top: 1px; width: 2px; height: 6px; margin-left: -1px; border-radius: 1px; background: var(--text); transform-origin: 50% 5px; transform: rotate(var(--a)); }
-  .ch { font-size: 13px; font-weight: 700; color: var(--muted); }
   .note { font-size: 13px; color: var(--muted); }
   @media (max-width: 640px) {
     .tscroll { overflow: visible; }
@@ -144,7 +151,7 @@ const GROUPS = [
     .settings tr:last-child { border-bottom: 0; }
     .settings td { padding: 0; border: 0; }
     .settings td:first-child { flex-basis: 100%; white-space: normal; }
-    .settings td[data-label]::before { content: attr(data-label); display: block; font: 700 11px var(--font); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .settings td[data-label]::before { content: attr(data-label); display: block; font: 700 12px var(--font); color: var(--muted); }
     .settings .num { text-align: left; font-size: 16px; }
     .settings td.note:empty { display: none; }
     .settings td.note { flex-basis: 100%; }

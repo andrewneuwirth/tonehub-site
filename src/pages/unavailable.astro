@@ -1,0 +1,13 @@
+---
+// Shown (status 503) when a catalog page's database lookup fails, so a slow or busy database reads as "try again",
+// not "this artist doesn't exist". The page cache skips non-200 answers, so the next visit tries again.
+import Base from '@/layouts/Base.astro';
+export const prerender = false;
+Astro.response.status = 503;
+Astro.response.headers.set('Retry-After', '30');
+---
+<Base title="Not loading right now · ToneHub" description="This page isn't loading right now." noindex>
+  <div class="wrap">
+    <header class="page-head"><h1>This page isn't loading right now</h1><p>Try again in a minute. <a href="/songs">Browse songs</a> or <a href="/search">search</a> in the meantime.</p></header>
+  </div>
+</Base>

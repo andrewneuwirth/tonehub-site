@@ -1,0 +1,15 @@
+---
+// Unknown URLs: the site's header and a way back.
+import Base from '@/layouts/Base.astro';
+
+export const prerender = false;   // pages rewrite to it at runtime (Astro.rewrite), so it must be on-demand
+Astro.response.status = 404;
+---
+<Base title="Page not found · ToneHub" description="This page doesn't exist on ToneHub." noindex>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Page not found</h1>
+      <p>This page doesn’t exist. Try <a href="/songs">Songs</a> or <a href="/search">search</a>.</p>
+    </header>
+  </div>
+</Base>

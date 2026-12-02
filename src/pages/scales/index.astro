@@ -6,9 +6,9 @@ import { SHAPES, SHAPE_IDS, degreeLabel, noteName, scalePath, shapeTonic } from 
 export const prerender = true;
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 ---
-<Base title="Guitar scales: fretboard diagrams for every key · ToneHub" description="Major and minor pentatonic, blues, major, natural minor, Dorian and Mixolydian scales in all 12 keys, with fretboard diagrams, positions, notes and chords.">
+<Base title="Guitar scales: fretboard diagrams for every key · ToneHub" description="Major and minor pentatonic, blues, major, natural minor, Dorian and Mixolydian scales in all 12 keys, with fretboard diagrams, positions, notes and chords." back={{ href: '/tools', label: 'Practice tools' }}>
   <div class="wrap">
-    <header class="page-head">
+    <header class="page-head" style="padding-top:16px">
       <h1>Scales</h1>
       <p>{SHAPE_IDS.length} scales in all 12 keys. Standard tuning, frets 0–15.</p>
     </header>

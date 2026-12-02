@@ -15,6 +15,7 @@
 // app gear catalog ~/Developer/tonehub-app/data/catalog/gear.json: 304 amps, 208 guitars, 229 pedals (+34 multi-FX).
 // Not verified, left out: free-tier limits in the app, whether the website needs an account, any use of AI.
 import Compare from '@/components/Compare.astro';
+import { AMPS } from '@/lib/amp/gear';
 export const prerender = true;
 ---
 <Compare
@@ -33,9 +34,9 @@ export const prerender = true;
       ['Play the tone', 'App: amp sim with neural amp models and a pedalboard, through any audio interface', 'No; it gives settings only'],
       ['Practice', 'Free browser tools (tuner, metronome, chords, scales, backing, capo, pedal order, a practice room per song); app: looper, recorder, drills, ear training', 'Tuner tab in the app'],
       ['Price', 'Free, no ads, no in-app purchases', 'Free download; Pro subscription in the app (for example $14.99/mo or $59.99/yr for unlimited)'],
-      ['Account', 'None on the site; optional in the app to sync', 'Required in the app'],
+      ['Account', 'None on the site; the app needs one, to save your tones across devices', 'Required in the app'],
       ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a>', 'Web, iPhone, Android'],
-      ['Where ToneAdapt is ahead', 'No Android app; no bass; smaller gear catalog (319 amps and modelers on the site; 304 amps, 208 guitars and 229 pedals in the app)', 'Android and bass; 435 amps and multi-FX with exact settings, per its home page'],
+      ['Where ToneAdapt is ahead', `No Android app; no bass; smaller gear catalog (${AMPS.length} amps and modelers on the site; 304 amps, 208 guitars and 229 pedals in the app)`, 'Android and bass; 435 amps and multi-FX with exact settings, per its home page'],
     ],
   }}
   sections={[

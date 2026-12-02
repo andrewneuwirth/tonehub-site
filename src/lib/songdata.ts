@@ -160,7 +160,8 @@ export async function getCredits(isrc: string | null): Promise<Credits | null> {
     if (!a?.id) continue;
     if (rel.type === 'instrument' || rel.type === 'vocal') {
       // attributes: ["electric guitar"], ["lead", "guitar"], ["lead vocals"]...
-      const role = (rel.attributes ?? []).join(' ') || (rel.type === 'vocal' ? 'vocals' : 'instruments');
+      const role = ((rel.attributes ?? []).join(' ') || (rel.type === 'vocal' ? 'vocals' : 'instruments'))
+        .replace(/^drums \(drum set\)$/, 'drums').replace(/^(electric )?bass guitar$/, 'bass');
       add(a.id, a.name, role, GUITAR.test(role));
     } else if (['producer', 'engineer', 'mix', 'recording'].includes(rel.type)) {
       add(a.id, a.name, rel.type === 'mix' ? 'mixing' : rel.type === 'recording' ? 'recording engineer' : rel.type);
@@ -170,6 +171,11 @@ export async function getCredits(isrc: string | null): Promise<Credits | null> {
     for (const wr of w.work.relations ?? []) {
       if ((wr.type === 'composer' || wr.type === 'writer' || wr.type === 'lyricist') && wr.artist?.id) add(wr.artist.id, wr.artist.name, 'writer');
     }
+  }
+  // "engineer, recording engineer" → "recording engineer".
+  for (const p of people.values()) {
+    const roles = p.role.split(', ');
+    if (roles.some((x) => x !== 'engineer' && x.endsWith('engineer'))) p.role = roles.filter((x) => x !== 'engineer').join(', ');
   }
   // Guitarists' own roles lead with the guitar part.
   const all = [...people.values()].map(({ guitar, ...c }) => ({ c, guitar }));
@@ -187,6 +193,16 @@ export async function getCredits(isrc: string | null): Promise<Credits | null> {
     artist: credit?.id ? { mbid: credit.id, name: credit.name } : null, album: rg ? { mbid: rg.id, title: rg.title } : null,
   };
 }
+
+/** "Jul 21, 1987" / "Jul 1987" / "1987" from MusicBrainz's YYYY[-MM[-DD]]. */
+export function releaseDate(d: string): string {
+  const [y, m, day] = d.split('-').map(Number);
+  if (!m) return String(y);
+  return new Date(Date.UTC(y, m - 1, day || 1)).toLocaleDateString('en-US', { month: 'short', ...(day ? { day: 'numeric' } : {}), year: 'numeric', timeZone: 'UTC' });
+}
+
+/** Apple's album name without remaster/deluxe tags: "Ride the Lightning (Remastered) [2016 Remastered Version]" → "Ride the Lightning". */
+export const albumName = (s: string) => s.replace(/\s*[([][^)\]]*(remaster|deluxe|expanded|anniversary)[^)\]]*[)\]]/gi, '').trim() || s;
 
 // ---------- tabs ----------
 export const tabLinks = (title: string, artist: string) => {

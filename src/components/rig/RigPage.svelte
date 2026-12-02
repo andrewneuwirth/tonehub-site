@@ -64,10 +64,13 @@
   </aside>
 
   <section class="panel stage">
+    {#if !amp && !guitar && !pedals.length}
+      <div class="none"><h3>No amp yet</h3><p class="muted">Pick your amp to see it here.</p></div>
+    {:else}
     <div class="sum">
       <div class="art">
         {#if amp}<img src={`/amps/art/${amp.slug}.svg`} alt={`${amp.brand} ${amp.model}`} width="320" height="220" />
-        {:else}<div class="empty"><h3>No amp yet</h3><p>Pick your amp on the right.</p></div>{/if}
+        {:else}<p class="muted">Pick your amp to see it here.</p>{/if}
       </div>
       <dl class="facts-list">
         <div><dt>Amp</dt><dd>{amp ? `${amp.brand} ${amp.model}` : '–'}{#if amp}<small>{amp.type}</small>{/if}</dd></div>
@@ -75,6 +78,7 @@
         <div><dt>Pedals</dt><dd>{pedals.length ? `${pedals.length} ${pedals.length === 1 ? 'pedal' : 'pedals'}` : '–'}</dd></div>
       </dl>
     </div>
+    {/if}
     {#if pedals.length}
       <ol class="chain">
         {#each pedals as p, i (p.id)}
@@ -110,7 +114,7 @@
   @media (min-width: 700px) { .sum { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
   .art img { width: 100%; height: auto; display: block; }
   .facts-list { margin: 0; display: grid; gap: 14px; }
-  .facts-list dt { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .facts-list dt { font-size: 13px; font-weight: 700; color: var(--muted); }
   .facts-list dd { margin: 2px 0 0; font: 800 19px var(--font-round); }
   .facts-list small { display: block; font: 600 13px var(--font); color: var(--muted); }
   .chain { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 6px; }
@@ -122,5 +126,6 @@
   .mini { width: 32px; height: 32px; border-radius: 50%; border: 0; background: none; color: var(--muted); font-size: 16px; cursor: pointer; }
   .mini:hover:not(:disabled) { background: var(--surface2); color: var(--text); }
   .mini:disabled { opacity: .3; cursor: default; }
+  .none h3 { margin: 0; } .none p { margin: 6px 0 0; }
   .next { margin: 18px 0 0; font-size: 14px; color: var(--muted); }
 </style>

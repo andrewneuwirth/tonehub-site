@@ -63,7 +63,10 @@ export function shapeTonic(shape: ShapeId, root: number): Spelled {
 /** Every note of the shape on `root`, spelled, in interval order. */
 export function spelled(shape: ShapeId, root: number): Spelled[] {
   const start = shapeTonic(shape, root), d = SHAPES[shape];
-  return d.intervals.map((iv, i) => up(start, iv, d.letters[i]));
+  const out = d.intervals.map((iv, i) => up(start, iv, d.letters[i]));
+  // The blues ♭5 as a guitarist reads it: A not B𝄫 (E♭ blues), E not F♭ (B♭ blues).
+  if (shape === 'blues' && out[3].acc !== 0 && NATURALS.includes(pcOf(out[3]))) out[3] = spell(NATURALS.indexOf(pcOf(out[3])), pcOf(out[3]));
+  return out;
 }
 
 const MAJOR = SHAPES.major.intervals;
@@ -97,6 +100,21 @@ export const scalePath = (shape: ShapeId, root: number) => `/scales/${scaleSlug(
 // ---------- fretboard ----------
 export const STANDARD = [40, 45, 50, 55, 59, 64];
 export const FRETS = 15;
+
+/**
+ * How far a song's tuning (and capo) sounds from standard, in semitones, when every string moves the same amount:
+ * "Eb Ab Db Gb Bb Eb" → -1, standard with capo 2 → 2. Drop D, open tunings, no notes or anything unparsed → null.
+ * Standard-tuning shapes on (concert root - shift) land on the right frets in that tuning.
+ */
+export function tuningShift(notes: string | null, capo: number | null = null): number | null {
+  const names = (notes ?? '').trim().split(/\s+/);
+  if (names.length !== 6) return null;
+  const pcs = names.map((n) => { const m = n.match(/^([A-G])([#♯b♭]?)$/); return m ? NATURALS[LETTERS.indexOf(m[1])] + (m[2] === '#' || m[2] === '♯' ? 1 : m[2] ? -1 : 0) : NaN; });
+  const diffs = new Set(pcs.map((pc, i) => mod(pc - STANDARD[i], 12)));
+  if (diffs.size !== 1 || pcs.some(Number.isNaN)) return null;
+  const d = mod([...diffs][0] + (capo ?? 0), 12);
+  return d > 6 ? d - 12 : d;
+}
 
 export interface FretNote { string: number; fret: number; name: string; degree: string; root: boolean; id: number }
 

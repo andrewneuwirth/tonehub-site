@@ -11,7 +11,8 @@
     "album": "Machine Head",
     "year": 1972,
     "isrc": "USRH11602140",
-    "cover": null
+    "cover": null,
+    "orig": true
    },
    {
     "q": "Seven Nation Army|The White Stripes",
@@ -21,47 +22,52 @@
     "album": "Elephant",
     "year": 2003,
     "isrc": "USVT10300001",
-    "cover": "https://coverartarchive.org/release-group/d85b9684-4277-3565-b89b-115c8b4b7fd3/front-250"
+    "cover": "https://coverartarchive.org/release-group/d85b9684-4277-3565-b89b-115c8b4b7fd3/front-250",
+    "orig": true
    },
    {
     "q": "Back in Black|AC/DC",
     "id": "574050602",
     "name": "Back In Black",
     "artist": "AC/DC",
-    "album": "Back In Black",
+    "album": "Back in Black",
     "year": 1980,
     "isrc": "AUAP08000046",
-    "cover": "https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front-250"
+    "cover": "https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front-250",
+    "orig": true
    },
    {
     "q": "Iron Man|Black Sabbath",
     "id": "787845531",
     "name": "Iron Man",
     "artist": "Black Sabbath",
-    "album": "Complete Studio Albums 1970-1978",
+    "album": "Paranoid",
     "year": 1970,
     "isrc": "USWB11304371",
-    "cover": null
+    "cover": "https://coverartarchive.org/release-group/cc053745-c447-3566-8f27-bed5438c9133/front-250",
+    "orig": true
    },
    {
     "q": "Enter Sandman|Metallica",
     "id": "1572051818",
     "name": "Enter Sandman",
     "artist": "Metallica",
-    "album": "Metallica (Deluxe Box Set)",
+    "album": "Metallica",
     "year": 1991,
     "isrc": "QMKHM1900001",
-    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front-250"
+    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front-250",
+    "orig": true
    },
    {
     "q": "Sweet Child O' Mine|Guns N' Roses",
     "id": "1377826892",
     "name": "Sweet Child O' Mine",
     "artist": "Guns N' Roses",
-    "album": "Appetite For Destruction (Super Deluxe)",
+    "album": "Appetite for Destruction",
     "year": 1987,
     "isrc": "USGF18714809",
-    "cover": "https://coverartarchive.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a/front-250"
+    "cover": "https://coverartarchive.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a/front-250",
+    "orig": true
    },
    {
     "q": "Smells Like Teen Spirit|Nirvana",
@@ -71,7 +77,8 @@
     "album": "Nevermind",
     "year": 1991,
     "isrc": "USGF19942501",
-    "cover": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-250"
+    "cover": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-250",
+    "orig": true
    },
    {
     "q": "Come As You Are|Nirvana",
@@ -81,67 +88,74 @@
     "album": "Nevermind",
     "year": 1991,
     "isrc": "USGF19942503",
-    "cover": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-250"
+    "cover": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front-250",
+    "orig": true
    },
    {
     "q": "Day Tripper|The Beatles",
     "id": "1441133726",
     "name": "Day Tripper",
     "artist": "The Beatles",
-    "album": "The Beatles 1962-1966 (The Red Album)",
+    "album": "Yesterday and Today",
     "year": 1965,
     "isrc": "GBAYE0900590",
-    "cover": "https://coverartarchive.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3/front-250"
+    "cover": "https://coverartarchive.org/release-group/0a4d1024-3463-3c74-8500-ea011bd5d523/front-250",
+    "orig": true
    },
    {
     "q": "Sunshine of Your Love|Cream",
     "id": "1489665757",
-    "name": "Sunshine of Your Love (Mono version)",
+    "name": "Sunshine of Your Love",
     "artist": "Cream",
-    "album": "Disraeli Gears (Deluxe Edition)",
+    "album": "Disraeli Gears",
     "year": 1967,
     "isrc": "NLF050490305",
-    "cover": "https://coverartarchive.org/release-group/bbd66e31-ac27-3432-81a7-0d4b4b4c5de5/front-250"
+    "cover": "https://coverartarchive.org/release-group/bbd66e31-ac27-3432-81a7-0d4b4b4c5de5/front-250",
+    "orig": true
    },
    {
     "q": "Purple Haze|Jimi Hendrix",
     "id": "344799464",
     "name": "Purple Haze",
     "artist": "The Jimi Hendrix Experience",
-    "album": "Experience Hendrix: The Best of Jimi Hendrix",
+    "album": "Are You Experienced",
     "year": 1967,
     "isrc": "USQX90900765",
-    "cover": "https://coverartarchive.org/release-group/da40e720-2097-3730-8a7f-0c2ddbff4a96/front-250"
+    "cover": "https://coverartarchive.org/release-group/da40e720-2097-3730-8a7f-0c2ddbff4a96/front-250",
+    "orig": true
    },
    {
     "q": "Layla|Derek & The Dominos",
     "id": "1440663520",
     "name": "Layla",
     "artist": "Derek & The Dominos",
-    "album": "Layla and Other Assorted Love Songs (40th Anniversary Edition)",
+    "album": "Layla and Other Assorted Love Songs",
     "year": 1970,
     "isrc": "GBUM71028890",
-    "cover": "https://coverartarchive.org/release-group/ba53dcbd-9328-3cf7-bc72-179b4512867e/front-250"
+    "cover": "https://coverartarchive.org/release-group/ba53dcbd-9328-3cf7-bc72-179b4512867e/front-250",
+    "orig": true
    },
    {
     "q": "Crazy Train|Ozzy Osbourne",
     "id": "1531535287",
     "name": "Crazy Train",
     "artist": "Ozzy Osbourne",
-    "album": "Blizzard of Ozz (40th Anniversary Expanded Edition)",
+    "album": "Blizzard of Ozz",
     "year": 1980,
     "isrc": "USSM11002845",
-    "cover": "https://coverartarchive.org/release-group/1c318024-66cc-32f5-8e06-b06dc511b42c/front-250"
+    "cover": "https://coverartarchive.org/release-group/1c318024-66cc-32f5-8e06-b06dc511b42c/front-250",
+    "orig": true
    },
    {
     "q": "Paranoid|Black Sabbath",
     "id": "1198293343",
     "name": "Paranoid",
     "artist": "Black Sabbath",
-    "album": "The Ultimate Collection",
+    "album": "Paranoid",
     "year": 1970,
     "isrc": "GB5KW1601263",
-    "cover": "https://coverartarchive.org/release-group/cc053745-c447-3566-8f27-bed5438c9133/front-250"
+    "cover": "https://coverartarchive.org/release-group/cc053745-c447-3566-8f27-bed5438c9133/front-250",
+    "orig": true
    },
    {
     "q": "(I Can't Get No) Satisfaction|The Rolling Stones",
@@ -151,57 +165,63 @@
     "album": "Out of Our Heads",
     "year": 1965,
     "isrc": "USA176510160",
-    "cover": "https://coverartarchive.org/release-group/3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f/front-250"
+    "cover": "https://coverartarchive.org/release-group/3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f/front-250",
+    "orig": true
    },
    {
     "q": "Money for Nothing|Dire Straits",
     "id": "1517976020",
     "name": "Money for Nothing",
     "artist": "Dire Straits",
-    "album": "It's My Life: UK Pop Hits",
+    "album": "Brothers in Arms",
     "year": 1985,
     "isrc": "GBF088590115",
-    "cover": "https://coverartarchive.org/release-group/2060bca9-1755-3c7f-8fef-2bb9ae1e0df0/front-250"
+    "cover": "https://coverartarchive.org/release-group/b02f651e-32a1-30ae-bc23-070b59170278/front-250",
+    "orig": true
    },
    {
     "q": "Walk This Way|Aerosmith",
     "id": "1883816638",
     "name": "Walk This Way",
     "artist": "Aerosmith",
-    "album": "Toys In The Attic",
+    "album": "Toys in the Attic",
     "year": 1975,
     "isrc": "USSM19906481",
-    "cover": "https://coverartarchive.org/release-group/d03bb6b1-d7b4-38ea-974e-847cbb31dca4/front-250"
+    "cover": "https://coverartarchive.org/release-group/d03bb6b1-d7b4-38ea-974e-847cbb31dca4/front-250",
+    "orig": true
    },
    {
     "q": "Barracuda|Heart",
     "id": "400072063",
     "name": "Barracuda",
     "artist": "Heart",
-    "album": "Charlie's Angels (Music from the Motion Picture)",
+    "album": "Little Queen",
     "year": 1977,
     "isrc": "USSM10016239",
-    "cover": "https://coverartarchive.org/release-group/2ece6f20-db6e-39b3-a370-28e6011cddcf/front-250"
+    "cover": "https://coverartarchive.org/release-group/2ece6f20-db6e-39b3-a370-28e6011cddcf/front-250",
+    "orig": true
    },
    {
     "q": "Black Dog|Led Zeppelin",
     "id": "580708177",
     "name": "Black Dog",
     "artist": "Led Zeppelin",
-    "album": "Led Zeppelin IV (Remastered)",
+    "album": "Led Zeppelin IV",
     "year": 1971,
     "isrc": "USAT21207028",
-    "cover": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-250"
+    "cover": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-250",
+    "orig": true
    },
    {
     "q": "Whole Lotta Love|Led Zeppelin",
     "id": "580708471",
     "name": "Whole Lotta Love",
     "artist": "Led Zeppelin",
-    "album": "Led Zeppelin II (Remastered)",
+    "album": "Led Zeppelin II",
     "year": 1969,
     "isrc": "USAT21207009",
-    "cover": "https://coverartarchive.org/release-group/33b4653d-006e-3cc1-8afb-386b15a6cd6e/front-250"
+    "cover": "https://coverartarchive.org/release-group/33b4653d-006e-3cc1-8afb-386b15a6cd6e/front-250",
+    "orig": true
    }
   ]
  },
@@ -217,17 +237,19 @@
     "album": "Hotel California",
     "year": 1976,
     "isrc": "USEE11300195",
-    "cover": "https://coverartarchive.org/release-group/836f349a-0434-3e8b-a0bc-261f77a9f99c/front-250"
+    "cover": "https://coverartarchive.org/release-group/836f349a-0434-3e8b-a0bc-261f77a9f99c/front-250",
+    "orig": true
    },
    {
     "q": "Stairway to Heaven|Led Zeppelin",
     "id": "580708180",
     "name": "Stairway to Heaven",
     "artist": "Led Zeppelin",
-    "album": "Led Zeppelin IV (Remastered)",
+    "album": "Led Zeppelin IV",
     "year": 1971,
     "isrc": "USAT21207031",
-    "cover": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-250"
+    "cover": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-250",
+    "orig": true
    },
    {
     "q": "Comfortably Numb|Pink Floyd",
@@ -237,17 +259,19 @@
     "album": "The Wall",
     "year": 1979,
     "isrc": "GBN9Y1100113",
-    "cover": "https://coverartarchive.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef/front-250"
+    "cover": "https://coverartarchive.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef/front-250",
+    "orig": true
    },
    {
     "q": "Free Bird|Lynyrd Skynyrd",
     "id": "1440838661",
     "name": "Free Bird",
     "artist": "Lynyrd Skynyrd",
-    "album": "Pronounced Leh-Nerd Skin-Nerd",
+    "album": "(pronounced ’lĕh-’nérd ’skin-’nérd)",
     "year": 1973,
     "isrc": "USMC17301722",
-    "cover": "https://coverartarchive.org/release-group/33446893-8c9f-30b6-aa73-d719df371430/front-250"
+    "cover": "https://coverartarchive.org/release-group/33446893-8c9f-30b6-aa73-d719df371430/front-250",
+    "orig": true
    },
    {
     "q": "Highway to Hell|AC/DC",
@@ -257,7 +281,8 @@
     "album": "Highway to Hell",
     "year": 1979,
     "isrc": "AUAP07900028",
-    "cover": "https://coverartarchive.org/release-group/f85647ec-a69b-3b0a-ad04-bb6076c4dcf1/front-250"
+    "cover": "https://coverartarchive.org/release-group/f85647ec-a69b-3b0a-ad04-bb6076c4dcf1/front-250",
+    "orig": true
    },
    {
     "q": "More Than a Feeling|Boston",
@@ -267,7 +292,8 @@
     "album": "Boston",
     "year": 1976,
     "isrc": "USSM17600941",
-    "cover": "https://coverartarchive.org/release-group/f0371fc4-3e22-3d8d-8ce3-4af873ea6f1c/front-250"
+    "cover": "https://coverartarchive.org/release-group/f0371fc4-3e22-3d8d-8ce3-4af873ea6f1c/front-250",
+    "orig": true
    },
    {
     "q": "Dream On|Aerosmith",
@@ -277,77 +303,96 @@
     "album": "Aerosmith",
     "year": 1973,
     "isrc": "USSM10011897",
-    "cover": "https://coverartarchive.org/release-group/8a58cc1a-be0d-3b1b-8d0d-aa8f467a59da/front-250"
+    "cover": "https://coverartarchive.org/release-group/8a58cc1a-be0d-3b1b-8d0d-aa8f467a59da/front-250",
+    "orig": true
    },
    {
     "q": "Rock and Roll|Led Zeppelin",
     "id": "580708178",
     "name": "Rock and Roll",
     "artist": "Led Zeppelin",
-    "album": "Led Zeppelin IV (Remastered)",
+    "album": "Led Zeppelin IV",
     "year": 1971,
     "isrc": "USAT21207029",
-    "cover": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-250"
+    "cover": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front-250",
+    "orig": true
    },
    {
     "q": "Gimme Shelter|The Rolling Stones",
     "id": "1500642840",
-    "name": "Gimme Shelter (Remastered 2019)",
+    "name": "Gimme Shelter",
     "artist": "The Rolling Stones",
-    "album": "Let It Bleed (Remastered 2019)",
+    "album": "Let It Bleed",
     "year": 1969,
     "isrc": "USA171910010",
-    "cover": "https://coverartarchive.org/release-group/784c0edd-0f37-33a2-9ca5-dff87b4f999c/front-250"
+    "cover": "https://coverartarchive.org/release-group/784c0edd-0f37-33a2-9ca5-dff87b4f999c/front-250",
+    "orig": true
    },
    {
     "q": "All Along the Watchtower|Jimi Hendrix",
     "id": "1435652290",
     "name": "All Along the Watchtower",
     "artist": "The Jimi Hendrix Experience",
-    "album": "Electric Ladyland - 50th Anniversary Deluxe Edition",
+    "album": "Electric Ladyland",
     "year": 1968,
     "isrc": "USQX90900749",
-    "cover": "https://coverartarchive.org/release-group/47ba2d59-5544-34a4-b108-dc08c0956298/front-250"
+    "cover": "https://coverartarchive.org/release-group/47ba2d59-5544-34a4-b108-dc08c0956298/front-250",
+    "orig": true
    },
    {
     "q": "Baba O'Riley|The Who",
     "id": "1454395524",
     "name": "Baba O'Riley",
     "artist": "The Who",
-    "album": "The Who Hits 50!",
+    "album": "Who’s Next",
     "year": 1971,
     "isrc": "GBAKW7100001",
-    "cover": "https://coverartarchive.org/release-group/9584e28b-66a7-3846-8d52-b3008a283539/front-250"
+    "cover": "https://coverartarchive.org/release-group/9584e28b-66a7-3846-8d52-b3008a283539/front-250",
+    "orig": true
+   },
+   {
+    "q": "You Really Got Me|The Kinks",
+    "id": "1436281753",
+    "name": "You Really Got Me",
+    "artist": "The Kinks",
+    "album": "Kinks",
+    "year": 1964,
+    "isrc": "GBAJE6400005",
+    "cover": "https://coverartarchive.org/release-group/874449ed-f27e-4e1b-923e-9f1aaef4cc06/front-250",
+    "orig": true
    },
    {
     "q": "La Grange|ZZ Top",
     "id": "1728071989",
     "name": "La Grange",
     "artist": "ZZ Top",
-    "album": "Tres Hombres",
+    "album": "Tres hombres",
     "year": 1973,
     "isrc": "USWB11300428",
-    "cover": "https://coverartarchive.org/release-group/3aee7fe4-813e-3f04-8280-8d25f066f143/front-250"
+    "cover": "https://coverartarchive.org/release-group/3aee7fe4-813e-3f04-8280-8d25f066f143/front-250",
+    "orig": true
    },
    {
     "q": "Sultans of Swing|Dire Straits",
     "id": "89342340",
     "name": "Sultans of Swing",
     "artist": "Dire Straits",
-    "album": "Private Investigations: The Best of Dire Straits & Mark Knopfler",
+    "album": "Dire Straits",
     "year": 1978,
     "isrc": "USWB10505254",
-    "cover": null
+    "cover": "https://coverartarchive.org/release-group/0c9bc273-a9e9-3290-b423-c61b9f8d20bc/front-250",
+    "orig": true
    },
    {
     "q": "(Don't Fear) The Reaper|Blue Öyster Cult",
-    "id": "217556132",
+    "id": "170587451",
     "name": "(Don't Fear) The Reaper",
     "artist": "Blue Öyster Cult",
     "album": "Agents of Fortune",
     "year": 1976,
     "isrc": "USSM17600477",
-    "cover": "https://coverartarchive.org/release-group/ec282fb2-4fc7-3bee-99ab-f11c6b821b55/front-250"
+    "cover": "https://coverartarchive.org/release-group/ec282fb2-4fc7-3bee-99ab-f11c6b821b55/front-250",
+    "orig": true
    },
    {
     "q": "Panama|Van Halen",
@@ -357,7 +402,8 @@
     "album": "1984",
     "year": 1984,
     "isrc": "USWB11403501",
-    "cover": "https://coverartarchive.org/release-group/5846f0c9-fec3-3b9e-a77c-fbe9a7bdf0e7/front-250"
+    "cover": "https://coverartarchive.org/release-group/5846f0c9-fec3-3b9e-a77c-fbe9a7bdf0e7/front-250",
+    "orig": true
    },
    {
     "q": "Runnin' with the Devil|Van Halen",
@@ -367,27 +413,30 @@
     "album": "Van Halen",
     "year": 1978,
     "isrc": "USWB11403457",
-    "cover": "https://coverartarchive.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496/front-250"
+    "cover": "https://coverartarchive.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496/front-250",
+    "orig": true
    },
    {
     "q": "Born to Be Wild|Steppenwolf",
     "id": "1595172446",
-    "name": "Born To Be Wild (Single Version)",
+    "name": "Born To Be Wild",
     "artist": "Steppenwolf",
-    "album": "The Best 60s Album In The World...Ever!",
+    "album": "Steppenwolf",
     "year": 1968,
     "isrc": "USMC16846563",
-    "cover": "https://coverartarchive.org/release-group/500b38c3-9186-3e14-b820-4707e47e53ee/front-250"
+    "cover": "https://coverartarchive.org/release-group/38562fbb-157e-3803-b343-94f6a710444b/front-250",
+    "orig": true
    },
    {
     "q": "Takin' Care of Business|Bachman-Turner Overdrive",
     "id": "1444532513",
     "name": "Takin' Care of Business",
     "artist": "Bachman-Turner Overdrive",
-    "album": "Gold",
+    "album": "Bachman-Turner Overdrive II",
     "year": 1973,
     "isrc": "USMR17387011",
-    "cover": "https://coverartarchive.org/release-group/af538762-521d-350d-ab93-81cb785e2ef7/front-250"
+    "cover": "https://coverartarchive.org/release-group/af538762-521d-350d-ab93-81cb785e2ef7/front-250",
+    "orig": true
    },
    {
     "q": "Rock You Like a Hurricane|Scorpions",
@@ -397,7 +446,8 @@
     "album": "Love at First Sting",
     "year": 1984,
     "isrc": "USPR38430331",
-    "cover": "https://coverartarchive.org/release-group/f74b6e75-f11c-3230-a5f1-0305d623a0a6/front-250"
+    "cover": "https://coverartarchive.org/release-group/f74b6e75-f11c-3230-a5f1-0305d623a0a6/front-250",
+    "orig": true
    }
   ]
  },
@@ -410,110 +460,121 @@
     "id": "1275819878",
     "name": "Master of Puppets",
     "artist": "Metallica",
-    "album": "Master of Puppets (Deluxe Box Set)",
+    "album": "Master of Puppets",
     "year": 1986,
     "isrc": "QMKHM1600219",
-    "cover": "https://coverartarchive.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913/front-250"
+    "cover": "https://coverartarchive.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913/front-250",
+    "orig": true
    },
    {
     "q": "One|Metallica",
     "id": "1433828082",
     "name": "One",
     "artist": "Metallica",
-    "album": "...And Justice for All (Deluxe Box Set)",
+    "album": "…And Justice for All",
     "year": 1988,
     "isrc": "QMKHM1700138",
-    "cover": "https://coverartarchive.org/release-group/67553e23-8dad-3792-b6f2-8fedd5650ff3/front-250"
+    "cover": "https://coverartarchive.org/release-group/67553e23-8dad-3792-b6f2-8fedd5650ff3/front-250",
+    "orig": true
    },
    {
     "q": "Raining Blood|Slayer",
     "id": "1733769810",
     "name": "Raining Blood",
     "artist": "Slayer",
-    "album": "Reign In Blood",
+    "album": "Reign in Blood",
     "year": 1986,
     "isrc": "USSM18600241",
-    "cover": "https://coverartarchive.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24/front-250"
+    "cover": "https://coverartarchive.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24/front-250",
+    "orig": true
    },
    {
     "q": "Ace of Spades|Motörhead",
     "id": "1442217683",
     "name": "Ace of Spades",
     "artist": "Motörhead",
-    "album": "How to Lose Friends and Alienate People (Original Movie Soundtrack)",
+    "album": "Ace of Spades",
     "year": 1980,
     "isrc": "GBAJE8000033",
-    "cover": "https://coverartarchive.org/release-group/51d51de2-0312-4798-8529-bed2ae2581c6/front-250"
+    "cover": "https://coverartarchive.org/release-group/51d51de2-0312-4798-8529-bed2ae2581c6/front-250",
+    "orig": true
    },
    {
     "q": "The Trooper|Iron Maiden",
     "id": "1713861908",
-    "name": "The Trooper (2015 Remaster)",
+    "name": "The Trooper",
     "artist": "Iron Maiden",
-    "album": "Piece of Mind (2015 Remaster)",
+    "album": "Piece of Mind",
     "year": 1983,
     "isrc": "GBCHB1500031",
-    "cover": "https://coverartarchive.org/release-group/169361b5-af6f-34ca-b8f2-13605a7f9691/front-250"
+    "cover": "https://coverartarchive.org/release-group/169361b5-af6f-34ca-b8f2-13605a7f9691/front-250",
+    "orig": true
    },
    {
     "q": "Hallowed Be Thy Name|Iron Maiden",
     "id": "1713862910",
-    "name": "Hallowed Be Thy Name (1982 Remaster)",
+    "name": "Hallowed Be Thy Name",
     "artist": "Iron Maiden",
-    "album": "The Number of the Beast (2015 Remaster)",
+    "album": "The Number of the Beast",
     "year": 1982,
     "isrc": "GBCHB1500026",
-    "cover": "https://coverartarchive.org/release-group/4ebfe175-e7ed-34cd-8e91-67c7e4a53579/front-250"
+    "cover": "https://coverartarchive.org/release-group/4ebfe175-e7ed-34cd-8e91-67c7e4a53579/front-250",
+    "orig": true
    },
    {
     "q": "Holy Wars... The Punishment Due|Megadeth",
     "id": "724649275",
     "name": "Holy Wars... The Punishment Due",
     "artist": "Megadeth",
-    "album": "Rust In Peace",
+    "album": "Rust in Peace",
     "year": 1990,
     "isrc": "USCA29000003",
-    "cover": "https://coverartarchive.org/release-group/49e5d092-0e76-3d60-a994-160a50bd2b7e/front-250"
+    "cover": "https://coverartarchive.org/release-group/19e7c9f3-7c4c-3a56-ba50-4156b39f76ca/front-250",
+    "orig": true
    },
    {
     "q": "Symphony of Destruction|Megadeth",
     "id": "725812418",
     "name": "Symphony of Destruction",
     "artist": "Megadeth",
-    "album": "Countdown to Extinction (Bonus Track Version)",
+    "album": "Countdown to Extinction",
     "year": 1992,
     "isrc": "USCA20400616",
-    "cover": "https://coverartarchive.org/release-group/04785b90-87cb-3d5d-a9a9-7f465e327bb4/front-250"
+    "cover": "https://coverartarchive.org/release-group/04785b90-87cb-3d5d-a9a9-7f465e327bb4/front-250",
+    "orig": true
    },
    {
     "q": "Hangar 18|Megadeth",
     "id": "724649293",
     "name": "Hangar 18",
     "artist": "Megadeth",
-    "album": "Rust In Peace",
+    "album": "Rust in Peace",
     "year": 1990,
     "isrc": "USCA29000005",
-    "cover": "https://coverartarchive.org/release-group/19e7c9f3-7c4c-3a56-ba50-4156b39f76ca/front-250"
+    "cover": "https://coverartarchive.org/release-group/19e7c9f3-7c4c-3a56-ba50-4156b39f76ca/front-250",
+    "orig": true
    },
    {
     "q": "Walk|Pantera",
     "id": "1255104932",
     "name": "Walk",
     "artist": "Pantera",
-    "album": "American Metal Anthems",
+    "album": "Vulgar Display of Power",
     "year": 1992,
     "isrc": "USEE10170088",
-    "cover": "https://coverartarchive.org/release-group/814e0b20-6884-31c5-9d99-d215f048cfd6/front-250"
+    "cover": "https://coverartarchive.org/release-group/814e0b20-6884-31c5-9d99-d215f048cfd6/front-250",
+    "orig": true
    },
    {
     "q": "Cowboys from Hell|Pantera",
     "id": "1163813971",
     "name": "Cowboys from Hell",
     "artist": "Pantera",
-    "album": "Cowboys from Hell",
+    "album": "Cowboys From Hell",
     "year": 1990,
     "isrc": "USRH11604170",
-    "cover": null
+    "cover": "https://coverartarchive.org/release-group/a0398241-a842-3593-83b4-a1aa1df23328/front-250",
+    "orig": true
    },
    {
     "q": "Chop Suey!|System of a Down",
@@ -523,7 +584,8 @@
     "album": "Toxicity",
     "year": 2001,
     "isrc": "USSM10107256",
-    "cover": "https://coverartarchive.org/release-group/f50fbcb4-bfcd-3784-b4c9-44f4793e66b2/front-250"
+    "cover": "https://coverartarchive.org/release-group/f50fbcb4-bfcd-3784-b4c9-44f4793e66b2/front-250",
+    "orig": true
    },
    {
     "q": "Toxicity|System of a Down",
@@ -533,77 +595,85 @@
     "album": "Toxicity",
     "year": 2001,
     "isrc": "USSM10107262",
-    "cover": "https://coverartarchive.org/release-group/f50fbcb4-bfcd-3784-b4c9-44f4793e66b2/front-250"
+    "cover": "https://coverartarchive.org/release-group/f50fbcb4-bfcd-3784-b4c9-44f4793e66b2/front-250",
+    "orig": true
    },
    {
     "q": "Duality|Slipknot",
     "id": "926187884",
     "name": "Duality",
     "artist": "Slipknot",
-    "album": "Vol. 3: (The Subliminal Verses) [Deluxe Edition]",
+    "album": "Vol. 3: (The Subliminal Verses)",
     "year": 2004,
     "isrc": "NLA321400554",
-    "cover": null
+    "cover": "https://coverartarchive.org/release-group/aa38e6f0-e748-35c8-a8d4-04ff660e9354/front-250",
+    "orig": true
    },
    {
     "q": "Painkiller|Judas Priest",
     "id": "207178166",
     "name": "Painkiller",
     "artist": "Judas Priest",
-    "album": "Painkiller (Bonus Track Version)",
+    "album": "Painkiller",
     "year": 1990,
     "isrc": "GBBBN0102557",
-    "cover": "https://coverartarchive.org/release-group/384f9bb3-6437-386f-8f1e-ff7c1b772455/front-250"
+    "cover": "https://coverartarchive.org/release-group/384f9bb3-6437-386f-8f1e-ff7c1b772455/front-250",
+    "orig": true
    },
    {
     "q": "Breaking the Law|Judas Priest",
     "id": "207346225",
     "name": "Breaking the Law",
     "artist": "Judas Priest",
-    "album": "British Steel (Bonus Track Version)",
+    "album": "British Steel",
     "year": 1980,
     "isrc": "GBBBN8000007",
-    "cover": "https://coverartarchive.org/release-group/5bd56af7-2bd6-392e-a815-b39354e3780d/front-250"
+    "cover": "https://coverartarchive.org/release-group/5bd56af7-2bd6-392e-a815-b39354e3780d/front-250",
+    "orig": true
    },
    {
     "q": "Mr. Crowley|Ozzy Osbourne",
     "id": "1490649770",
     "name": "Mr. Crowley",
     "artist": "Ozzy Osbourne",
-    "album": "The Essential Ozzy Osbourne",
+    "album": "Blizzard of Ozz",
     "year": 1980,
     "isrc": "USSM11002849",
-    "cover": "https://coverartarchive.org/release-group/1c318024-66cc-32f5-8e06-b06dc511b42c/front-250"
+    "cover": "https://coverartarchive.org/release-group/1c318024-66cc-32f5-8e06-b06dc511b42c/front-250",
+    "orig": true
    },
    {
     "q": "War Pigs|Black Sabbath",
     "id": "1198293356",
     "name": "War Pigs",
     "artist": "Black Sabbath",
-    "album": "The Ultimate Collection",
+    "album": "Paranoid",
     "year": 1970,
     "isrc": "GB5KW1601272",
-    "cover": "https://coverartarchive.org/release-group/cc053745-c447-3566-8f27-bed5438c9133/front-250"
+    "cover": "https://coverartarchive.org/release-group/cc053745-c447-3566-8f27-bed5438c9133/front-250",
+    "orig": true
    },
    {
     "q": "Peace Sells|Megadeth",
     "id": "1440838044",
     "name": "Peace Sells",
     "artist": "Megadeth",
-    "album": "Peace Sells... But Who's Buying?",
+    "album": "Peace Sells… but Who’s Buying?",
     "year": 1986,
     "isrc": "USCA28600021",
-    "cover": "https://coverartarchive.org/release-group/49e5d092-0e76-3d60-a994-160a50bd2b7e/front-250"
+    "cover": "https://coverartarchive.org/release-group/4eea6bcc-3226-3c0d-a71d-af682a0a1dd8/front-250",
+    "orig": true
    },
    {
     "q": "Fade to Black|Metallica",
     "id": "579149037",
     "name": "Fade to Black",
     "artist": "Metallica",
-    "album": "Ride the Lightning (Remastered) [2016 Remastered Version]",
+    "album": "Ride the Lightning",
     "year": 1984,
     "isrc": "USEE10170110",
-    "cover": "https://coverartarchive.org/release-group/0da580f2-6768-498f-af9d-2becaddf15e0/front-250"
+    "cover": "https://coverartarchive.org/release-group/0da580f2-6768-498f-af9d-2becaddf15e0/front-250",
+    "orig": true
    }
   ]
  },
@@ -616,80 +686,88 @@
     "id": "193063252",
     "name": "Pride and Joy",
     "artist": "Stevie Ray Vaughan & Double Trouble",
-    "album": "The Essential Stevie Ray Vaughan and Double Trouble",
+    "album": "Texas Flood",
     "year": 1983,
     "isrc": "USSM18300418",
-    "cover": "https://coverartarchive.org/release-group/ee31030f-a226-309b-b29c-3b51deb771df/front-250"
+    "cover": "https://coverartarchive.org/release-group/ee31030f-a226-309b-b29c-3b51deb771df/front-250",
+    "orig": true
    },
    {
     "q": "Texas Flood|Stevie Ray Vaughan",
     "id": "592756954",
     "name": "Texas Flood",
     "artist": "Stevie Ray Vaughan & Double Trouble",
-    "album": "Texas Flood (Legacy Edition)",
+    "album": "Texas Flood",
     "year": 1983,
     "isrc": "USSM18300229",
-    "cover": "https://coverartarchive.org/release-group/ee31030f-a226-309b-b29c-3b51deb771df/front-250"
+    "cover": "https://coverartarchive.org/release-group/ee31030f-a226-309b-b29c-3b51deb771df/front-250",
+    "orig": true
    },
    {
     "q": "Couldn't Stand the Weather|Stevie Ray Vaughan",
     "id": "382575933",
     "name": "Couldn't Stand the Weather",
     "artist": "Stevie Ray Vaughan & Double Trouble",
-    "album": "Couldn't Stand the Weather (Legacy Edition)",
+    "album": "Couldn’t Stand the Weather",
     "year": 1984,
     "isrc": "USSM18400398",
-    "cover": "https://coverartarchive.org/release-group/3544b7c3-d9f9-3f3a-9af9-43d29ba3d799/front-250"
+    "cover": "https://coverartarchive.org/release-group/3544b7c3-d9f9-3f3a-9af9-43d29ba3d799/front-250",
+    "orig": true
    },
    {
     "q": "The Thrill Is Gone|B.B. King",
     "id": "1434874397",
     "name": "The Thrill Is Gone",
     "artist": "B.B. King",
-    "album": "Greatest Hits",
+    "album": "Completely Well",
     "year": 1969,
     "isrc": "USMC16946144",
-    "cover": "https://coverartarchive.org/release-group/30cb3e58-162e-3939-bea1-fa01e2f18efb/front-250"
+    "cover": "https://coverartarchive.org/release-group/30cb3e58-162e-3939-bea1-fa01e2f18efb/front-250",
+    "orig": true
    },
    {
     "q": "Red House|Jimi Hendrix",
     "id": "357225613",
     "name": "Red House",
     "artist": "The Jimi Hendrix Experience",
-    "album": "Are You Experienced (Deluxe Version)",
+    "album": "Are You Experienced",
     "year": 1967,
     "isrc": "USQX90900781",
-    "cover": "https://coverartarchive.org/release-group/da40e720-2097-3730-8a7f-0c2ddbff4a96/front-250"
+    "cover": "https://coverartarchive.org/release-group/da40e720-2097-3730-8a7f-0c2ddbff4a96/front-250",
+    "orig": true
    },
    {
     "q": "Little Wing|Jimi Hendrix",
     "id": "344799976",
     "name": "Little Wing",
     "artist": "The Jimi Hendrix Experience",
-    "album": "Experience Hendrix: The Best of Jimi Hendrix",
+    "album": "Axis: Bold as Love",
     "year": 1967,
     "isrc": "USQX90900757",
-    "cover": "https://coverartarchive.org/release-group/0d43ffa1-b256-30f8-9b53-e69bfb155358/front-250"
+    "cover": "https://coverartarchive.org/release-group/d0b1e21e-cef6-4575-8d92-1afea1894ca3/front-250",
+    "orig": true
    },
    {
     "q": "Crossroads|Cream",
     "id": "1440784353",
     "name": "Crossroads",
     "artist": "Cream",
-    "album": "The Cream of Clapton",
+    "album": "Wheels of Fire",
     "year": 1968,
     "isrc": "GBA076800010",
-    "cover": "https://coverartarchive.org/release-group/d4cd45f8-9a77-3449-a23c-0167e181fb5e/front-250"
+    "cover": "https://coverartarchive.org/release-group/d4cd45f8-9a77-3449-a23c-0167e181fb5e/front-250",
+    "orig": true
    },
    {
     "q": "Born Under a Bad Sign|Albert King",
     "id": "1458555556",
-    "name": "Born Under A Bad Sign (Mono Mix)",
+    "name": "Born Under A Bad Sign",
     "artist": "Albert King",
-    "album": "Born Under A Bad Sign (Mono)",
+    "album": "Born Under a Bad Sign",
     "year": 1967,
     "isrc": "USC4R1901031",
-    "cover": null
+    "cover": "https://coverartarchive.org/release-group/022e4221-f872-39e2-bac5-d924c849a52d/front-250",
+    "orig": true
    },
    {
     "q": "Statesboro Blues|The Allman Brothers Band",
@@ -699,17 +777,19 @@
     "album": "Dreams",
     "year": 1989,
     "isrc": "USUR10300511",
-    "cover": "https://coverartarchive.org/release-group/603b2d86-96d3-4ea4-b8b0-f18a8a66cb94/front-250"
+    "cover": null,
+    "orig": true
    },
    {
     "q": "Still Got the Blues|Gary Moore",
     "id": "723403307",
     "name": "Still Got the Blues",
     "artist": "Gary Moore",
-    "album": "Still Got the Blues (Bonus Track Version)",
+    "album": "Still Got the Blues",
     "year": 1990,
     "isrc": "GBAAA9000090",
-    "cover": "https://coverartarchive.org/release-group/97418934-ae74-3f2c-9a6a-e120737c5549/front-250"
+    "cover": "https://coverartarchive.org/release-group/97418934-ae74-3f2c-9a6a-e120737c5549/front-250",
+    "orig": true
    },
    {
     "q": "Gravity|John Mayer",
@@ -719,7 +799,8 @@
     "album": "Continuum",
     "year": 2006,
     "isrc": "USSM10603628",
-    "cover": "https://coverartarchive.org/release-group/21e886f7-db66-3103-beb4-da9323adddc7/front-250"
+    "cover": "https://coverartarchive.org/release-group/21e886f7-db66-3103-beb4-da9323adddc7/front-250",
+    "orig": true
    },
    {
     "q": "Slow Dancing in a Burning Room|John Mayer",
@@ -729,37 +810,41 @@
     "album": "Continuum",
     "year": 2006,
     "isrc": "USSM10603632",
-    "cover": "https://coverartarchive.org/release-group/21e886f7-db66-3103-beb4-da9323adddc7/front-250"
+    "cover": "https://coverartarchive.org/release-group/21e886f7-db66-3103-beb4-da9323adddc7/front-250",
+    "orig": true
    },
    {
     "q": "Mannish Boy|Muddy Waters",
     "id": "1444532837",
-    "name": "Mannish Boy (Single Version)",
+    "name": "Mannish Boy",
     "artist": "Muddy Waters",
     "album": "Hoochie Coochie Man: The Complete Chess Masters, Vol. 2 (1952-1958)",
     "year": 1955,
     "isrc": "USMC15546488",
-    "cover": "https://coverartarchive.org/release-group/3b78a5dc-fe7d-38a7-a8fa-988ae4f96df8/front-250"
+    "cover": null,
+    "orig": true
    },
    {
     "q": "Boom Boom|John Lee Hooker",
     "id": "1440930990",
     "name": "Boom Boom",
     "artist": "John Lee Hooker",
-    "album": "Whiskey & Wimmen: John Lee Hooker's Finest (Vee-Jay Records 1955-1964)",
+    "album": "Single",
     "year": 1962,
     "isrc": "USVJ10400579",
-    "cover": "https://coverartarchive.org/release-group/19d56784-05fc-3623-8f59-e9c9b3038ddf/front-250"
+    "cover": "https://coverartarchive.org/release-group/c6af95d3-eb9c-348a-8c93-9f3ff6c84205/front-250",
+    "orig": true
    },
    {
     "q": "Sweet Home Chicago|Robert Johnson",
     "id": "546817780",
     "name": "Sweet Home Chicago",
     "artist": "Robert Johnson",
-    "album": "The Complete Recordings",
+    "album": "Single",
     "year": 1936,
     "isrc": "USSM19000065",
-    "cover": "https://coverartarchive.org/release-group/3bfcc668-a2e1-4802-a0bf-6258ec19b44a/front-250"
+    "cover": "https://coverartarchive.org/release-group/a13114ae-bab4-4591-898e-f3679ef1938a/front-250",
+    "orig": true
    },
    {
     "q": "Further On Up the Road|Eric Clapton",
@@ -769,37 +854,41 @@
     "album": "E.C. Was Here (Live)",
     "year": 1975,
     "isrc": "NLF057590048",
-    "cover": "https://coverartarchive.org/release-group/0efc3c69-e0b7-30e0-ba9d-fdcea7362d48/front-250"
+    "cover": null,
+    "orig": true
    },
    {
     "q": "Lenny|Stevie Ray Vaughan",
     "id": "193063274",
     "name": "Lenny",
     "artist": "Stevie Ray Vaughan & Double Trouble",
-    "album": "The Essential Stevie Ray Vaughan and Double Trouble",
+    "album": "Texas Flood",
     "year": 1983,
     "isrc": "USSM18300426",
-    "cover": "https://coverartarchive.org/release-group/ee31030f-a226-309b-b29c-3b51deb771df/front-250"
+    "cover": "https://coverartarchive.org/release-group/ee31030f-a226-309b-b29c-3b51deb771df/front-250",
+    "orig": true
    },
    {
     "q": "Hide Away|Freddie King",
     "id": "1225974838",
     "name": "Hideaway",
     "artist": "Freddie King",
-    "album": "Funky Rhythm & Blues Grooves",
-    "year": 1969,
+    "album": "Let's Hide Away and Dance Away with Freddie King",
+    "year": 1961,
     "isrc": "USAT21402716",
-    "cover": "https://coverartarchive.org/release-group/2e79682b-22e1-4383-afaa-1a59409dc0fb/front-250"
+    "cover": "https://coverartarchive.org/release-group/c5e9cfff-c935-3dd6-8e0e-21062db7bac1/front-250",
+    "orig": true
    },
    {
     "q": "I Can't Quit You Baby|Led Zeppelin",
     "id": "580708947",
     "name": "I Can't Quit You Baby",
     "artist": "Led Zeppelin",
-    "album": "Led Zeppelin (Remastered)",
+    "album": "Led Zeppelin",
     "year": 1969,
     "isrc": "USAT21207007",
-    "cover": "https://coverartarchive.org/release-group/0f18ec88-aa87-38a9-8a65-f03d81763560/front-250"
+    "cover": "https://coverartarchive.org/release-group/0f18ec88-aa87-38a9-8a65-f03d81763560/front-250",
+    "orig": true
    },
    {
     "q": "Jessica|The Allman Brothers Band",
@@ -809,7 +898,8 @@
     "album": "A Decade of Hits 1969-1979",
     "year": 1973,
     "isrc": "USA027625120",
-    "cover": "https://coverartarchive.org/release-group/ae0b97f4-f9cc-3f1b-862b-b5074ff56e0c/front-250"
+    "cover": null,
+    "orig": true
    }
   ]
  },
@@ -822,70 +912,77 @@
     "id": "362133505",
     "name": "Everlong",
     "artist": "Foo Fighters",
-    "album": "The Colour And The Shape",
+    "album": "The Colour and the Shape",
     "year": 1997,
     "isrc": "USRW29600011",
-    "cover": "https://coverartarchive.org/release-group/7822977a-984d-358d-823f-426139c0eaba/front-250"
+    "cover": "https://coverartarchive.org/release-group/7822977a-984d-358d-823f-426139c0eaba/front-250",
+    "orig": true
    },
    {
     "q": "Black Hole Sun|Soundgarden",
     "id": "1443211417",
     "name": "Black Hole Sun",
     "artist": "Soundgarden",
-    "album": "A-Sides",
+    "album": "Superunknown",
     "year": 1994,
     "isrc": "USAM19400007",
-    "cover": "https://coverartarchive.org/release-group/8300fe9c-0022-3c55-8a3e-8dc61f282e8c/front-250"
+    "cover": "https://coverartarchive.org/release-group/8300fe9c-0022-3c55-8a3e-8dc61f282e8c/front-250",
+    "orig": true
    },
    {
     "q": "Plush|Stone Temple Pilots",
     "id": "1263219812",
     "name": "Plush",
     "artist": "Stone Temple Pilots",
-    "album": "Core (Super Deluxe Edition)",
+    "album": "Core",
     "year": 1992,
     "isrc": "USAT21702683",
-    "cover": null
+    "cover": "https://coverartarchive.org/release-group/6ca130f1-8f1f-3aa2-8cfb-6cfda3ed5d21/front-250",
+    "orig": true
    },
    {
     "q": "Zombie|The Cranberries",
     "id": "1440735264",
     "name": "Zombie",
     "artist": "The Cranberries",
-    "album": "Stars: The Best Of The Cranberries 1992-2002",
+    "album": "No Need to Argue",
     "year": 1994,
     "isrc": "USIR29400443",
-    "cover": "https://coverartarchive.org/release-group/5ece0c50-bb0b-3cdf-90e2-287a60136d69/front-250"
+    "cover": "https://coverartarchive.org/release-group/5ece0c50-bb0b-3cdf-90e2-287a60136d69/front-250",
+    "orig": true
    },
    {
     "q": "Under the Bridge|Red Hot Chili Peppers",
     "id": "948460560",
     "name": "Under the Bridge",
     "artist": "Red Hot Chili Peppers",
-    "album": "Blood Sugar Sex Magik (Deluxe Edition)",
+    "album": "Blood Sugar Sex Magik",
     "year": 1991,
     "isrc": "USWB11402852",
-    "cover": "https://coverartarchive.org/release-group/68bee70d-b425-3813-aca7-dd7b912c3d11/front-250"
+    "cover": "https://coverartarchive.org/release-group/68bee70d-b425-3813-aca7-dd7b912c3d11/front-250",
+    "orig": true
    },
    {
     "q": "Californication|Red Hot Chili Peppers",
     "id": "947688104",
     "name": "Californication",
     "artist": "Red Hot Chili Peppers",
-    "album": "The Studio Album Collection 1991-2011",
+    "album": "Californication",
     "year": 1999,
     "isrc": "USWB11402757",
-    "cover": "https://coverartarchive.org/release-group/ca5dfcc3-83fb-3eee-9061-c27296b77b2c/front-250"
+    "cover": "https://coverartarchive.org/release-group/ca5dfcc3-83fb-3eee-9061-c27296b77b2c/front-250",
+    "orig": true
    },
    {
     "q": "Song 2|Blur",
     "id": "1764544820",
     "name": "Song 2",
     "artist": "Blur",
-    "album": "Birra Al Pub",
+    "album": "Blur",
     "year": 1997,
     "isrc": "GBAYE9600015",
-    "cover": "https://coverartarchive.org/release-group/25b8f0eb-8031-3a24-b363-476229fa882b/front-250"
+    "cover": "https://coverartarchive.org/release-group/fdd6c833-3c96-33cb-9917-72e15bcd34bc/front-250",
+    "orig": true
    },
    {
     "q": "Creep|Radiohead",
@@ -895,17 +992,19 @@
     "album": "Pablo Honey",
     "year": 1992,
     "isrc": "GBAYE9200070",
-    "cover": "https://coverartarchive.org/release-group/cd76f76b-ff15-3784-a71d-4da3078a6851/front-250"
+    "cover": "https://coverartarchive.org/release-group/cd76f76b-ff15-3784-a71d-4da3078a6851/front-250",
+    "orig": true
    },
    {
     "q": "Mr. Brightside|The Killers",
     "id": "1440891171",
     "name": "Mr. Brightside",
     "artist": "The Killers",
-    "album": "Direct Hits",
+    "album": "Hot Fuss",
     "year": 2003,
     "isrc": "USIR20400274",
-    "cover": "https://coverartarchive.org/release-group/e8c09b4e-33ae-368b-8f70-24b4e14fb9ad/front-250"
+    "cover": "https://coverartarchive.org/release-group/e8c09b4e-33ae-368b-8f70-24b4e14fb9ad/front-250",
+    "orig": true
    },
    {
     "q": "Last Nite|The Strokes",
@@ -915,37 +1014,41 @@
     "album": "Is This It",
     "year": 2001,
     "isrc": "USRC10100765",
-    "cover": "https://coverartarchive.org/release-group/efea26d1-a016-30f6-b8e2-bc8c02336b0a/front-250"
+    "cover": "https://coverartarchive.org/release-group/efea26d1-a016-30f6-b8e2-bc8c02336b0a/front-250",
+    "orig": true
    },
    {
     "q": "Wonderwall|Oasis",
     "id": "1517447333",
     "name": "Wonderwall",
     "artist": "Oasis",
-    "album": "(What's the Story) Morning Glory?",
+    "album": "(What’s the Story) Morning Glory?",
     "year": 1995,
     "isrc": "GBAAW9500189",
-    "cover": "https://coverartarchive.org/release-group/cc7e6348-cc55-31fa-aeb2-748a46a81cb3/front-250"
+    "cover": "https://coverartarchive.org/release-group/cc7e6348-cc55-31fa-aeb2-748a46a81cb3/front-250",
+    "orig": true
    },
    {
     "q": "Basket Case|Green Day",
     "id": "1673055723",
     "name": "Basket Case",
     "artist": "Green Day",
-    "album": "Rock Hymnen",
+    "album": "Dookie",
     "year": 1994,
     "isrc": "USRE19900151",
-    "cover": "https://coverartarchive.org/release-group/314cffd4-daa5-3337-85e5-e54165a96113/front-250"
+    "cover": "https://coverartarchive.org/release-group/314cffd4-daa5-3337-85e5-e54165a96113/front-250",
+    "orig": true
    },
    {
     "q": "Killing in the Name|Rage Against the Machine",
     "id": "578028952",
     "name": "Killing In The Name",
     "artist": "Rage Against the Machine",
-    "album": "Rage Against The Machine - XX (20th Anniversary Special Edition)",
+    "album": "Rage Against the Machine",
     "year": 1992,
     "isrc": "USSM11205433",
-    "cover": "https://coverartarchive.org/release-group/1305859b-8937-397f-9c33-39f62eb672fb/front-250"
+    "cover": "https://coverartarchive.org/release-group/1305859b-8937-397f-9c33-39f62eb672fb/front-250",
+    "orig": true
    },
    {
     "q": "Bulls on Parade|Rage Against the Machine",
@@ -955,17 +1058,19 @@
     "album": "Evil Empire",
     "year": 1996,
     "isrc": "USSM19502563",
-    "cover": "https://coverartarchive.org/release-group/1b469da1-e542-346b-84e6-4d7fe45be181/front-250"
+    "cover": "https://coverartarchive.org/release-group/1b469da1-e542-346b-84e6-4d7fe45be181/front-250",
+    "orig": true
    },
    {
     "q": "Today|The Smashing Pumpkins",
     "id": "712732583",
     "name": "Today",
     "artist": "The Smashing Pumpkins",
-    "album": "Rotten Apples: Greatest Hits",
+    "album": "Siamese Dream",
     "year": 1993,
     "isrc": "USVI29300027",
-    "cover": "https://coverartarchive.org/release-group/a159e102-18bb-42ca-a59e-5f96a7eff241/front-250"
+    "cover": "https://coverartarchive.org/release-group/a159e102-18bb-42ca-a59e-5f96a7eff241/front-250",
+    "orig": true
    },
    {
     "q": "Cherub Rock|The Smashing Pumpkins",
@@ -975,7 +1080,8 @@
     "album": "Siamese Dream",
     "year": 1993,
     "isrc": "USVI21100146",
-    "cover": "https://coverartarchive.org/release-group/a159e102-18bb-42ca-a59e-5f96a7eff241/front-250"
+    "cover": "https://coverartarchive.org/release-group/a159e102-18bb-42ca-a59e-5f96a7eff241/front-250",
+    "orig": true
    },
    {
     "q": "Alive|Pearl Jam",
@@ -985,7 +1091,8 @@
     "album": "Ten",
     "year": 1991,
     "isrc": "USSM19100003",
-    "cover": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front-250"
+    "cover": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front-250",
+    "orig": true
    },
    {
     "q": "Even Flow|Pearl Jam",
@@ -995,17 +1102,19 @@
     "album": "Ten",
     "year": 1991,
     "isrc": "USSM19100673",
-    "cover": "https://coverartarchive.org/release-group/6a69c169-45ea-34b2-9c87-c56b7aa008b1/front-250"
+    "cover": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front-250",
+    "orig": true
    },
    {
     "q": "Learn to Fly|Foo Fighters",
     "id": "334812018",
     "name": "Learn to Fly",
     "artist": "Foo Fighters",
-    "album": "Greatest Hits",
+    "album": "There Is Nothing Left to Lose",
     "year": 1999,
     "isrc": "USRW39900002",
-    "cover": "https://coverartarchive.org/release-group/1cfc9a17-1fdb-30dd-83ca-dce93c481492/front-250"
+    "cover": "https://coverartarchive.org/release-group/1cfc9a17-1fdb-30dd-83ca-dce93c481492/front-250",
+    "orig": true
    },
    {
     "q": "Fell in Love with a Girl|The White Stripes",
@@ -1015,7 +1124,8 @@
     "album": "White Blood Cells",
     "year": 2001,
     "isrc": "GBBKS0100352",
-    "cover": "https://coverartarchive.org/release-group/c5a0411f-374e-360d-9364-3ddec3007162/front-250"
+    "cover": "https://coverartarchive.org/release-group/c5a0411f-374e-360d-9364-3ddec3007162/front-250",
+    "orig": true
    }
   ]
  },
@@ -1031,37 +1141,41 @@
     "album": "Wish You Were Here",
     "year": 1975,
     "isrc": "GBN9Y1100088",
-    "cover": "https://coverartarchive.org/release-group/1a272023-10d3-38ee-bab3-317b55fcc21d/front-250"
+    "cover": "https://coverartarchive.org/release-group/1a272023-10d3-38ee-bab3-317b55fcc21d/front-250",
+    "orig": true
    },
    {
     "q": "Blackbird|The Beatles",
     "id": "1441133834",
     "name": "Blackbird",
     "artist": "The Beatles",
-    "album": "The Beatles (The White Album)",
+    "album": "The Beatles",
     "year": 1968,
     "isrc": "GBAYE0601654",
-    "cover": "https://coverartarchive.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3/front-250"
+    "cover": "https://coverartarchive.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3/front-250",
+    "orig": true
    },
    {
     "q": "Dust in the Wind|Kansas",
     "id": "193730684",
     "name": "Dust In the Wind",
     "artist": "Kansas",
-    "album": "Point of Know Return (Expanded Edition)",
+    "album": "Point of Know Return",
     "year": 1977,
     "isrc": "USSM10103196",
-    "cover": "https://coverartarchive.org/release-group/c71e6754-dbc9-3882-82ce-7d41457d1fb5/front-250"
+    "cover": "https://coverartarchive.org/release-group/c71e6754-dbc9-3882-82ce-7d41457d1fb5/front-250",
+    "orig": true
    },
    {
     "q": "Tears in Heaven|Eric Clapton",
     "id": "1648144423",
     "name": "Tears in Heaven",
     "artist": "Eric Clapton",
-    "album": "Clapton Chronicles: The Best of Eric Clapton",
+    "album": "Single",
     "year": 1992,
     "isrc": "USRE19100010",
-    "cover": "https://coverartarchive.org/release-group/980a5895-d230-3fed-b178-d9d3acbf9da3/front-250"
+    "cover": "https://coverartarchive.org/release-group/8cdec6e6-79c3-332d-a22f-8fe0c2106b51/front-250",
+    "orig": true
    },
    {
     "q": "Hallelujah|Jeff Buckley",
@@ -1071,27 +1185,30 @@
     "album": "Grace",
     "year": 1994,
     "isrc": "USSM19400915",
-    "cover": "https://coverartarchive.org/release-group/ea29c347-696f-3165-986d-7bad1394b178/front-250"
+    "cover": "https://coverartarchive.org/release-group/ea29c347-696f-3165-986d-7bad1394b178/front-250",
+    "orig": true
    },
    {
     "q": "Fast Car|Tracy Chapman",
     "id": "1051106565",
-    "name": "Fast Car (2015 Remastered)",
+    "name": "Fast Car",
     "artist": "Tracy Chapman",
-    "album": "Greatest Hits",
+    "album": "Tracy Chapman",
     "year": 1988,
     "isrc": "USRH11508087",
-    "cover": "https://coverartarchive.org/release-group/a738bdf1-f610-30aa-9ae7-9a4f90d6f2d7/front-250"
+    "cover": "https://coverartarchive.org/release-group/a738bdf1-f610-30aa-9ae7-9a4f90d6f2d7/front-250",
+    "orig": true
    },
    {
     "q": "Free Fallin'|Tom Petty",
     "id": "1469579716",
     "name": "Free Fallin'",
     "artist": "Tom Petty",
-    "album": "Greatest Hits",
+    "album": "Full Moon Fever",
     "year": 1989,
     "isrc": "USMC18925673",
-    "cover": "https://coverartarchive.org/release-group/ffbef03e-3651-39db-8a2f-e140dc5aa219/front-250"
+    "cover": "https://coverartarchive.org/release-group/ffbef03e-3651-39db-8a2f-e140dc5aa219/front-250",
+    "orig": true
    },
    {
     "q": "Landslide|Fleetwood Mac",
@@ -1101,47 +1218,52 @@
     "album": "Fleetwood Mac",
     "year": 1975,
     "isrc": "USWB11103115",
-    "cover": "https://coverartarchive.org/release-group/6b5d9bf1-f496-34b5-9488-7df2533d6208/front-250"
+    "cover": "https://coverartarchive.org/release-group/6b5d9bf1-f496-34b5-9488-7df2533d6208/front-250",
+    "orig": true
    },
    {
     "q": "Patience|Guns N' Roses",
     "id": "1377827086",
     "name": "Patience",
     "artist": "Guns N' Roses",
-    "album": "Appetite For Destruction (Super Deluxe)",
+    "album": "G N’ R Lies",
     "year": 1988,
     "isrc": "USGF18819805",
-    "cover": "https://coverartarchive.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a/front-250"
+    "cover": "https://coverartarchive.org/release-group/b1b42d92-bbd0-349d-b2f8-ee4e6ef1bd9c/front-250",
+    "orig": true
    },
    {
     "q": "More Than Words|Extreme",
     "id": "1443118039",
-    "name": "More Than Words (Radio Edit)",
+    "name": "More Than Words",
     "artist": "EXTREME",
-    "album": "Extreme II: Pornograffitti (Deluxe)",
+    "album": "Single",
     "year": 1990,
     "isrc": "USUM71409289",
-    "cover": "https://coverartarchive.org/release-group/aa3a0897-0c54-37b1-8b21-c2e98e045eaf/front-250"
+    "cover": "https://coverartarchive.org/release-group/9877726e-a1d0-3488-a496-f58d6c2b44b1/front-250",
+    "orig": true
    },
    {
     "q": "Good Riddance (Time of Your Life)|Green Day",
-    "id": "1160991171",
+    "id": "1649631210",
     "name": "Good Riddance (Time of Your Life)",
     "artist": "Green Day",
-    "album": "International Superhits!",
+    "album": "nimrod.",
     "year": 1997,
     "isrc": "USRE11600605",
-    "cover": "https://coverartarchive.org/release-group/4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332/front-250"
+    "cover": "https://coverartarchive.org/release-group/4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332/front-250",
+    "orig": true
    },
    {
     "q": "Here Comes the Sun|The Beatles",
     "id": "1441164589",
     "name": "Here Comes the Sun",
     "artist": "The Beatles",
-    "album": "Abbey Road (Remastered)",
+    "album": "Abbey Road",
     "year": 1969,
     "isrc": "GBAYE0601696",
-    "cover": "https://coverartarchive.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d/front-250"
+    "cover": "https://coverartarchive.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d/front-250",
+    "orig": true
    },
    {
     "q": "Redemption Song|Bob Marley & The Wailers",
@@ -1151,27 +1273,30 @@
     "album": "Uprising",
     "year": 1980,
     "isrc": "USIR28000018",
-    "cover": "https://coverartarchive.org/release-group/6dd29c00-7539-319d-98e0-b2f07e861497/front-250"
+    "cover": "https://coverartarchive.org/release-group/6dd29c00-7539-319d-98e0-b2f07e861497/front-250",
+    "orig": true
    },
    {
     "q": "Hey There Delilah|Plain White T's",
     "id": "1442825350",
     "name": "Hey There Delilah",
     "artist": "Plain White T's",
-    "album": "Every Second Counts",
+    "album": "All That We Needed",
     "year": 2005,
     "isrc": "USHR10622325",
-    "cover": "https://coverartarchive.org/release-group/38508fd2-b3bd-3740-ab80-a5328868af27/front-250"
+    "cover": "https://coverartarchive.org/release-group/9bab6c1a-bc74-3d40-96aa-ef00d0e2171c/front-250",
+    "orig": true
    },
    {
     "q": "Iris|Goo Goo Dolls",
-    "id": "329935736",
+    "id": "1712307299",
     "name": "Iris",
     "artist": "The Goo Goo Dolls",
-    "album": "City of Angels (Music from the Motion Picture)",
+    "album": "Dizzy Up the Girl",
     "year": 1998,
-    "isrc": "USWB19800160",
-    "cover": "https://coverartarchive.org/release-group/097ff669-1ff3-39a7-b981-b8e50a905856/front-250"
+    "isrc": "USWB10704707",
+    "cover": "https://coverartarchive.org/release-group/097ff669-1ff3-39a7-b981-b8e50a905856/front-250",
+    "orig": true
    },
    {
     "q": "Name|Goo Goo Dolls",
@@ -1179,39 +1304,43 @@
     "name": "Name",
     "artist": "The Goo Goo Dolls",
     "album": "A Boy Named Goo",
-    "year": 1995,
+    "year": 1994,
     "isrc": "USWB11508809",
-    "cover": "https://coverartarchive.org/release-group/097ff669-1ff3-39a7-b981-b8e50a905856/front-250"
+    "cover": "https://coverartarchive.org/release-group/8560f46b-7e9a-3405-8a9f-0c7c8d5873ac/front-250",
+    "orig": true
    },
    {
     "q": "Babe I'm Gonna Leave You|Led Zeppelin",
     "id": "580708941",
     "name": "Babe I'm Gonna Leave You",
     "artist": "Led Zeppelin",
-    "album": "Led Zeppelin (Remastered)",
+    "album": "Led Zeppelin",
     "year": 1969,
     "isrc": "USAT21207001",
-    "cover": "https://coverartarchive.org/release-group/0f18ec88-aa87-38a9-8a65-f03d81763560/front-250"
+    "cover": "https://coverartarchive.org/release-group/0f18ec88-aa87-38a9-8a65-f03d81763560/front-250",
+    "orig": true
    },
    {
     "q": "Space Oddity|David Bowie",
     "id": "1676421247",
     "name": "Space Oddity",
     "artist": "David Bowie",
-    "album": "Legacy (The Very Best of David Bowie) [Deluxe Edition]",
+    "album": "David Bowie",
     "year": 1969,
     "isrc": "USJT10900021",
-    "cover": "https://coverartarchive.org/release-group/2e12918c-4973-3537-b9ab-e4723ae1ae1d/front-250"
+    "cover": "https://coverartarchive.org/release-group/2e12918c-4973-3537-b9ab-e4723ae1ae1d/front-250",
+    "orig": true
    },
    {
     "q": "Wild World|Cat Stevens",
     "id": "1535560798",
     "name": "Wild World",
     "artist": "Cat Stevens",
-    "album": "Tea for the Tillerman (2020 Remaster)",
+    "album": "Tea for the Tillerman",
     "year": 1970,
     "isrc": "GBUM71905965",
-    "cover": "https://coverartarchive.org/release-group/418678e7-2807-3bed-a305-11b4181e533e/front-250"
+    "cover": "https://coverartarchive.org/release-group/418678e7-2807-3bed-a305-11b4181e533e/front-250",
+    "orig": true
    },
    {
     "q": "The Sound of Silence|Simon & Garfunkel",
@@ -1221,7 +1350,8 @@
     "album": "The Singer",
     "year": 1920,
     "isrc": "USSM16401137",
-    "cover": "https://coverartarchive.org/release-group/6c21abaf-2962-3037-836f-842431587949/front-250"
+    "cover": null,
+    "orig": true
    }
   ]
  }

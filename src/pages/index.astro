@@ -11,24 +11,18 @@ import { LISTS } from '@/lib/lists';
 import { songPath } from '@/lib/apple';
 import { artistPath, browseOptions, catalogStats, listArtists, newReleases, photoUrl, releasePath } from '@/lib/catalog';
 import { photoOf } from '@/lib/photos';
+import { GUITAR_ACTS } from '@/lib/guitar-acts';
 
 const quiet = <T,>(p: Promise<T>, what: string) => p.catch((e: Error) => { console.error(`home ${what} failed:`, e.message); return null; });
 const [stats, artists, fresh, opts] = await Promise.all([
   quiet(catalogStats(), 'stats'), quiet(listArtists({ limit: 120 }), 'artists'), quiet(newReleases(8), 'new'), quiet(browseOptions(), 'genres'),
 ]);
-// "Popular guitar artists": the catalog ranks by fame and its genre tags are loose (Lana Del Rey, Cher and Demi Lovato
-// pass as rock), so the home row keeps only guitar-led acts, most famous first.
-const GUITAR_ACTS = new Set(['The Beatles', 'The Rolling Stones', 'Jimi Hendrix', 'Led Zeppelin', 'Queen', 'Metallica', 'Pink Floyd',
-  'AC/DC', 'Nirvana', 'Red Hot Chili Peppers', 'Iron Maiden', 'Ozzy Osbourne', 'Black Sabbath', 'Guns N’ Roses', "Guns N' Roses", 'Eagles',
-  'Eric Clapton', 'Van Halen', 'Foo Fighters', 'Green Day', 'Deep Purple', 'The Who', 'Radiohead', 'Santana', 'Stevie Ray Vaughan',
-  'Dire Straits', 'Pearl Jam', 'The Doors', 'Linkin Park', 'Slash', 'Kiss', 'Aerosmith', 'Rush', 'Megadeth', 'Slayer', 'Pantera',
-  'Muse', 'The White Stripes', 'Arctic Monkeys', 'Fleetwood Mac', 'Lynyrd Skynyrd', 'B.B. King', 'Chuck Berry', 'Judas Priest',
-  'Def Leppard', 'Bon Jovi', 'The Smiths', 'Rage Against the Machine', 'System of a Down', 'Soundgarden', 'Alice in Chains']);
 const guitarArtists = artists ? artists.items.filter((a) => GUITAR_ACTS.has(a.name)).slice(0, 12) : [];
 const k = (n: number) => (n >= 1000 ? `${Math.floor(n / 1000)}K+` : String(n));
-const heroStats: Stat[] = stats
+// Guitar artists: the count the Artists page lists; catalog_stats.artists is a wider set (41K vs 6.4K) and disagreed with it.
+const heroStats: Stat[] = stats && artists
   ? [
-      { n: k(stats.artists), label: 'Guitar artists', color: '#C2560C' },
+      { n: k(artists.total), label: 'Guitar artists', color: '#C2560C' },
       { n: k(stats.albums), label: 'Albums', color: '#0B6E65' },
       { n: '84', label: 'Scales', color: '#5146D9' },
       { n: '100M+', label: 'Songs to search', color: '#C62A6E' },
@@ -181,4 +175,5 @@ const TOOLS = [
   .tool-grid a:hover { transform: translateY(-2px); }
   .tool-grid .ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--tint); color: var(--primary); margin-bottom: 8px; }
   .tool-grid b { font-size: 17px; } .tool-grid span:not(.ic) { font-size: 14px; color: var(--muted); }
+  @media (max-width: 640px) { .genre-tiles, .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>

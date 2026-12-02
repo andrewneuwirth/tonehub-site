@@ -55,8 +55,7 @@
     </div>
     <div class="find">
       <h3>Backing tracks</h3>
-      <a class="btn primary" href={youtubeSearchUrl(q)} target="_blank" rel="noopener">Find on YouTube</a>
-      <code>{q}</code>
+      <a class="btn" href={youtubeSearchUrl(q)} target="_blank" rel="noopener">Find on YouTube</a>
     </div>
   </aside>
 
@@ -77,10 +76,9 @@
   .pick h3.mt { margin-top: 22px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .tchip { height: 36px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--divider); background: var(--surface); color: var(--text); font: 700 14px var(--font); cursor: pointer; }
-  .tchip[aria-pressed='true'] { background: var(--text); color: var(--surface); border-color: transparent; }
+  .tchip[aria-pressed='true'] { background: var(--fill); color: var(--on-primary); border-color: transparent; }
   .tempo { display: flex; align-items: center; gap: 10px; }
   .tempo input { width: 90px; height: 40px; border-radius: 12px; border: 1px solid var(--divider); background: var(--surface); color: var(--text); padding: 0 12px; font: 700 16px var(--font); }
   .find { display: grid; justify-items: start; gap: 10px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--divider); }
   .find h3 { margin: 0; }
-  .find code { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
 </style>
