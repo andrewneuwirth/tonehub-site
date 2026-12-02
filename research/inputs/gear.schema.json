@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tonehub.app/schemas/gear-catalog-v1.json",
+  "title": "ToneHub gear catalog",
+  "description": "Facts about guitars, amps, pedals and multi-effects: names, knob labels, dial ranges, switch positions. See docs/design/gear-catalog.md.",
+  "type": "object",
+  "required": ["schema_version", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "about": {"type": "string"},
+    "entries": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/entry"}}
+  },
+  "$defs": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "kind": {"enum": ["guitar", "bass", "acoustic", "amp", "pedal", "multi"]},
+    "illustration": {"enum": ["s", "t", "singlecut", "doublecut", "offset", "semihollow", "acoustic", "bass",
+                              "combo112", "combo212", "stack", "modeling",
+                              "compact", "wide", "mini", "wah", "multi"]},
+    "dial": {"enum": ["0-10", "1-10", "0-12", "1-12", "clock", "center", "selector", "unknown"]},
+    "role": {"enum": [
+      "gain", "drive", "volume", "master", "level", "bass", "mid", "mid_freq", "treble", "presence", "resonance",
+      "contour", "tone", "isf", "tilt", "reverb", "reverb_tone", "delay", "time", "feedback", "mix", "rate", "depth",
+      "modulation", "sustain", "attack", "release", "ratio", "threshold", "decay", "pre_delay", "blend", "eq_band",
+      "boost", "fx_level", "fx_select", "amp_type", "preset", "power", "mode", "voicing", "shape", "pitch", "wah",
+      "assignable", "select"]},
+    "switch_role": {"anyOf": [
+      {"$ref": "#/$defs/role"},
+      {"enum": ["channel", "bright", "tight", "tuner", "tap_tempo", "coil_split", "circuit", "phase", "pickup_combo", "filter"]}]},
+    "knob": {
+      "type": "object",
+      "required": ["label", "role", "dial"],
+      "additionalProperties": false,
+      "properties": {
+        "label": {"type": "string", "minLength": 1, "description": "As printed on the panel (amps/pedals) or the function name (guitars)."},
+        "role": {"$ref": "#/$defs/role"},
+        "dial": {"$ref": "#/$defs/dial"},
+        "group": {"type": "string", "description": "Channel or section the knob belongs to, e.g. CLEAN, CH2, VIBRATO."},
+        "values": {"type": "array", "items": {"type": "string"}, "description": "Positions of a selector knob."}
+      }
+    },
+    "switch": {
+      "type": "object",
+      "required": ["label", "positions"],
+      "additionalProperties": false,
+      "properties": {
+        "label": {"type": "string", "minLength": 1},
+        "positions": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "role": {"$ref": "#/$defs/switch_role"}
+      }
+    },
+    "amp_controls": {
+      "type": "object",
+      "required": ["knobs", "switches"],
+      "additionalProperties": false,
+      "properties": {
+        "channels": {"type": "array", "items": {"type": "string"}},
+        "knobs": {"type": "array", "items": {"$ref": "#/$defs/knob"}},
+        "switches": {"type": "array", "items": {"$ref": "#/$defs/switch"}}
+      }
+    },
+    "guitar_controls": {
+      "type": "object",
+      "required": ["knobs"],
+      "additionalProperties": false,
+      "properties": {
+        "layout": {"type": "string", "description": "Template key used when the entry was written (strat, lp, tele, ...)."},
+        "knobs": {"type": "array", "items": {"$ref": "#/$defs/knob"}},
+        "selector": {
+          "type": "object",
+          "required": ["type", "positions"],
+          "additionalProperties": false,
+          "properties": {
+            "type": {"type": "string"},
+            "positions": {"type": "array", "minItems": 2, "items": {"type": "string"}}
+          }
+        },
+        "switches": {"type": "array", "items": {"$ref": "#/$defs/switch"}}
+      }
+    },
+    "tone_knob": {"enum": ["bass", "mid", "treble", "presence", "tone_cut"]},
+    "taper": {"enum": ["linear", "log", "reverse_log"]},
+    "fmv_stack": {"type": "object", "required": ["r1", "r2", "r3", "r4", "c1", "c2", "c3"], "additionalProperties": false, "description": "FMV (Fender/Marshall/Mesa/Vox) stack, Yeh & Smith DAFx-06 Fig. 1 names: r1 treble pot, r2 bass pot, r3 mid pot or fixed mid resistor, r4 slope resistor, c1 treble cap, c2 bass cap, c3 mid cap. Ohms and farads.", "properties": {"r1": {"type": "number", "exclusiveMinimum": 0}, "r2": {"type": "number", "exclusiveMinimum": 0}, "r3": {"type": "number", "exclusiveMinimum": 0}, "r4": {"type": "number", "exclusiveMinimum": 0}, "c1": {"type": "number", "exclusiveMinimum": 0}, "c2": {"type": "number", "exclusiveMinimum": 0}, "c3": {"type": "number", "exclusiveMinimum": 0}}},
+    "baxandall_stack": {"type": "object", "required": ["ra", "rb", "pb", "ca", "cb", "ct1", "ct2", "pt", "ri", "rl"], "additionalProperties": false, "description": "Passive Baxandall/James stack (app/GtrTone/Gear/AmpTone/ToneStack.swift). Ohms and farads.", "properties": {"ra": {"type": "number", "exclusiveMinimum": 0}, "rb": {"type": "number", "exclusiveMinimum": 0}, "pb": {"type": "number", "exclusiveMinimum": 0}, "ca": {"type": "number", "exclusiveMinimum": 0}, "cb": {"type": "number", "exclusiveMinimum": 0}, "ct1": {"type": "number", "exclusiveMinimum": 0}, "ct2": {"type": "number", "exclusiveMinimum": 0}, "pt": {"type": "number", "exclusiveMinimum": 0}, "ri": {"type": "number", "exclusiveMinimum": 0}, "rl": {"type": "number", "exclusiveMinimum": 0}}},
+    "eq_section": {"type": "object", "required": ["knob", "type", "freq", "min_db", "max_db"], "additionalProperties": false, "description": "RBJ cookbook section driven by a knob: gain dB = min_db + (max_db - min_db) * taper(position). q is Q for a peak, slope S for a shelf.", "properties": {"knob": {"$ref": "#/$defs/tone_knob"}, "type": {"enum": ["low_shelf", "high_shelf", "peak"]}, "freq": {"type": "number", "exclusiveMinimum": 0}, "min_db": {"type": "number"}, "max_db": {"type": "number"}, "q": {"type": "number", "exclusiveMinimum": 0}, "taper": {"$ref": "#/$defs/taper"}}},
+    "gain_range": {"type": "object", "required": ["ref", "knob"], "additionalProperties": false, "description": "Reference-amp gain ref[0]..ref[1] maps onto gain-knob rotation knob[0]..knob[1] (0..1) as low + (high - low) * u^curve. Estimates.", "properties": {"channel": {"type": "string", "description": "From controls.channels; omit for the whole amp."}, "ref": {"type": "array", "minItems": 2, "items": {"type": "number"}}, "knob": {"type": "array", "minItems": 2, "items": {"type": "number"}}, "curve": {"type": "number", "exclusiveMinimum": 0}}},
+    "tone": {"type": "object", "required": ["family", "confidence", "basis", "scale", "gain"], "additionalProperties": false, "description": "Tone-stack model for translating ToneHub's reference-amp settings to this amp (AmpTranslator). Never verified: confidence says where the values come from.", "properties": {"family": {"enum": ["fender_tmb", "marshall_tmb", "mesa_tmb", "vox_topboost", "baxandall", "active_eq"]}, "confidence": {"enum": ["family-typical", "from-schematic"]}, "basis": {"type": "string", "minLength": 1}, "scale": {"enum": ["0-10", "1-10", "0-12", "1-12", "clock"]}, "stack": {"anyOf": [{"$ref": "#/$defs/fmv_stack"}, {"$ref": "#/$defs/baxandall_stack"}]}, "tapers": {"type": "object", "additionalProperties": false, "properties": {"bass": {"$ref": "#/$defs/taper"}, "mid": {"$ref": "#/$defs/taper"}, "treble": {"$ref": "#/$defs/taper"}}}, "fixed": {"type": "object", "additionalProperties": false, "description": "Knobs the panel lacks, held at this resistance fraction (a fixed mid resistor as r3 at mid 1.0).", "properties": {"bass": {"type": "number"}, "mid": {"type": "number"}, "treble": {"type": "number"}, "presence": {"type": "number"}, "tone_cut": {"type": "number"}}}, "eq": {"type": "array", "items": {"$ref": "#/$defs/eq_section"}}, "gain": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/gain_range"}}}},
+    "entry": {
+      "type": "object",
+      "required": ["id", "kind", "brand", "model", "aka", "illustration", "finish", "controls", "source", "verified"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/slug"},
+        "kind": {"$ref": "#/$defs/kind"},
+        "brand": {"type": "string", "minLength": 1},
+        "model": {"type": "string", "minLength": 1},
+        "aka": {"type": "array", "items": {"type": "string"}},
+        "year_range": {"type": ["string", "null"], "pattern": "^(\\d{4}s?)(-(\\d{4})?)?$"},
+        "illustration": {"$ref": "#/$defs/illustration"},
+        "finish": {"type": "string", "description": "Generic color words for the drawing, e.g. sunburst, black."},
+        "tech": {"enum": ["tube", "solid-state", "digital", "hybrid", "analog"]},
+        "category": {"type": "string", "description": "Pedal/multi effect family: overdrive, distortion, fuzz, delay, ..."},
+        "pickups": {"type": ["string", "null"], "description": "Guitars only: SSS, HSS, HH, P90x2, P, PJ, JJ, piezo, none, ..."},
+        "controls": {"type": "object"},
+        "notes": {"type": "string"},
+        "source": {"type": ["string", "null"], "format": "uri", "description": "Manufacturer manual or product page used to check the controls."},
+        "verified": {"type": "boolean"},
+        "verify_note": {"type": "string"},
+        "tone": {"$ref": "#/$defs/tone"}
+      },
+      "allOf": [
+        {"if": {"properties": {"kind": {"enum": ["guitar", "bass", "acoustic"]}}},
+         "then": {"properties": {"controls": {"$ref": "#/$defs/guitar_controls"}}, "required": ["pickups"]},
+         "else": {"properties": {"controls": {"$ref": "#/$defs/amp_controls"}}}},
+        {"if": {"properties": {"verified": {"const": true}}},
+         "then": {"properties": {"source": {"type": "string"}}}}
+      ]
+    }
+  }
+}

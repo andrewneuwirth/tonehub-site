@@ -1,0 +1,69 @@
+{
+ "id": "analogman-king-of-tone",
+ "kind": "pedal",
+ "brand": "Analogman",
+ "model": "King of Tone",
+ "aka": [
+  "kot",
+  "king of tone"
+ ],
+ "year_range": null,
+ "illustration": "wide",
+ "finish": "gold",
+ "tech": "analog",
+ "category": "overdrive",
+ "controls": {
+  "channels": [],
+  "knobs": [
+   {
+    "label": "VOLUME",
+    "role": "level",
+    "dial": "clock",
+    "group": "LEFT"
+   },
+   {
+    "label": "DRIVE",
+    "role": "gain",
+    "dial": "clock",
+    "group": "LEFT"
+   },
+   {
+    "label": "TONE",
+    "role": "tone",
+    "dial": "clock",
+    "group": "LEFT"
+   },
+   {
+    "label": "VOLUME",
+    "role": "level",
+    "dial": "clock",
+    "group": "RIGHT"
+   },
+   {
+    "label": "DRIVE",
+    "role": "gain",
+    "dial": "clock",
+    "group": "RIGHT"
+   },
+   {
+    "label": "TONE",
+    "role": "tone",
+    "dial": "clock",
+    "group": "RIGHT"
+   }
+  ],
+  "switches": [
+   {
+    "label": "MODE (per side, internal)",
+    "positions": [
+     "OD",
+     "Distortion",
+     "Boost"
+    ],
+    "role": "voicing"
+   }
+  ]
+ },
+ "source": null,
+ "verified": false
+}

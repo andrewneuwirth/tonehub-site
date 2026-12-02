@@ -1,0 +1,860 @@
+{"id": "chapman-ml1-pro-modern", "kind": "guitar", "brand": "Chapman", "model": "ML1 Pro Modern"}
+{"id": "charvel-pro-mod-san-dimas-style-1", "kind": "guitar", "brand": "Charvel", "model": "Pro-Mod San Dimas Style 1"}
+{"id": "charvel-pro-mod-so-cal-style-1", "kind": "guitar", "brand": "Charvel", "model": "Pro-Mod So-Cal Style 1"}
+{"id": "danelectro-59m-nos-plus", "kind": "guitar", "brand": "Danelectro", "model": "'59M NOS+"}
+{"id": "epiphone-casino", "kind": "guitar", "brand": "Epiphone", "model": "Casino"}
+{"id": "epiphone-crestwood-custom", "kind": "guitar", "brand": "Epiphone", "model": "Crestwood Custom"}
+{"id": "epiphone-dot", "kind": "guitar", "brand": "Epiphone", "model": "Dot"}
+{"id": "epiphone-es-335", "kind": "guitar", "brand": "Epiphone", "model": "ES-335"}
+{"id": "epiphone-es-339", "kind": "guitar", "brand": "Epiphone", "model": "ES-339"}
+{"id": "epiphone-explorer", "kind": "guitar", "brand": "Epiphone", "model": "Explorer"}
+{"id": "epiphone-firebird", "kind": "guitar", "brand": "Epiphone", "model": "Firebird"}
+{"id": "epiphone-flying-v", "kind": "guitar", "brand": "Epiphone", "model": "Flying V"}
+{"id": "epiphone-les-paul-classic", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Classic"}
+{"id": "epiphone-les-paul-custom", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Custom"}
+{"id": "epiphone-les-paul-junior", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Junior"}
+{"id": "epiphone-les-paul-melody-maker-e1", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Melody Maker E1"}
+{"id": "epiphone-les-paul-modern", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Modern"}
+{"id": "epiphone-les-paul-muse", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Muse"}
+{"id": "epiphone-les-paul-prophecy", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Prophecy"}
+{"id": "epiphone-les-paul-special", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Special"}
+{"id": "epiphone-les-paul-special-double-cut", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Special Double Cut"}
+{"id": "epiphone-les-paul-standard-50s", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Standard '50s"}
+{"id": "epiphone-les-paul-standard-60s", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Standard '60s"}
+{"id": "epiphone-les-paul-studio", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Studio"}
+{"id": "epiphone-les-paul-tribute", "kind": "guitar", "brand": "Epiphone", "model": "Les Paul Tribute"}
+{"id": "epiphone-riviera", "kind": "guitar", "brand": "Epiphone", "model": "Riviera"}
+{"id": "epiphone-sg-custom", "kind": "guitar", "brand": "Epiphone", "model": "SG Custom"}
+{"id": "epiphone-sg-modern-figured", "kind": "guitar", "brand": "Epiphone", "model": "SG Modern Figured"}
+{"id": "epiphone-sg-muse", "kind": "guitar", "brand": "Epiphone", "model": "SG Muse"}
+{"id": "epiphone-sg-prophecy", "kind": "guitar", "brand": "Epiphone", "model": "SG Prophecy"}
+{"id": "epiphone-sg-special", "kind": "guitar", "brand": "Epiphone", "model": "SG Special"}
+{"id": "epiphone-sg-standard", "kind": "guitar", "brand": "Epiphone", "model": "SG Standard"}
+{"id": "epiphone-sheraton", "kind": "guitar", "brand": "Epiphone", "model": "Sheraton"}
+{"id": "ernie-ball-music-man-axis", "kind": "guitar", "brand": "Ernie Ball Music Man", "model": "Axis"}
+{"id": "ernie-ball-music-man-cutlass", "kind": "guitar", "brand": "Ernie Ball Music Man", "model": "Cutlass"}
+{"id": "ernie-ball-music-man-jp15", "kind": "guitar", "brand": "Ernie Ball Music Man", "model": "JP15"}
+{"id": "esp-ltd-ec-1000", "kind": "guitar", "brand": "ESP LTD", "model": "EC-1000"}
+{"id": "esp-ltd-ec-256", "kind": "guitar", "brand": "ESP LTD", "model": "EC-256"}
+{"id": "esp-ltd-kh-202", "kind": "guitar", "brand": "ESP LTD", "model": "KH-202"}
+{"id": "esp-ltd-m-200", "kind": "guitar", "brand": "ESP LTD", "model": "M-200"}
+{"id": "esp-ltd-mh-1000", "kind": "guitar", "brand": "ESP LTD", "model": "MH-1000"}
+{"id": "esp-ltd-snakebyte", "kind": "guitar", "brand": "ESP LTD", "model": "Snakebyte"}
+{"id": "esp-ltd-viper-256", "kind": "guitar", "brand": "ESP LTD", "model": "Viper-256"}
+{"id": "evh-striped-series-frankenstein", "kind": "guitar", "brand": "EVH", "model": "Striped Series Frankenstein"}
+{"id": "evh-wolfgang-special", "kind": "guitar", "brand": "EVH", "model": "Wolfgang Special"}
+{"id": "fender-american-performer-stratocaster", "kind": "guitar", "brand": "Fender", "model": "American Performer Stratocaster"}
+{"id": "fender-american-professional-ii-jazzmaster", "kind": "guitar", "brand": "Fender", "model": "American Professional II Jazzmaster"}
+{"id": "fender-american-professional-ii-stratocaster", "kind": "guitar", "brand": "Fender", "model": "American Professional II Stratocaster"}
+{"id": "fender-american-professional-ii-stratocaster-hss", "kind": "guitar", "brand": "Fender", "model": "American Professional II Stratocaster HSS"}
+{"id": "fender-american-professional-ii-telecaster", "kind": "guitar", "brand": "Fender", "model": "American Professional II Telecaster"}
+{"id": "fender-american-standard-stratocaster", "kind": "guitar", "brand": "Fender", "model": "American Standard Stratocaster"}
+{"id": "fender-american-ultra-stratocaster", "kind": "guitar", "brand": "Fender", "model": "American Ultra Stratocaster"}
+{"id": "fender-american-ultra-telecaster", "kind": "guitar", "brand": "Fender", "model": "American Ultra Telecaster"}
+{"id": "fender-american-vintage-ii-1951-telecaster", "kind": "guitar", "brand": "Fender", "model": "American Vintage II 1951 Telecaster"}
+{"id": "fender-american-vintage-ii-1961-stratocaster", "kind": "guitar", "brand": "Fender", "model": "American Vintage II 1961 Stratocaster"}
+{"id": "fender-eric-clapton-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Eric Clapton Stratocaster"}
+{"id": "fender-jimi-hendrix-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Jimi Hendrix Stratocaster"}
+{"id": "fender-kurt-cobain-jaguar", "kind": "guitar", "brand": "Fender", "model": "Kurt Cobain Jaguar"}
+{"id": "fender-meteora", "kind": "guitar", "brand": "Fender", "model": "Meteora"}
+{"id": "fender-player-duo-sonic", "kind": "guitar", "brand": "Fender", "model": "Player Duo-Sonic"}
+{"id": "fender-player-ii-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Player II Stratocaster"}
+{"id": "fender-player-ii-stratocaster-hss", "kind": "guitar", "brand": "Fender", "model": "Player II Stratocaster HSS"}
+{"id": "fender-player-ii-telecaster", "kind": "guitar", "brand": "Fender", "model": "Player II Telecaster"}
+{"id": "fender-player-jaguar", "kind": "guitar", "brand": "Fender", "model": "Player Jaguar"}
+{"id": "fender-player-jazzmaster", "kind": "guitar", "brand": "Fender", "model": "Player Jazzmaster"}
+{"id": "fender-player-lead-iii", "kind": "guitar", "brand": "Fender", "model": "Player Lead III"}
+{"id": "fender-player-mustang", "kind": "guitar", "brand": "Fender", "model": "Player Mustang"}
+{"id": "fender-player-plus-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Player Plus Stratocaster"}
+{"id": "fender-player-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Player Stratocaster"}
+{"id": "fender-player-stratocaster-hss", "kind": "guitar", "brand": "Fender", "model": "Player Stratocaster HSS"}
+{"id": "fender-player-telecaster", "kind": "guitar", "brand": "Fender", "model": "Player Telecaster"}
+{"id": "fender-standard-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Standard Stratocaster"}
+{"id": "fender-stevie-ray-vaughan-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Stevie Ray Vaughan Stratocaster"}
+{"id": "fender-telecaster-custom", "kind": "guitar", "brand": "Fender", "model": "Telecaster Custom"}
+{"id": "fender-telecaster-deluxe", "kind": "guitar", "brand": "Fender", "model": "Telecaster Deluxe"}
+{"id": "fender-telecaster-thinline", "kind": "guitar", "brand": "Fender", "model": "Telecaster Thinline"}
+{"id": "fender-vintera-50s-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Vintera '50s Stratocaster"}
+{"id": "fender-vintera-ii-50s-nocaster", "kind": "guitar", "brand": "Fender", "model": "Vintera II '50s Nocaster"}
+{"id": "fender-vintera-ii-60s-stratocaster", "kind": "guitar", "brand": "Fender", "model": "Vintera II '60s Stratocaster"}
+{"id": "gibson-es-335", "kind": "guitar", "brand": "Gibson", "model": "ES-335"}
+{"id": "gibson-es-339", "kind": "guitar", "brand": "Gibson", "model": "ES-339"}
+{"id": "gibson-explorer", "kind": "guitar", "brand": "Gibson", "model": "Explorer"}
+{"id": "gibson-firebird", "kind": "guitar", "brand": "Gibson", "model": "Firebird"}
+{"id": "gibson-flying-v", "kind": "guitar", "brand": "Gibson", "model": "Flying V"}
+{"id": "gibson-les-paul-classic", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Classic"}
+{"id": "gibson-les-paul-custom", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Custom"}
+{"id": "gibson-les-paul-junior", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Junior"}
+{"id": "gibson-les-paul-modern", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Modern"}
+{"id": "gibson-les-paul-special", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Special"}
+{"id": "gibson-les-paul-standard-50s", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Standard '50s"}
+{"id": "gibson-les-paul-standard-60s", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Standard '60s"}
+{"id": "gibson-les-paul-studio", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Studio"}
+{"id": "gibson-les-paul-tribute", "kind": "guitar", "brand": "Gibson", "model": "Les Paul Tribute"}
+{"id": "gibson-sg-junior", "kind": "guitar", "brand": "Gibson", "model": "SG Junior"}
+{"id": "gibson-sg-special", "kind": "guitar", "brand": "Gibson", "model": "SG Special"}
+{"id": "gibson-sg-standard", "kind": "guitar", "brand": "Gibson", "model": "SG Standard"}
+{"id": "gibson-sg-standard-61", "kind": "guitar", "brand": "Gibson", "model": "SG Standard '61"}
+{"id": "godin-5th-avenue", "kind": "guitar", "brand": "Godin", "model": "5th Avenue"}
+{"id": "gretsch-g2210-streamliner-junior-jet-club", "kind": "guitar", "brand": "Gretsch", "model": "G2210 Streamliner Junior Jet Club"}
+{"id": "gretsch-g2420-streamliner-hollow-body", "kind": "guitar", "brand": "Gretsch", "model": "G2420 Streamliner Hollow Body"}
+{"id": "gretsch-g2622-streamliner-center-block", "kind": "guitar", "brand": "Gretsch", "model": "G2622 Streamliner Center Block"}
+{"id": "gretsch-g2655tg-streamliner-center-block-jr", "kind": "guitar", "brand": "Gretsch", "model": "G2655TG Streamliner Center Block Jr."}
+{"id": "gretsch-g5230t-electromatic-jet", "kind": "guitar", "brand": "Gretsch", "model": "G5230T Electromatic Jet"}
+{"id": "gretsch-g5420t-electromatic-classic", "kind": "guitar", "brand": "Gretsch", "model": "G5420T Electromatic Classic"}
+{"id": "gretsch-g5422t-electromatic-classic-double-cut", "kind": "guitar", "brand": "Gretsch", "model": "G5422T Electromatic Classic Double-Cut"}
+{"id": "gretsch-g6120t-players-edition-nashville", "kind": "guitar", "brand": "Gretsch", "model": "G6120T Players Edition Nashville"}
+{"id": "gretsch-g6136-white-falcon", "kind": "guitar", "brand": "Gretsch", "model": "G6136 White Falcon"}
+{"id": "harley-benton-dc-580", "kind": "guitar", "brand": "Harley Benton", "model": "DC-580"}
+{"id": "harley-benton-ja-60", "kind": "guitar", "brand": "Harley Benton", "model": "JA-60"}
+{"id": "harley-benton-sc-450", "kind": "guitar", "brand": "Harley Benton", "model": "SC-450"}
+{"id": "harley-benton-sc-500", "kind": "guitar", "brand": "Harley Benton", "model": "SC-500"}
+{"id": "harley-benton-st-20", "kind": "guitar", "brand": "Harley Benton", "model": "ST-20"}
+{"id": "harley-benton-st-20hss", "kind": "guitar", "brand": "Harley Benton", "model": "ST-20HSS"}
+{"id": "harley-benton-st-62", "kind": "guitar", "brand": "Harley Benton", "model": "ST-62"}
+{"id": "harley-benton-st-modern-hh", "kind": "guitar", "brand": "Harley Benton", "model": "ST-Modern HH"}
+{"id": "harley-benton-te-20", "kind": "guitar", "brand": "Harley Benton", "model": "TE-20"}
+{"id": "harley-benton-te-20hh", "kind": "guitar", "brand": "Harley Benton", "model": "TE-20HH"}
+{"id": "harley-benton-te-62cc", "kind": "guitar", "brand": "Harley Benton", "model": "TE-62CC"}
+{"id": "ibanez-as53", "kind": "guitar", "brand": "Ibanez", "model": "AS53"}
+{"id": "ibanez-as73", "kind": "guitar", "brand": "Ibanez", "model": "AS73"}
+{"id": "ibanez-az2204", "kind": "guitar", "brand": "Ibanez", "model": "AZ2204"}
+{"id": "ibanez-az2402", "kind": "guitar", "brand": "Ibanez", "model": "AZ2402"}
+{"id": "ibanez-az42p1", "kind": "guitar", "brand": "Ibanez", "model": "AZ42P1"}
+{"id": "ibanez-azes40", "kind": "guitar", "brand": "Ibanez", "model": "AZES40"}
+{"id": "ibanez-grg121dx", "kind": "guitar", "brand": "Ibanez", "model": "GRG121DX"}
+{"id": "ibanez-grx20", "kind": "guitar", "brand": "Ibanez", "model": "GRX20"}
+{"id": "ibanez-grx70qa", "kind": "guitar", "brand": "Ibanez", "model": "GRX70QA"}
+{"id": "ibanez-jem7v", "kind": "guitar", "brand": "Ibanez", "model": "JEM7V"}
+{"id": "ibanez-rg421", "kind": "guitar", "brand": "Ibanez", "model": "RG421"}
+{"id": "ibanez-rg450dxb", "kind": "guitar", "brand": "Ibanez", "model": "RG450DXB"}
+{"id": "ibanez-rg470", "kind": "guitar", "brand": "Ibanez", "model": "RG470"}
+{"id": "ibanez-rg550", "kind": "guitar", "brand": "Ibanez", "model": "RG550"}
+{"id": "ibanez-rg7421", "kind": "guitar", "brand": "Ibanez", "model": "RG7421"}
+{"id": "ibanez-rg8", "kind": "guitar", "brand": "Ibanez", "model": "RG8"}
+{"id": "ibanez-rga42fm", "kind": "guitar", "brand": "Ibanez", "model": "RGA42FM"}
+{"id": "ibanez-s521", "kind": "guitar", "brand": "Ibanez", "model": "S521"}
+{"id": "ibanez-s670qm", "kind": "guitar", "brand": "Ibanez", "model": "S670QM"}
+{"id": "jackson-american-series-soloist-sl2-dx", "kind": "guitar", "brand": "Jackson", "model": "American Series Soloist SL2 DX"}
+{"id": "jackson-js11-dinky", "kind": "guitar", "brand": "Jackson", "model": "JS11 Dinky"}
+{"id": "jackson-js22-dinky", "kind": "guitar", "brand": "Jackson", "model": "JS22 Dinky"}
+{"id": "jackson-js32-dinky-arch-top-dka", "kind": "guitar", "brand": "Jackson", "model": "JS32 Dinky Arch Top DKA"}
+{"id": "jackson-js32-king-v", "kind": "guitar", "brand": "Jackson", "model": "JS32 King V"}
+{"id": "jackson-js32-rhoads", "kind": "guitar", "brand": "Jackson", "model": "JS32 Rhoads"}
+{"id": "jackson-pro-plus-soloist-sla3q", "kind": "guitar", "brand": "Jackson", "model": "Pro Plus Series Soloist SLA3Q"}
+{"id": "jackson-x-series-dinky-dk1a", "kind": "guitar", "brand": "Jackson", "model": "X Series Dinky DK1A"}
+{"id": "jackson-x-series-dinky-dk3xr-hss", "kind": "guitar", "brand": "Jackson", "model": "X Series Dinky DK3XR HSS"}
+{"id": "jackson-x-series-kelly-kex", "kind": "guitar", "brand": "Jackson", "model": "X Series Kelly KEX"}
+{"id": "jackson-x-series-soloist-sl3x", "kind": "guitar", "brand": "Jackson", "model": "X Series Soloist SL3X"}
+{"id": "kramer-baretta", "kind": "guitar", "brand": "Kramer", "model": "Baretta"}
+{"id": "prs-custom-24", "kind": "guitar", "brand": "PRS", "model": "Custom 24"}
+{"id": "prs-mccarty-594", "kind": "guitar", "brand": "PRS", "model": "McCarty 594"}
+{"id": "prs-se-ce-24", "kind": "guitar", "brand": "PRS", "model": "SE CE 24"}
+{"id": "prs-se-custom-24", "kind": "guitar", "brand": "PRS", "model": "SE Custom 24"}
+{"id": "prs-se-hollowbody-standard", "kind": "guitar", "brand": "PRS", "model": "SE Hollowbody Standard"}
+{"id": "prs-se-mccarty-594", "kind": "guitar", "brand": "PRS", "model": "SE McCarty 594"}
+{"id": "prs-se-pauls-guitar", "kind": "guitar", "brand": "PRS", "model": "SE Paul's Guitar"}
+{"id": "prs-se-silver-sky", "kind": "guitar", "brand": "PRS", "model": "SE Silver Sky"}
+{"id": "prs-se-standard-24", "kind": "guitar", "brand": "PRS", "model": "SE Standard 24"}
+{"id": "prs-silver-sky", "kind": "guitar", "brand": "PRS", "model": "Silver Sky"}
+{"id": "reverend-double-agent-w", "kind": "guitar", "brand": "Reverend", "model": "Double Agent W"}
+{"id": "rickenbacker-330", "kind": "guitar", "brand": "Rickenbacker", "model": "330"}
+{"id": "rickenbacker-360", "kind": "guitar", "brand": "Rickenbacker", "model": "360"}
+{"id": "schecter-c-1-platinum", "kind": "guitar", "brand": "Schecter", "model": "C-1 Platinum"}
+{"id": "schecter-c-1-sls-elite", "kind": "guitar", "brand": "Schecter", "model": "C-1 SLS Elite"}
+{"id": "schecter-demon-6", "kind": "guitar", "brand": "Schecter", "model": "Demon-6"}
+{"id": "schecter-hellraiser-c-1", "kind": "guitar", "brand": "Schecter", "model": "Hellraiser C-1"}
+{"id": "schecter-keith-merrow-km-7-mk-iii-standard", "kind": "guitar", "brand": "Schecter", "model": "Keith Merrow KM-7 MK-III Standard"}
+{"id": "schecter-omen-extreme-6", "kind": "guitar", "brand": "Schecter", "model": "Omen Extreme-6"}
+{"id": "sire-larry-carlton-s3", "kind": "guitar", "brand": "Sire", "model": "Larry Carlton S3"}
+{"id": "squier-40th-anniversary-stratocaster", "kind": "guitar", "brand": "Squier", "model": "40th Anniversary Stratocaster"}
+{"id": "squier-affinity-series-stratocaster", "kind": "guitar", "brand": "Squier", "model": "Affinity Series Stratocaster"}
+{"id": "squier-affinity-series-stratocaster-hss", "kind": "guitar", "brand": "Squier", "model": "Affinity Series Stratocaster HSS"}
+{"id": "squier-affinity-series-telecaster", "kind": "guitar", "brand": "Squier", "model": "Affinity Series Telecaster"}
+{"id": "squier-bullet-stratocaster-ht", "kind": "guitar", "brand": "Squier", "model": "Bullet Stratocaster HT"}
+{"id": "squier-classic-vibe-50s-stratocaster", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe '50s Stratocaster"}
+{"id": "squier-classic-vibe-50s-telecaster", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe '50s Telecaster"}
+{"id": "squier-classic-vibe-60s-stratocaster", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe '60s Stratocaster"}
+{"id": "squier-classic-vibe-70s-jaguar", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe '70s Jaguar"}
+{"id": "squier-classic-vibe-70s-stratocaster-hss", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe '70s Stratocaster HSS"}
+{"id": "squier-classic-vibe-70s-telecaster-custom", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe '70s Telecaster Custom"}
+{"id": "squier-classic-vibe-70s-telecaster-thinline", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe '70s Telecaster Thinline"}
+{"id": "squier-classic-vibe-jazzmaster", "kind": "guitar", "brand": "Squier", "model": "Classic Vibe Jazzmaster"}
+{"id": "squier-contemporary-stratocaster-special", "kind": "guitar", "brand": "Squier", "model": "Contemporary Stratocaster Special"}
+{"id": "squier-mini-stratocaster", "kind": "guitar", "brand": "Squier", "model": "Mini Stratocaster"}
+{"id": "squier-paranormal-cyclone", "kind": "guitar", "brand": "Squier", "model": "Paranormal Cyclone"}
+{"id": "squier-paranormal-jazzmaster-xii", "kind": "guitar", "brand": "Squier", "model": "Paranormal Jazzmaster XII"}
+{"id": "squier-sonic-stratocaster", "kind": "guitar", "brand": "Squier", "model": "Sonic Stratocaster"}
+{"id": "squier-sonic-stratocaster-hss", "kind": "guitar", "brand": "Squier", "model": "Sonic Stratocaster HSS"}
+{"id": "squier-sonic-telecaster", "kind": "guitar", "brand": "Squier", "model": "Sonic Telecaster"}
+{"id": "sterling-by-music-man-axis-ax50", "kind": "guitar", "brand": "Sterling by Music Man", "model": "Axis AX50"}
+{"id": "sterling-by-music-man-cutlass-ct50", "kind": "guitar", "brand": "Sterling by Music Man", "model": "Cutlass CT50"}
+{"id": "sterling-by-music-man-intro-cutlass-ct20hss", "kind": "guitar", "brand": "Sterling by Music Man", "model": "Intro Series Cutlass CT20HSS"}
+{"id": "sterling-by-music-man-jp60", "kind": "guitar", "brand": "Sterling by Music Man", "model": "JP60"}
+{"id": "sterling-by-music-man-stingray-plus-sr50x", "kind": "guitar", "brand": "Sterling by Music Man", "model": "StingRay Plus SR50X"}
+{"id": "sterling-by-music-man-axis-ax3", "kind": "guitar", "brand": "Sterling by Music Man", "model": "SUB Series Axis AX3"}
+{"id": "sterling-by-music-man-sub-cutlass-ct30hss", "kind": "guitar", "brand": "Sterling by Music Man", "model": "SUB Series Cutlass CT30HSS"}
+{"id": "sterling-by-music-man-stingray-sr30", "kind": "guitar", "brand": "Sterling by Music Man", "model": "SUB Series StingRay SR30"}
+{"id": "strandberg-boden-standard-nx-6", "kind": "guitar", "brand": "Strandberg", "model": "Boden Standard NX 6"}
+{"id": "yamaha-pacifica-012", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica 012"}
+{"id": "yamaha-pacifica-112j", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica 112J"}
+{"id": "yamaha-pacifica-112v", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica 112V"}
+{"id": "yamaha-pacifica-120h", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica 120H"}
+{"id": "yamaha-pacifica-611hfm", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica 611HFM"}
+{"id": "yamaha-pacifica-612viifm", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica 612VIIFM"}
+{"id": "yamaha-pacifica-professional-pacp12", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica Professional PACP12"}
+{"id": "yamaha-pacifica-sc-professional-pacp11s", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica SC Professional PACP11S"}
+{"id": "yamaha-pacifica-standard-plus", "kind": "guitar", "brand": "Yamaha", "model": "Pacifica Standard Plus"}
+{"id": "yamaha-revstar-element-rse20", "kind": "guitar", "brand": "Yamaha", "model": "Revstar Element RSE20"}
+{"id": "epiphone-thunderbird-64", "kind": "bass", "brand": "Epiphone", "model": "Thunderbird '64"}
+{"id": "epiphone-viola-bass", "kind": "bass", "brand": "Epiphone", "model": "Viola Bass"}
+{"id": "ernie-ball-music-man-stingray-special-4-h", "kind": "bass", "brand": "Ernie Ball Music Man", "model": "StingRay Special 4 H"}
+{"id": "esp-ltd-b-10", "kind": "bass", "brand": "ESP LTD", "model": "B-10"}
+{"id": "fender-american-professional-ii-jazz-bass", "kind": "bass", "brand": "Fender", "model": "American Professional II Jazz Bass"}
+{"id": "fender-american-professional-ii-precision-bass", "kind": "bass", "brand": "Fender", "model": "American Professional II Precision Bass"}
+{"id": "fender-player-jazz-bass", "kind": "bass", "brand": "Fender", "model": "Player Jazz Bass"}
+{"id": "fender-player-mustang-bass-pj", "kind": "bass", "brand": "Fender", "model": "Player Mustang Bass PJ"}
+{"id": "fender-player-precision-bass", "kind": "bass", "brand": "Fender", "model": "Player Precision Bass"}
+{"id": "gibson-sg-standard-bass", "kind": "bass", "brand": "Gibson", "model": "SG Standard Bass"}
+{"id": "gibson-thunderbird-bass", "kind": "bass", "brand": "Gibson", "model": "Thunderbird Bass"}
+{"id": "hofner-ignition-violin-bass", "kind": "bass", "brand": "Hofner", "model": "Ignition Violin Bass"}
+{"id": "ibanez-gsr200", "kind": "bass", "brand": "Ibanez", "model": "GSR200"}
+{"id": "ibanez-sr300e", "kind": "bass", "brand": "Ibanez", "model": "SR300E"}
+{"id": "ibanez-sr500e", "kind": "bass", "brand": "Ibanez", "model": "SR500E"}
+{"id": "rickenbacker-4003", "kind": "bass", "brand": "Rickenbacker", "model": "4003"}
+{"id": "schecter-stiletto-extreme-4", "kind": "bass", "brand": "Schecter", "model": "Stiletto Extreme-4"}
+{"id": "sire-marcus-miller-v7-alder", "kind": "bass", "brand": "Sire", "model": "Marcus Miller V7 Alder"}
+{"id": "spector-ns-ethos-hp-4", "kind": "bass", "brand": "Spector", "model": "NS Ethos HP 4"}
+{"id": "squier-affinity-series-jazz-bass", "kind": "bass", "brand": "Squier", "model": "Affinity Series Jazz Bass"}
+{"id": "squier-affinity-series-precision-bass-pj", "kind": "bass", "brand": "Squier", "model": "Affinity Series Precision Bass PJ"}
+{"id": "squier-classic-vibe-60s-jazz-bass", "kind": "bass", "brand": "Squier", "model": "Classic Vibe '60s Jazz Bass"}
+{"id": "squier-classic-vibe-70s-precision-bass", "kind": "bass", "brand": "Squier", "model": "Classic Vibe '70s Precision Bass"}
+{"id": "squier-sonic-bronco-bass", "kind": "bass", "brand": "Squier", "model": "Sonic Bronco Bass"}
+{"id": "squier-sonic-precision-bass", "kind": "bass", "brand": "Squier", "model": "Sonic Precision Bass"}
+{"id": "sterling-by-music-man-stingray-ray4", "kind": "bass", "brand": "Sterling by Music Man", "model": "StingRay Ray4"}
+{"id": "warwick-rockbass-corvette-basic-4", "kind": "bass", "brand": "Warwick", "model": "RockBass Corvette Basic 4"}
+{"id": "yamaha-bb234", "kind": "bass", "brand": "Yamaha", "model": "BB234"}
+{"id": "yamaha-trbx174", "kind": "bass", "brand": "Yamaha", "model": "TRBX174"}
+{"id": "alvarez-ad60", "kind": "acoustic", "brand": "Alvarez", "model": "AD60"}
+{"id": "cordoba-c5", "kind": "acoustic", "brand": "Cordoba", "model": "C5"}
+{"id": "cort-ad810", "kind": "acoustic", "brand": "Cort", "model": "AD810"}
+{"id": "eastman-e10d", "kind": "acoustic", "brand": "Eastman", "model": "E10D"}
+{"id": "epiphone-dr-100", "kind": "acoustic", "brand": "Epiphone", "model": "DR-100"}
+{"id": "epiphone-hummingbird-studio", "kind": "acoustic", "brand": "Epiphone", "model": "Hummingbird Studio"}
+{"id": "epiphone-j-45-studio", "kind": "acoustic", "brand": "Epiphone", "model": "J-45 Studio"}
+{"id": "fender-acoustasonic-player-telecaster", "kind": "acoustic", "brand": "Fender", "model": "Acoustasonic Player Telecaster"}
+{"id": "fender-cd-60s", "kind": "acoustic", "brand": "Fender", "model": "CD-60S"}
+{"id": "fender-cd-60sce", "kind": "acoustic", "brand": "Fender", "model": "CD-60SCE"}
+{"id": "fender-fa-115", "kind": "acoustic", "brand": "Fender", "model": "FA-115"}
+{"id": "fender-malibu-player", "kind": "acoustic", "brand": "Fender", "model": "Malibu Player"}
+{"id": "gibson-hummingbird-standard", "kind": "acoustic", "brand": "Gibson", "model": "Hummingbird Standard"}
+{"id": "gibson-j-35", "kind": "acoustic", "brand": "Gibson", "model": "J-35"}
+{"id": "gibson-j-45-standard", "kind": "acoustic", "brand": "Gibson", "model": "J-45 Standard"}
+{"id": "gibson-sj-200-standard", "kind": "acoustic", "brand": "Gibson", "model": "SJ-200 Standard"}
+{"id": "gretsch-jim-dandy-parlor", "kind": "acoustic", "brand": "Gretsch", "model": "Jim Dandy Parlor"}
+{"id": "guild-d-40-traditional", "kind": "acoustic", "brand": "Guild", "model": "D-40 Traditional"}
+{"id": "guild-om-240e", "kind": "acoustic", "brand": "Guild", "model": "OM-240E"}
+{"id": "ibanez-aeg50", "kind": "acoustic", "brand": "Ibanez", "model": "AEG50"}
+{"id": "ibanez-pf15", "kind": "acoustic", "brand": "Ibanez", "model": "PF15"}
+{"id": "martin-000-15m", "kind": "acoustic", "brand": "Martin", "model": "000-15M"}
+{"id": "martin-000-28", "kind": "acoustic", "brand": "Martin", "model": "000-28"}
+{"id": "martin-d-jr-10", "kind": "acoustic", "brand": "Martin", "model": "D Jr-10"}
+{"id": "martin-d-15m", "kind": "acoustic", "brand": "Martin", "model": "D-15M"}
+{"id": "martin-d-18", "kind": "acoustic", "brand": "Martin", "model": "D-18"}
+{"id": "martin-d-28", "kind": "acoustic", "brand": "Martin", "model": "D-28"}
+{"id": "martin-d-x1e", "kind": "acoustic", "brand": "Martin", "model": "D-X1E"}
+{"id": "martin-hd-28", "kind": "acoustic", "brand": "Martin", "model": "HD-28"}
+{"id": "martin-lx1-little-martin", "kind": "acoustic", "brand": "Martin", "model": "LX1 Little Martin"}
+{"id": "martin-om-28", "kind": "acoustic", "brand": "Martin", "model": "OM-28"}
+{"id": "ovation-celebrity-standard", "kind": "acoustic", "brand": "Ovation", "model": "Celebrity Standard"}
+{"id": "seagull-s6-original", "kind": "acoustic", "brand": "Seagull", "model": "S6 Original"}
+{"id": "takamine-ef341sc", "kind": "acoustic", "brand": "Takamine", "model": "EF341SC"}
+{"id": "takamine-gd20", "kind": "acoustic", "brand": "Takamine", "model": "GD20"}
+{"id": "takamine-gd30ce", "kind": "acoustic", "brand": "Takamine", "model": "GD30CE"}
+{"id": "taylor-110e", "kind": "acoustic", "brand": "Taylor", "model": "110e"}
+{"id": "taylor-114ce", "kind": "acoustic", "brand": "Taylor", "model": "114ce"}
+{"id": "taylor-214ce", "kind": "acoustic", "brand": "Taylor", "model": "214ce"}
+{"id": "taylor-314ce", "kind": "acoustic", "brand": "Taylor", "model": "314ce"}
+{"id": "taylor-814ce", "kind": "acoustic", "brand": "Taylor", "model": "814ce"}
+{"id": "taylor-academy-12e", "kind": "acoustic", "brand": "Taylor", "model": "Academy 12e"}
+{"id": "taylor-baby-taylor-bt1", "kind": "acoustic", "brand": "Taylor", "model": "Baby Taylor BT1"}
+{"id": "taylor-big-baby-bbt", "kind": "acoustic", "brand": "Taylor", "model": "Big Baby BBT"}
+{"id": "taylor-gs-mini", "kind": "acoustic", "brand": "Taylor", "model": "GS Mini"}
+{"id": "taylor-gs-mini-e-koa", "kind": "acoustic", "brand": "Taylor", "model": "GS Mini-e Koa"}
+{"id": "washburn-harvest-d7s", "kind": "acoustic", "brand": "Washburn", "model": "Harvest D7S"}
+{"id": "yamaha-a1m", "kind": "acoustic", "brand": "Yamaha", "model": "A1M"}
+{"id": "yamaha-apx600", "kind": "acoustic", "brand": "Yamaha", "model": "APX600"}
+{"id": "yamaha-c40", "kind": "acoustic", "brand": "Yamaha", "model": "C40"}
+{"id": "yamaha-f310", "kind": "acoustic", "brand": "Yamaha", "model": "F310"}
+{"id": "yamaha-fg800", "kind": "acoustic", "brand": "Yamaha", "model": "FG800"}
+{"id": "yamaha-fg830", "kind": "acoustic", "brand": "Yamaha", "model": "FG830"}
+{"id": "yamaha-fs800", "kind": "acoustic", "brand": "Yamaha", "model": "FS800"}
+{"id": "yamaha-jr1", "kind": "acoustic", "brand": "Yamaha", "model": "JR1"}
+{"id": "yamaha-ll16-are", "kind": "acoustic", "brand": "Yamaha", "model": "LL16 ARE"}
+{"id": "ampeg-ba-108-v2", "kind": "amp", "brand": "Ampeg", "model": "BA-108 V2"}
+{"id": "ampeg-rocket-bass-rb-108", "kind": "amp", "brand": "Ampeg", "model": "Rocket Bass RB-108"}
+{"id": "ampeg-rocket-bass-rb-110", "kind": "amp", "brand": "Ampeg", "model": "Rocket Bass RB-110"}
+{"id": "ampeg-svt-cl", "kind": "amp", "brand": "Ampeg", "model": "SVT-CL"}
+{"id": "blackstar-debut-15e", "kind": "amp", "brand": "Blackstar", "model": "Debut 15E"}
+{"id": "blackstar-debut-30e", "kind": "amp", "brand": "Blackstar", "model": "Debut 30E"}
+{"id": "blackstar-debut-50r", "kind": "amp", "brand": "Blackstar", "model": "Debut 50R"}
+{"id": "blackstar-fly-3", "kind": "amp", "brand": "Blackstar", "model": "Fly 3"}
+{"id": "blackstar-ht-club-40-mkiii", "kind": "amp", "brand": "Blackstar", "model": "HT Club 40 MkIII"}
+{"id": "blackstar-ht-club-50-mkiii", "kind": "amp", "brand": "Blackstar", "model": "HT Club 50 MkIII"}
+{"id": "blackstar-ht-stage-60-212-mkiii", "kind": "amp", "brand": "Blackstar", "model": "HT Stage 60 212 MkIII"}
+{"id": "blackstar-ht-1r-mkiii", "kind": "amp", "brand": "Blackstar", "model": "HT-1R MkIII"}
+{"id": "blackstar-ht-5r-mkiii", "kind": "amp", "brand": "Blackstar", "model": "HT-5R MkIII"}
+{"id": "blackstar-id-core-10-v3", "kind": "amp", "brand": "Blackstar", "model": "ID:Core 10 V3"}
+{"id": "blackstar-id-core-10-v4", "kind": "amp", "brand": "Blackstar", "model": "ID:Core 10 V4"}
+{"id": "blackstar-id-core-20-v3", "kind": "amp", "brand": "Blackstar", "model": "ID:Core 20 V3"}
+{"id": "blackstar-id-core-20-v4", "kind": "amp", "brand": "Blackstar", "model": "ID:Core 20 V4"}
+{"id": "blackstar-id-core-40-v3", "kind": "amp", "brand": "Blackstar", "model": "ID:Core 40 V3"}
+{"id": "blackstar-id-core-40-v4", "kind": "amp", "brand": "Blackstar", "model": "ID:Core 40 V4"}
+{"id": "blackstar-id-core-beam", "kind": "amp", "brand": "Blackstar", "model": "ID:Core BEAM"}
+{"id": "blackstar-silverline-standard", "kind": "amp", "brand": "Blackstar", "model": "Silverline Standard"}
+{"id": "blackstar-st-james-50-6l6", "kind": "amp", "brand": "Blackstar", "model": "St. James 50 6L6"}
+{"id": "blackstar-st-james-50-el34", "kind": "amp", "brand": "Blackstar", "model": "St. James 50 EL34"}
+{"id": "blackstar-studio-10-6l6", "kind": "amp", "brand": "Blackstar", "model": "Studio 10 6L6"}
+{"id": "blackstar-studio-10-el34", "kind": "amp", "brand": "Blackstar", "model": "Studio 10 EL34"}
+{"id": "blackstar-studio-10-kt88", "kind": "amp", "brand": "Blackstar", "model": "Studio 10 KT88"}
+{"id": "boss-acoustic-singer-live-lt", "kind": "amp", "brand": "BOSS", "model": "Acoustic Singer Live LT"}
+{"id": "boss-katana-100-gen-3", "kind": "amp", "brand": "BOSS", "model": "Katana-100 Gen 3"}
+{"id": "boss-katana-100-mkii", "kind": "amp", "brand": "BOSS", "model": "Katana-100 MkII"}
+{"id": "boss-katana-100-212-gen-3", "kind": "amp", "brand": "BOSS", "model": "Katana-100/212 Gen 3"}
+{"id": "boss-katana-100-212-mkii", "kind": "amp", "brand": "BOSS", "model": "Katana-100/212 MkII"}
+{"id": "boss-katana-110-bass", "kind": "amp", "brand": "BOSS", "model": "Katana-110 Bass"}
+{"id": "boss-katana-50-ex-gen-3", "kind": "amp", "brand": "BOSS", "model": "Katana-50 EX Gen 3"}
+{"id": "boss-katana-50-gen-3", "kind": "amp", "brand": "BOSS", "model": "Katana-50 Gen 3"}
+{"id": "boss-katana-50-mkii", "kind": "amp", "brand": "BOSS", "model": "Katana-50 MkII"}
+{"id": "boss-katana-air", "kind": "amp", "brand": "BOSS", "model": "Katana-Air"}
+{"id": "boss-katana-artist-gen-3", "kind": "amp", "brand": "BOSS", "model": "Katana-Artist Gen 3"}
+{"id": "boss-katana-artist-head-gen-3", "kind": "amp", "brand": "BOSS", "model": "Katana-Artist Head Gen 3"}
+{"id": "boss-katana-artist-mkii", "kind": "amp", "brand": "BOSS", "model": "Katana-Artist MkII"}
+{"id": "boss-katana-head-gen-3", "kind": "amp", "brand": "BOSS", "model": "Katana-Head Gen 3"}
+{"id": "boss-katana-head-mkii", "kind": "amp", "brand": "BOSS", "model": "Katana-Head MkII"}
+{"id": "boss-katana-mini", "kind": "amp", "brand": "BOSS", "model": "Katana-Mini"}
+{"id": "boss-katana-mini-x", "kind": "amp", "brand": "BOSS", "model": "Katana-Mini X"}
+{"id": "boss-nextone-artist", "kind": "amp", "brand": "BOSS", "model": "Nextone Artist"}
+{"id": "boss-nextone-special", "kind": "amp", "brand": "BOSS", "model": "Nextone Special"}
+{"id": "boss-nextone-stage", "kind": "amp", "brand": "BOSS", "model": "Nextone Stage"}
+{"id": "bugera-6262-infinium", "kind": "amp", "brand": "Bugera", "model": "6262 Infinium"}
+{"id": "bugera-v22-infinium", "kind": "amp", "brand": "Bugera", "model": "V22 Infinium"}
+{"id": "danelectro-honeytone-n-10", "kind": "amp", "brand": "Danelectro", "model": "Honeytone N-10"}
+{"id": "diezel-vh4", "kind": "amp", "brand": "Diezel", "model": "VH4"}
+{"id": "dr-z-maz-18-jr", "kind": "amp", "brand": "Dr. Z", "model": "Maz 18 Jr"}
+{"id": "engl-fireball-100-e625", "kind": "amp", "brand": "Engl", "model": "Fireball 100 E625"}
+{"id": "engl-powerball-ii-e645-2", "kind": "amp", "brand": "Engl", "model": "Powerball II E645/2"}
+{"id": "evh-5150-iconic-15w", "kind": "amp", "brand": "EVH", "model": "5150 Iconic 15W"}
+{"id": "evh-5150-iconic-15w-1x10", "kind": "amp", "brand": "EVH", "model": "5150 Iconic 15W 1x10"}
+{"id": "evh-5150-iconic-40w-1x12", "kind": "amp", "brand": "EVH", "model": "5150 Iconic 40W 1x12"}
+{"id": "evh-5150iii-50w-6l6", "kind": "amp", "brand": "EVH", "model": "5150III 50W 6L6"}
+{"id": "evh-5150iii-50w-6l6-2x12-combo", "kind": "amp", "brand": "EVH", "model": "5150III 50W 6L6 2x12 Combo"}
+{"id": "evh-5150iii-lbx-s", "kind": "amp", "brand": "EVH", "model": "5150III LBX-S"}
+{"id": "fender-57-custom-champ", "kind": "amp", "brand": "Fender", "model": "'57 Custom Champ"}
+{"id": "fender-59-bassman-ltd", "kind": "amp", "brand": "Fender", "model": "'59 Bassman LTD"}
+{"id": "fender-65-deluxe-reverb", "kind": "amp", "brand": "Fender", "model": "'65 Deluxe Reverb"}
+{"id": "fender-65-princeton-reverb", "kind": "amp", "brand": "Fender", "model": "'65 Princeton Reverb"}
+{"id": "fender-65-twin-reverb", "kind": "amp", "brand": "Fender", "model": "'65 Twin Reverb"}
+{"id": "fender-68-custom-deluxe-reverb", "kind": "amp", "brand": "Fender", "model": "'68 Custom Deluxe Reverb"}
+{"id": "fender-68-custom-princeton-reverb", "kind": "amp", "brand": "Fender", "model": "'68 Custom Princeton Reverb"}
+{"id": "fender-acoustasonic-40", "kind": "amp", "brand": "Fender", "model": "Acoustasonic 40"}
+{"id": "fender-bassbreaker-15", "kind": "amp", "brand": "Fender", "model": "Bassbreaker 15"}
+{"id": "fender-blues-deluxe-reissue", "kind": "amp", "brand": "Fender", "model": "Blues Deluxe Reissue"}
+{"id": "fender-blues-junior-iii", "kind": "amp", "brand": "Fender", "model": "Blues Junior III"}
+{"id": "fender-blues-junior-iv", "kind": "amp", "brand": "Fender", "model": "Blues Junior IV"}
+{"id": "fender-champion-20", "kind": "amp", "brand": "Fender", "model": "Champion 20"}
+{"id": "fender-champion-40", "kind": "amp", "brand": "Fender", "model": "Champion 40"}
+{"id": "fender-champion-ii-100", "kind": "amp", "brand": "Fender", "model": "Champion II 100"}
+{"id": "fender-champion-ii-25", "kind": "amp", "brand": "Fender", "model": "Champion II 25"}
+{"id": "fender-champion-ii-50", "kind": "amp", "brand": "Fender", "model": "Champion II 50"}
+{"id": "fender-frontman-10g", "kind": "amp", "brand": "Fender", "model": "Frontman 10G"}
+{"id": "fender-frontman-20g", "kind": "amp", "brand": "Fender", "model": "Frontman 20G"}
+{"id": "fender-hot-rod-deluxe-iii", "kind": "amp", "brand": "Fender", "model": "Hot Rod Deluxe III"}
+{"id": "fender-hot-rod-deluxe-iv", "kind": "amp", "brand": "Fender", "model": "Hot Rod Deluxe IV"}
+{"id": "fender-hot-rod-deville-212-iv", "kind": "amp", "brand": "Fender", "model": "Hot Rod DeVille 212 IV"}
+{"id": "fender-mustang-gtx100", "kind": "amp", "brand": "Fender", "model": "Mustang GTX100"}
+{"id": "fender-mustang-gtx50", "kind": "amp", "brand": "Fender", "model": "Mustang GTX50"}
+{"id": "fender-mustang-gt200", "kind": "amp", "brand": "Fender", "model": "Mustang GT200"}
+{"id": "fender-mustang-gt100", "kind": "amp", "brand": "Fender", "model": "Mustang GT100"}
+{"id": "fender-mustang-gt40", "kind": "amp", "brand": "Fender", "model": "Mustang GT40"}
+{"id": "fender-mustang-lt25", "kind": "amp", "brand": "Fender", "model": "Mustang LT25"}
+{"id": "fender-mustang-lt40s", "kind": "amp", "brand": "Fender", "model": "Mustang LT40S"}
+{"id": "fender-mustang-lt50", "kind": "amp", "brand": "Fender", "model": "Mustang LT50"}
+{"id": "fender-mustang-micro-plus", "kind": "amp", "brand": "Fender", "model": "Mustang Micro Plus"}
+{"id": "fender-pro-junior-iv", "kind": "amp", "brand": "Fender", "model": "Pro Junior IV"}
+{"id": "fender-rumble-100", "kind": "amp", "brand": "Fender", "model": "Rumble 100"}
+{"id": "fender-rumble-25", "kind": "amp", "brand": "Fender", "model": "Rumble 25"}
+{"id": "fender-rumble-40", "kind": "amp", "brand": "Fender", "model": "Rumble 40"}
+{"id": "fender-rumble-500", "kind": "amp", "brand": "Fender", "model": "Rumble 500"}
+{"id": "fender-super-sonic-22", "kind": "amp", "brand": "Fender", "model": "Super-Sonic 22"}
+{"id": "fender-tone-master-deluxe-reverb", "kind": "amp", "brand": "Fender", "model": "Tone Master Deluxe Reverb"}
+{"id": "fender-tone-master-princeton-reverb", "kind": "amp", "brand": "Fender", "model": "Tone Master Princeton Reverb"}
+{"id": "fender-tone-master-twin-reverb", "kind": "amp", "brand": "Fender", "model": "Tone Master Twin Reverb"}
+{"id": "fender-tone-master-super-reverb", "kind": "amp", "brand": "Fender", "model": "Tone Master Super Reverb"}
+{"id": "fishman-loudbox-mini", "kind": "amp", "brand": "Fishman", "model": "Loudbox Mini"}
+{"id": "friedman-be-100-deluxe", "kind": "amp", "brand": "Friedman", "model": "BE-100 Deluxe"}
+{"id": "friedman-dirty-shirley-mini", "kind": "amp", "brand": "Friedman", "model": "Dirty Shirley Mini"}
+{"id": "friedman-runt-50", "kind": "amp", "brand": "Friedman", "model": "Runt 50"}
+{"id": "hiwatt-dr103-custom-100", "kind": "amp", "brand": "Hiwatt", "model": "DR103 Custom 100"}
+{"id": "hughes-and-kettner-black-spirit-200", "kind": "amp", "brand": "Hughes & Kettner", "model": "Black Spirit 200"}
+{"id": "hughes-and-kettner-tubemeister-deluxe-20", "kind": "amp", "brand": "Hughes & Kettner", "model": "TubeMeister Deluxe 20"}
+{"id": "kemper-profiler-head", "kind": "amp", "brand": "Kemper", "model": "Profiler Head"}
+{"id": "laney-bcc-irt30-112", "kind": "amp", "brand": "Laney", "model": "BCC-IRT30-112"}
+{"id": "laney-cub-super12", "kind": "amp", "brand": "Laney", "model": "Cub-Super12"}
+{"id": "laney-lg20r", "kind": "amp", "brand": "Laney", "model": "LG20R"}
+{"id": "laney-lg35r", "kind": "amp", "brand": "Laney", "model": "LG35R"}
+{"id": "laney-lionheart-l20h", "kind": "amp", "brand": "Laney", "model": "Lionheart L20H"}
+{"id": "laney-lionheart-l20t-112", "kind": "amp", "brand": "Laney", "model": "Lionheart L20T-112"}
+{"id": "laney-lionheart-l5t-112", "kind": "amp", "brand": "Laney", "model": "Lionheart L5T-112"}
+{"id": "laney-lx10", "kind": "amp", "brand": "Laney", "model": "LX10"}
+{"id": "laney-lx15", "kind": "amp", "brand": "Laney", "model": "LX15"}
+{"id": "laney-lx20r", "kind": "amp", "brand": "Laney", "model": "LX20R"}
+{"id": "laney-lx35r", "kind": "amp", "brand": "Laney", "model": "LX35R"}
+{"id": "laney-lx65r", "kind": "amp", "brand": "Laney", "model": "LX65R"}
+{"id": "line-6-catalyst-100", "kind": "amp", "brand": "Line 6", "model": "Catalyst 100"}
+{"id": "line-6-catalyst-200", "kind": "amp", "brand": "Line 6", "model": "Catalyst 200"}
+{"id": "line-6-catalyst-60", "kind": "amp", "brand": "Line 6", "model": "Catalyst 60"}
+{"id": "line-6-catalyst-cx-100", "kind": "amp", "brand": "Line 6", "model": "Catalyst CX 100"}
+{"id": "line-6-catalyst-cx-200", "kind": "amp", "brand": "Line 6", "model": "Catalyst CX 200"}
+{"id": "line-6-catalyst-cx-60", "kind": "amp", "brand": "Line 6", "model": "Catalyst CX 60"}
+{"id": "line-6-powercab-112", "kind": "amp", "brand": "Line 6", "model": "Powercab 112"}
+{"id": "line-6-spider-iv-15", "kind": "amp", "brand": "Line 6", "model": "Spider IV 15"}
+{"id": "line-6-spider-v-120-mkii", "kind": "amp", "brand": "Line 6", "model": "Spider V 120 MkII"}
+{"id": "line-6-spider-v-20-mkii", "kind": "amp", "brand": "Line 6", "model": "Spider V 20 MkII"}
+{"id": "line-6-spider-v-240-mkii", "kind": "amp", "brand": "Line 6", "model": "Spider V 240 MkII"}
+{"id": "line-6-spider-v-30-mkii", "kind": "amp", "brand": "Line 6", "model": "Spider V 30 MkII"}
+{"id": "line-6-spider-v-60-mkii", "kind": "amp", "brand": "Line 6", "model": "Spider V 60 MkII"}
+{"id": "marshall-1959hw", "kind": "amp", "brand": "Marshall", "model": "1959HW"}
+{"id": "marshall-1959slp-super-lead", "kind": "amp", "brand": "Marshall", "model": "1959SLP Super Lead"}
+{"id": "marshall-1962-bluesbreaker", "kind": "amp", "brand": "Marshall", "model": "1962 Bluesbreaker"}
+{"id": "marshall-1974x", "kind": "amp", "brand": "Marshall", "model": "1974X"}
+{"id": "marshall-1987x", "kind": "amp", "brand": "Marshall", "model": "1987X"}
+{"id": "marshall-code100", "kind": "amp", "brand": "Marshall", "model": "CODE100"}
+{"id": "marshall-code25", "kind": "amp", "brand": "Marshall", "model": "CODE25"}
+{"id": "marshall-code50", "kind": "amp", "brand": "Marshall", "model": "CODE50"}
+{"id": "marshall-dsl100hr", "kind": "amp", "brand": "Marshall", "model": "DSL100HR"}
+{"id": "marshall-dsl1cr", "kind": "amp", "brand": "Marshall", "model": "DSL1CR"}
+{"id": "marshall-dsl20cr", "kind": "amp", "brand": "Marshall", "model": "DSL20CR"}
+{"id": "marshall-dsl20hr", "kind": "amp", "brand": "Marshall", "model": "DSL20HR"}
+{"id": "marshall-dsl40cr", "kind": "amp", "brand": "Marshall", "model": "DSL40CR"}
+{"id": "marshall-dsl5cr", "kind": "amp", "brand": "Marshall", "model": "DSL5CR"}
+{"id": "marshall-jcm800-2203", "kind": "amp", "brand": "Marshall", "model": "JCM800 2203"}
+{"id": "marshall-jcm900-4100", "kind": "amp", "brand": "Marshall", "model": "JCM900 4100"}
+{"id": "marshall-jtm45-2245", "kind": "amp", "brand": "Marshall", "model": "JTM45 2245"}
+{"id": "marshall-jvm205h", "kind": "amp", "brand": "Marshall", "model": "JVM205H"}
+{"id": "marshall-jvm210h", "kind": "amp", "brand": "Marshall", "model": "JVM210H"}
+{"id": "marshall-jvm410h", "kind": "amp", "brand": "Marshall", "model": "JVM410H"}
+{"id": "marshall-mg100gfx", "kind": "amp", "brand": "Marshall", "model": "MG100GFX"}
+{"id": "marshall-mg102gfx", "kind": "amp", "brand": "Marshall", "model": "MG102GFX"}
+{"id": "marshall-mg10g", "kind": "amp", "brand": "Marshall", "model": "MG10G"}
+{"id": "marshall-mg15g", "kind": "amp", "brand": "Marshall", "model": "MG15G"}
+{"id": "marshall-mg15gfx", "kind": "amp", "brand": "Marshall", "model": "MG15GFX"}
+{"id": "marshall-mg30gfx", "kind": "amp", "brand": "Marshall", "model": "MG30GFX"}
+{"id": "marshall-mg50gfx", "kind": "amp", "brand": "Marshall", "model": "MG50GFX"}
+{"id": "marshall-origin20c", "kind": "amp", "brand": "Marshall", "model": "Origin20C"}
+{"id": "marshall-origin20h", "kind": "amp", "brand": "Marshall", "model": "Origin20H"}
+{"id": "marshall-origin50c", "kind": "amp", "brand": "Marshall", "model": "Origin50C"}
+{"id": "marshall-origin50h", "kind": "amp", "brand": "Marshall", "model": "Origin50H"}
+{"id": "marshall-silver-jubilee-2555x", "kind": "amp", "brand": "Marshall", "model": "Silver Jubilee 2555X"}
+{"id": "marshall-studio-900-sn20h", "kind": "amp", "brand": "Marshall", "model": "Studio 900 SN20H"}
+{"id": "marshall-studio-classic-sc20c", "kind": "amp", "brand": "Marshall", "model": "Studio Classic SC20C"}
+{"id": "marshall-studio-classic-sc20h", "kind": "amp", "brand": "Marshall", "model": "Studio Classic SC20H"}
+{"id": "marshall-studio-jtm-st20c", "kind": "amp", "brand": "Marshall", "model": "Studio JTM ST20C"}
+{"id": "marshall-studio-jtm-st20h", "kind": "amp", "brand": "Marshall", "model": "Studio JTM ST20H"}
+{"id": "marshall-studio-jubilee-2525h", "kind": "amp", "brand": "Marshall", "model": "Studio Jubilee 2525H"}
+{"id": "marshall-studio-vintage-sv20c", "kind": "amp", "brand": "Marshall", "model": "Studio Vintage SV20C"}
+{"id": "marshall-studio-vintage-sv20h", "kind": "amp", "brand": "Marshall", "model": "Studio Vintage SV20H"}
+{"id": "marshall-valvestate-vs100", "kind": "amp", "brand": "Marshall", "model": "Valvestate VS100"}
+{"id": "matchless-dc-30", "kind": "amp", "brand": "Matchless", "model": "DC-30"}
+{"id": "mesa-boogie-90s-dual-rectifier", "kind": "amp", "brand": "Mesa/Boogie", "model": "'90s Dual Rectifier"}
+{"id": "mesa-boogie-badlander-25", "kind": "amp", "brand": "Mesa/Boogie", "model": "Badlander 25"}
+{"id": "mesa-boogie-badlander-50", "kind": "amp", "brand": "Mesa/Boogie", "model": "Badlander 50"}
+{"id": "mesa-boogie-california-tweed-6v6-2-20", "kind": "amp", "brand": "Mesa/Boogie", "model": "California Tweed 6V6 2:20"}
+{"id": "mesa-boogie-california-tweed-6v6-4-40", "kind": "amp", "brand": "Mesa/Boogie", "model": "California Tweed 6V6 4:40"}
+{"id": "mesa-boogie-dual-rectifier-multi-watt", "kind": "amp", "brand": "Mesa/Boogie", "model": "Dual Rectifier Multi-Watt"}
+{"id": "mesa-boogie-fillmore-100", "kind": "amp", "brand": "Mesa/Boogie", "model": "Fillmore 100"}
+{"id": "mesa-boogie-fillmore-25", "kind": "amp", "brand": "Mesa/Boogie", "model": "Fillmore 25"}
+{"id": "mesa-boogie-fillmore-50", "kind": "amp", "brand": "Mesa/Boogie", "model": "Fillmore 50"}
+{"id": "mesa-boogie-jp-2c", "kind": "amp", "brand": "Mesa/Boogie", "model": "JP-2C"}
+{"id": "mesa-boogie-mark-five-25", "kind": "amp", "brand": "Mesa/Boogie", "model": "Mark Five:25"}
+{"id": "mesa-boogie-mark-five-35", "kind": "amp", "brand": "Mesa/Boogie", "model": "Mark Five:35"}
+{"id": "mesa-boogie-mark-v", "kind": "amp", "brand": "Mesa/Boogie", "model": "Mark V"}
+{"id": "mesa-boogie-mark-vii", "kind": "amp", "brand": "Mesa/Boogie", "model": "Mark VII"}
+{"id": "mesa-boogie-mini-rectifier-twenty-five", "kind": "amp", "brand": "Mesa/Boogie", "model": "Mini Rectifier Twenty-Five"}
+{"id": "mesa-boogie-recto-verb-25", "kind": "amp", "brand": "Mesa/Boogie", "model": "Recto-Verb 25"}
+{"id": "mesa-boogie-triple-crown-100", "kind": "amp", "brand": "Mesa/Boogie", "model": "Triple Crown 100"}
+{"id": "mesa-boogie-triple-crown-50", "kind": "amp", "brand": "Mesa/Boogie", "model": "Triple Crown 50"}
+{"id": "mesa-boogie-triple-rectifier", "kind": "amp", "brand": "Mesa/Boogie", "model": "Triple Rectifier"}
+{"id": "nux-frontline-15w", "kind": "amp", "brand": "NUX", "model": "Frontline 15W"}
+{"id": "nux-mighty-20-mkii", "kind": "amp", "brand": "NUX", "model": "Mighty 20 MkII"}
+{"id": "nux-mighty-40-mkii", "kind": "amp", "brand": "NUX", "model": "Mighty 40 MkII"}
+{"id": "nux-mighty-60-mkii", "kind": "amp", "brand": "NUX", "model": "Mighty 60 MkII"}
+{"id": "nux-mighty-air", "kind": "amp", "brand": "NUX", "model": "Mighty Air"}
+{"id": "nux-mighty-lite-bt-mkii", "kind": "amp", "brand": "NUX", "model": "Mighty Lite BT MkII"}
+{"id": "nux-mighty-plug-pro", "kind": "amp", "brand": "NUX", "model": "Mighty Plug Pro"}
+{"id": "orange-ad30tc", "kind": "amp", "brand": "Orange", "model": "AD30TC"}
+{"id": "orange-crush-12", "kind": "amp", "brand": "Orange", "model": "Crush 12"}
+{"id": "orange-crush-20", "kind": "amp", "brand": "Orange", "model": "Crush 20"}
+{"id": "orange-crush-20rt", "kind": "amp", "brand": "Orange", "model": "Crush 20RT"}
+{"id": "orange-crush-35rt", "kind": "amp", "brand": "Orange", "model": "Crush 35RT"}
+{"id": "orange-crush-bass-50", "kind": "amp", "brand": "Orange", "model": "Crush Bass 50"}
+{"id": "orange-crush-mini", "kind": "amp", "brand": "Orange", "model": "Crush Mini"}
+{"id": "orange-crush-pix-cr12l", "kind": "amp", "brand": "Orange", "model": "Crush PiX CR12L"}
+{"id": "orange-crush-pix-cr20l", "kind": "amp", "brand": "Orange", "model": "Crush PiX CR20L"}
+{"id": "orange-crush-pix-cr20ldx", "kind": "amp", "brand": "Orange", "model": "Crush PiX CR20LDX"}
+{"id": "orange-crush-pix-cr35ldx", "kind": "amp", "brand": "Orange", "model": "Crush PiX CR35LDX"}
+{"id": "orange-crush-pro-120-combo", "kind": "amp", "brand": "Orange", "model": "Crush Pro 120 Combo"}
+{"id": "orange-crush-pro-120-head", "kind": "amp", "brand": "Orange", "model": "Crush Pro 120 Head"}
+{"id": "orange-crush-pro-60c", "kind": "amp", "brand": "Orange", "model": "Crush Pro 60C"}
+{"id": "orange-dark-terror", "kind": "amp", "brand": "Orange", "model": "Dark Terror"}
+{"id": "orange-dual-terror", "kind": "amp", "brand": "Orange", "model": "Dual Terror"}
+{"id": "orange-micro-dark", "kind": "amp", "brand": "Orange", "model": "Micro Dark"}
+{"id": "orange-micro-terror", "kind": "amp", "brand": "Orange", "model": "Micro Terror"}
+{"id": "orange-or15", "kind": "amp", "brand": "Orange", "model": "OR15"}
+{"id": "orange-or60", "kind": "amp", "brand": "Orange", "model": "OR60"}
+{"id": "orange-rocker-15", "kind": "amp", "brand": "Orange", "model": "Rocker 15"}
+{"id": "orange-rocker-32", "kind": "amp", "brand": "Orange", "model": "Rocker 32"}
+{"id": "orange-rockerverb-50-mkiii", "kind": "amp", "brand": "Orange", "model": "Rockerverb 50 MKIII"}
+{"id": "orange-super-crush-100", "kind": "amp", "brand": "Orange", "model": "Super Crush 100"}
+{"id": "orange-th100", "kind": "amp", "brand": "Orange", "model": "TH100"}
+{"id": "orange-th30", "kind": "amp", "brand": "Orange", "model": "TH30"}
+{"id": "orange-tiny-terror", "kind": "amp", "brand": "Orange", "model": "Tiny Terror"}
+{"id": "orange-tremlord-30", "kind": "amp", "brand": "Orange", "model": "TremLord 30"}
+{"id": "peavey-6505-1992-original", "kind": "amp", "brand": "Peavey", "model": "6505 1992 Original"}
+{"id": "peavey-6505-ii", "kind": "amp", "brand": "Peavey", "model": "6505 II"}
+{"id": "peavey-6505-mh", "kind": "amp", "brand": "Peavey", "model": "6505 MH"}
+{"id": "peavey-6505-plus", "kind": "amp", "brand": "Peavey", "model": "6505+"}
+{"id": "peavey-backstage", "kind": "amp", "brand": "Peavey", "model": "Backstage"}
+{"id": "peavey-bandit-112", "kind": "amp", "brand": "Peavey", "model": "Bandit 112"}
+{"id": "peavey-classic-20-112", "kind": "amp", "brand": "Peavey", "model": "Classic 20 112"}
+{"id": "peavey-classic-20-mh", "kind": "amp", "brand": "Peavey", "model": "Classic 20 MH"}
+{"id": "peavey-classic-30", "kind": "amp", "brand": "Peavey", "model": "Classic 30"}
+{"id": "peavey-invective-112", "kind": "amp", "brand": "Peavey", "model": "invective.112"}
+{"id": "peavey-invective-120", "kind": "amp", "brand": "Peavey", "model": "Invective.120"}
+{"id": "peavey-invective-mh", "kind": "amp", "brand": "Peavey", "model": "invective.MH"}
+{"id": "peavey-rage-258", "kind": "amp", "brand": "Peavey", "model": "Rage 258"}
+{"id": "peavey-solo", "kind": "amp", "brand": "Peavey", "model": "Solo"}
+{"id": "peavey-vypyr-x1", "kind": "amp", "brand": "Peavey", "model": "Vypyr X1"}
+{"id": "peavey-vypyr-x2", "kind": "amp", "brand": "Peavey", "model": "Vypyr X2"}
+{"id": "peavey-vypyr-x3", "kind": "amp", "brand": "Peavey", "model": "Vypyr X3"}
+{"id": "pignose-7-100-legendary", "kind": "amp", "brand": "Pignose", "model": "7-100 Legendary"}
+{"id": "positive-grid-spark-2", "kind": "amp", "brand": "Positive Grid", "model": "Spark 2"}
+{"id": "positive-grid-spark-40", "kind": "amp", "brand": "Positive Grid", "model": "Spark 40"}
+{"id": "positive-grid-spark-go", "kind": "amp", "brand": "Positive Grid", "model": "Spark GO"}
+{"id": "positive-grid-spark-live", "kind": "amp", "brand": "Positive Grid", "model": "Spark LIVE"}
+{"id": "positive-grid-spark-mini", "kind": "amp", "brand": "Positive Grid", "model": "Spark MINI"}
+{"id": "positive-grid-spark-neo", "kind": "amp", "brand": "Positive Grid", "model": "Spark NEO"}
+{"id": "prs-archon-50", "kind": "amp", "brand": "PRS", "model": "Archon 50"}
+{"id": "prs-mt-15", "kind": "amp", "brand": "PRS", "model": "MT 15"}
+{"id": "quilter-aviator-cub-ul", "kind": "amp", "brand": "Quilter", "model": "Aviator Cub UL"}
+{"id": "quilter-superblock-us", "kind": "amp", "brand": "Quilter", "model": "Superblock US"}
+{"id": "roland-blues-cube-artist", "kind": "amp", "brand": "Roland", "model": "Blues Cube Artist"}
+{"id": "roland-blues-cube-hot", "kind": "amp", "brand": "Roland", "model": "Blues Cube Hot"}
+{"id": "roland-blues-cube-stage", "kind": "amp", "brand": "Roland", "model": "Blues Cube Stage"}
+{"id": "roland-blues-cube-tour", "kind": "amp", "brand": "Roland", "model": "Blues Cube Tour"}
+{"id": "roland-cube-street-ii", "kind": "amp", "brand": "Roland", "model": "CUBE Street II"}
+{"id": "roland-cube-10gx", "kind": "amp", "brand": "Roland", "model": "CUBE-10GX"}
+{"id": "roland-cube-20gx", "kind": "amp", "brand": "Roland", "model": "CUBE-20GX"}
+{"id": "roland-cube-40gx", "kind": "amp", "brand": "Roland", "model": "CUBE-40GX"}
+{"id": "roland-cube-80gx", "kind": "amp", "brand": "Roland", "model": "CUBE-80GX"}
+{"id": "roland-jc-120-jazz-chorus", "kind": "amp", "brand": "Roland", "model": "JC-120 Jazz Chorus"}
+{"id": "roland-jc-22-jazz-chorus", "kind": "amp", "brand": "Roland", "model": "JC-22 Jazz Chorus"}
+{"id": "roland-jc-40-jazz-chorus", "kind": "amp", "brand": "Roland", "model": "JC-40 Jazz Chorus"}
+{"id": "soldano-slo-100", "kind": "amp", "brand": "Soldano", "model": "SLO-100"}
+{"id": "soldano-slo-30", "kind": "amp", "brand": "Soldano", "model": "SLO-30"}
+{"id": "supro-black-magick", "kind": "amp", "brand": "Supro", "model": "Black Magick"}
+{"id": "supro-delta-king-10", "kind": "amp", "brand": "Supro", "model": "Delta King 10"}
+{"id": "supro-delta-king-12", "kind": "amp", "brand": "Supro", "model": "Delta King 12"}
+{"id": "victory-v40-the-duchess", "kind": "amp", "brand": "Victory", "model": "V40 The Duchess"}
+{"id": "vox-ac10c1", "kind": "amp", "brand": "Vox", "model": "AC10C1"}
+{"id": "vox-ac15hwr1x", "kind": "amp", "brand": "Vox", "model": "AC15 Hand-Wired AC15HWR1X"}
+{"id": "vox-ac15c1", "kind": "amp", "brand": "Vox", "model": "AC15C1"}
+{"id": "vox-ac30-custom", "kind": "amp", "brand": "Vox", "model": "AC30 Custom"}
+{"id": "vox-ac30hwr2x", "kind": "amp", "brand": "Vox", "model": "AC30 Hand-Wired AC30HWR2X"}
+{"id": "vox-ac30c2", "kind": "amp", "brand": "Vox", "model": "AC30C2"}
+{"id": "vox-ac30s1", "kind": "amp", "brand": "Vox", "model": "AC30S1"}
+{"id": "vox-ac4c1-12", "kind": "amp", "brand": "Vox", "model": "AC4C1-12"}
+{"id": "vox-adio-air-gt", "kind": "amp", "brand": "Vox", "model": "Adio Air GT"}
+{"id": "vox-cambridge50", "kind": "amp", "brand": "Vox", "model": "Cambridge50"}
+{"id": "vox-mini-go-10", "kind": "amp", "brand": "Vox", "model": "Mini Go 10"}
+{"id": "vox-mini-go-3", "kind": "amp", "brand": "Vox", "model": "Mini Go 3"}
+{"id": "vox-mini-go-50", "kind": "amp", "brand": "Vox", "model": "Mini Go 50"}
+{"id": "vox-mv50-ac", "kind": "amp", "brand": "Vox", "model": "MV50 AC"}
+{"id": "vox-pathfinder-10", "kind": "amp", "brand": "Vox", "model": "Pathfinder 10"}
+{"id": "vox-valvetronix-vt20-plus", "kind": "amp", "brand": "Vox", "model": "Valvetronix VT20+"}
+{"id": "vox-valvetronix-vt40-plus", "kind": "amp", "brand": "Vox", "model": "Valvetronix VT40+"}
+{"id": "vox-valvetronix-vt80-plus", "kind": "amp", "brand": "Vox", "model": "Valvetronix VT80+"}
+{"id": "vox-vt100x", "kind": "amp", "brand": "Vox", "model": "VT100X"}
+{"id": "vox-vt20x", "kind": "amp", "brand": "Vox", "model": "VT20X"}
+{"id": "vox-vt40x", "kind": "amp", "brand": "Vox", "model": "VT40X"}
+{"id": "vox-vx15-gt", "kind": "amp", "brand": "Vox", "model": "VX15 GT"}
+{"id": "vox-vx50-gtv", "kind": "amp", "brand": "Vox", "model": "VX50 GTV"}
+{"id": "yamaha-ga15ii", "kind": "amp", "brand": "Yamaha", "model": "GA15II"}
+{"id": "yamaha-thr10", "kind": "amp", "brand": "Yamaha", "model": "THR10"}
+{"id": "yamaha-thr10ii", "kind": "amp", "brand": "Yamaha", "model": "THR10II"}
+{"id": "yamaha-thr10ii-wireless", "kind": "amp", "brand": "Yamaha", "model": "THR10II Wireless"}
+{"id": "yamaha-thr30ii-wireless", "kind": "amp", "brand": "Yamaha", "model": "THR30II Wireless"}
+{"id": "yamaha-thr5", "kind": "amp", "brand": "Yamaha", "model": "THR5"}
+{"id": "analogman-king-of-tone", "kind": "pedal", "brand": "Analogman", "model": "King of Tone"}
+{"id": "behringer-to800-vintage-tube-overdrive", "kind": "pedal", "brand": "Behringer", "model": "TO800 Vintage Tube Overdrive"}
+{"id": "boss-bb-1x-bass-driver", "kind": "pedal", "brand": "BOSS", "model": "BB-1X Bass Driver"}
+{"id": "boss-bd-2-blues-driver", "kind": "pedal", "brand": "BOSS", "model": "BD-2 Blues Driver"}
+{"id": "boss-bd-2w-blues-driver-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "BD-2W Blues Driver Waza Craft"}
+{"id": "boss-bf-3-flanger", "kind": "pedal", "brand": "BOSS", "model": "BF-3 Flanger"}
+{"id": "boss-ce-2w-chorus-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "CE-2W Chorus Waza Craft"}
+{"id": "boss-ce-5-chorus-ensemble", "kind": "pedal", "brand": "BOSS", "model": "CE-5 Chorus Ensemble"}
+{"id": "boss-ch-1-super-chorus", "kind": "pedal", "brand": "BOSS", "model": "CH-1 Super Chorus"}
+{"id": "boss-cp-1x-compressor", "kind": "pedal", "brand": "BOSS", "model": "CP-1X Compressor"}
+{"id": "boss-cs-3-compression-sustainer", "kind": "pedal", "brand": "BOSS", "model": "CS-3 Compression Sustainer"}
+{"id": "boss-dd-200-digital-delay", "kind": "pedal", "brand": "BOSS", "model": "DD-200 Digital Delay"}
+{"id": "boss-dd-3-digital-delay", "kind": "pedal", "brand": "BOSS", "model": "DD-3 Digital Delay"}
+{"id": "boss-dd-3t-digital-delay", "kind": "pedal", "brand": "BOSS", "model": "DD-3T Digital Delay"}
+{"id": "boss-dd-8-digital-delay", "kind": "pedal", "brand": "BOSS", "model": "DD-8 Digital Delay"}
+{"id": "boss-dm-2w-delay-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "DM-2W Delay Waza Craft"}
+{"id": "boss-ds-1-distortion", "kind": "pedal", "brand": "BOSS", "model": "DS-1 Distortion"}
+{"id": "boss-ds-1w-distortion-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "DS-1W Distortion Waza Craft"}
+{"id": "boss-ds-1x-distortion", "kind": "pedal", "brand": "BOSS", "model": "DS-1X Distortion"}
+{"id": "boss-ds-2-turbo-distortion", "kind": "pedal", "brand": "BOSS", "model": "DS-2 Turbo Distortion"}
+{"id": "boss-fv-500h-volume", "kind": "pedal", "brand": "BOSS", "model": "FV-500H Volume"}
+{"id": "boss-fz-1w-fuzz-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "FZ-1W Fuzz Waza Craft"}
+{"id": "boss-fz-5-fuzz", "kind": "pedal", "brand": "BOSS", "model": "FZ-5 Fuzz"}
+{"id": "boss-ge-7-equalizer", "kind": "pedal", "brand": "BOSS", "model": "GE-7 Equalizer"}
+{"id": "boss-hm-2w-heavy-metal-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "HM-2W Heavy Metal Waza Craft"}
+{"id": "boss-jb-2-angus-malcolm", "kind": "pedal", "brand": "BOSS", "model": "JB-2 Angus & Malcolm"}
+{"id": "boss-md-2-mega-distortion", "kind": "pedal", "brand": "BOSS", "model": "MD-2 Mega Distortion"}
+{"id": "boss-ml-2-metal-core", "kind": "pedal", "brand": "BOSS", "model": "ML-2 Metal Core"}
+{"id": "boss-mt-2-metal-zone", "kind": "pedal", "brand": "BOSS", "model": "MT-2 Metal Zone"}
+{"id": "boss-mt-2w-metal-zone-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "MT-2W Metal Zone Waza Craft"}
+{"id": "boss-ns-2-noise-suppressor", "kind": "pedal", "brand": "BOSS", "model": "NS-2 Noise Suppressor"}
+{"id": "boss-oc-5-octave", "kind": "pedal", "brand": "BOSS", "model": "OC-5 Octave"}
+{"id": "boss-od-1x-overdrive", "kind": "pedal", "brand": "BOSS", "model": "OD-1X OverDrive"}
+{"id": "boss-od-3-overdrive", "kind": "pedal", "brand": "BOSS", "model": "OD-3 OverDrive"}
+{"id": "boss-ph-3-phase-shifter", "kind": "pedal", "brand": "BOSS", "model": "PH-3 Phase Shifter"}
+{"id": "boss-ps-6-harmonist", "kind": "pedal", "brand": "BOSS", "model": "PS-6 Harmonist"}
+{"id": "boss-rc-1-loop-station", "kind": "pedal", "brand": "BOSS", "model": "RC-1 Loop Station"}
+{"id": "boss-rc-5-loop-station", "kind": "pedal", "brand": "BOSS", "model": "RC-5 Loop Station"}
+{"id": "boss-re-2-space-echo", "kind": "pedal", "brand": "BOSS", "model": "RE-2 Space Echo"}
+{"id": "boss-rv-6-reverb", "kind": "pedal", "brand": "BOSS", "model": "RV-6 Reverb"}
+{"id": "boss-sd-1-super-overdrive", "kind": "pedal", "brand": "BOSS", "model": "SD-1 Super OverDrive"}
+{"id": "boss-sd-1w-super-overdrive-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "SD-1W Super OverDrive Waza Craft"}
+{"id": "boss-sd-2-dual-overdrive", "kind": "pedal", "brand": "BOSS", "model": "SD-2 Dual OverDrive"}
+{"id": "boss-st-2-power-stack", "kind": "pedal", "brand": "BOSS", "model": "ST-2 Power Stack"}
+{"id": "boss-sy-1-synthesizer", "kind": "pedal", "brand": "BOSS", "model": "SY-1 Synthesizer"}
+{"id": "boss-tb-2w-tone-bender-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "TB-2W Tone Bender Waza Craft"}
+{"id": "boss-tr-2-tremolo", "kind": "pedal", "brand": "BOSS", "model": "TR-2 Tremolo"}
+{"id": "boss-tu-3-chromatic-tuner", "kind": "pedal", "brand": "BOSS", "model": "TU-3 Chromatic Tuner"}
+{"id": "boss-vb-2w-vibrato-waza-craft", "kind": "pedal", "brand": "BOSS", "model": "VB-2W Vibrato Waza Craft"}
+{"id": "darkglass-microtubes-b7k-ultra-v2", "kind": "pedal", "brand": "Darkglass", "model": "Microtubes B7K Ultra V2"}
+{"id": "digitech-bad-monkey", "kind": "pedal", "brand": "DigiTech", "model": "Bad Monkey"}
+{"id": "digitech-drop", "kind": "pedal", "brand": "DigiTech", "model": "Drop"}
+{"id": "digitech-whammy-5th-gen", "kind": "pedal", "brand": "DigiTech", "model": "Whammy (5th Gen)"}
+{"id": "dod-overdrive-preamp-250", "kind": "pedal", "brand": "DOD", "model": "Overdrive Preamp 250"}
+{"id": "donner-yellow-fall", "kind": "pedal", "brand": "Donner", "model": "Yellow Fall"}
+{"id": "dunlop-cry-baby-535q-multi-wah", "kind": "pedal", "brand": "Dunlop", "model": "Cry Baby 535Q Multi-Wah"}
+{"id": "dunlop-cry-baby-gcb95-original", "kind": "pedal", "brand": "Dunlop", "model": "Cry Baby GCB95 Original"}
+{"id": "dunlop-cry-baby-mini-535q", "kind": "pedal", "brand": "Dunlop", "model": "Cry Baby Mini 535Q"}
+{"id": "dunlop-ffm1-silicon-fuzz-face-mini", "kind": "pedal", "brand": "Dunlop", "model": "FFM1 Silicon Fuzz Face Mini"}
+{"id": "dunlop-ffm2-germanium-fuzz-face-mini", "kind": "pedal", "brand": "Dunlop", "model": "FFM2 Germanium Fuzz Face Mini"}
+{"id": "dunlop-ffm3-fuzz-face-mini-hendrix", "kind": "pedal", "brand": "Dunlop", "model": "FFM3 Fuzz Face Mini Hendrix"}
+{"id": "dunlop-ffm6-band-of-gypsys-fuzz-face-mini", "kind": "pedal", "brand": "Dunlop", "model": "FFM6 Band of Gypsys Fuzz Face Mini"}
+{"id": "dunlop-jhf1-jimi-hendrix-fuzz-face", "kind": "pedal", "brand": "Dunlop", "model": "JHF1 Jimi Hendrix Fuzz Face"}
+{"id": "earthquaker-devices-afterneath-v3", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Afterneath V3"}
+{"id": "earthquaker-devices-avalanche-run", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Avalanche Run"}
+{"id": "earthquaker-devices-bit-commander", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Bit Commander"}
+{"id": "earthquaker-devices-dispatch-master-v3", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Dispatch Master V3"}
+{"id": "earthquaker-devices-ghost-echo", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Ghost Echo"}
+{"id": "earthquaker-devices-hizumitas", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Hizumitas"}
+{"id": "earthquaker-devices-hoof", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Hoof"}
+{"id": "earthquaker-devices-palisades", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Palisades"}
+{"id": "earthquaker-devices-park-fuzz-sound", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Park Fuzz Sound"}
+{"id": "earthquaker-devices-plumes", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Plumes"}
+{"id": "earthquaker-devices-sea-machine", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Sea Machine"}
+{"id": "earthquaker-devices-space-spiral", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Space Spiral"}
+{"id": "earthquaker-devices-special-cranker", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Special Cranker"}
+{"id": "earthquaker-devices-spires", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Spires"}
+{"id": "earthquaker-devices-tone-job", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Tone Job"}
+{"id": "earthquaker-devices-westwood", "kind": "pedal", "brand": "EarthQuaker Devices", "model": "Westwood"}
+{"id": "electro-harmonix-big-muff-pi", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Big Muff Pi"}
+{"id": "electro-harmonix-canyon", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Canyon"}
+{"id": "electro-harmonix-east-river-drive", "kind": "pedal", "brand": "Electro-Harmonix", "model": "East River Drive"}
+{"id": "electro-harmonix-green-russian-big-muff", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Green Russian Big Muff"}
+{"id": "electro-harmonix-holy-grail-nano", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Holy Grail Nano"}
+{"id": "electro-harmonix-little-big-muff-pi", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Little Big Muff Pi"}
+{"id": "electro-harmonix-lpb-1", "kind": "pedal", "brand": "Electro-Harmonix", "model": "LPB-1"}
+{"id": "electro-harmonix-memory-man-deluxe", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Memory Man Deluxe"}
+{"id": "electro-harmonix-micro-pog", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Micro POG"}
+{"id": "electro-harmonix-nano-big-muff-pi", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Nano Big Muff Pi"}
+{"id": "electro-harmonix-nano-clone", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Nano Clone"}
+{"id": "electro-harmonix-nano-metal-muff", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Nano Metal Muff"}
+{"id": "electro-harmonix-oceans-11", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Oceans 11"}
+{"id": "electro-harmonix-op-amp-big-muff-pi", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Op-Amp Big Muff Pi"}
+{"id": "electro-harmonix-pico-platform-compressor", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Pico Platform Compressor"}
+{"id": "electro-harmonix-pitch-fork", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Pitch Fork"}
+{"id": "electro-harmonix-ram-s-head-big-muff-pi", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Ram's Head Big Muff Pi"}
+{"id": "electro-harmonix-small-stone", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Small Stone"}
+{"id": "electro-harmonix-soul-food", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Soul Food"}
+{"id": "electro-harmonix-triangle-big-muff-pi", "kind": "pedal", "brand": "Electro-Harmonix", "model": "Triangle Big Muff Pi"}
+{"id": "ernie-ball-vp-jr-volume-pedal", "kind": "pedal", "brand": "Ernie Ball", "model": "VP Jr Volume Pedal"}
+{"id": "fender-hammertone-overdrive", "kind": "pedal", "brand": "Fender", "model": "Hammertone Overdrive"}
+{"id": "fender-the-bends-compressor", "kind": "pedal", "brand": "Fender", "model": "The Bends Compressor"}
+{"id": "fulltone-ocd", "kind": "pedal", "brand": "Fulltone", "model": "OCD"}
+{"id": "ibanez-ts-mini", "kind": "pedal", "brand": "Ibanez", "model": "TS Mini"}
+{"id": "ibanez-ts808-tube-screamer", "kind": "pedal", "brand": "Ibanez", "model": "TS808 Tube Screamer"}
+{"id": "ibanez-ts9-tube-screamer", "kind": "pedal", "brand": "Ibanez", "model": "TS9 Tube Screamer"}
+{"id": "ibanez-ts9dx-turbo-tube-screamer", "kind": "pedal", "brand": "Ibanez", "model": "TS9DX Turbo Tube Screamer"}
+{"id": "jhs-3-series-compressor", "kind": "pedal", "brand": "JHS", "model": "3 Series Compressor"}
+{"id": "jhs-angry-charlie-v3", "kind": "pedal", "brand": "JHS", "model": "Angry Charlie V3"}
+{"id": "jhs-bonsai", "kind": "pedal", "brand": "JHS", "model": "Bonsai"}
+{"id": "jhs-charlie-brown-v4", "kind": "pedal", "brand": "JHS", "model": "Charlie Brown V4"}
+{"id": "jhs-clover", "kind": "pedal", "brand": "JHS", "model": "Clover"}
+{"id": "jhs-haunting-mids", "kind": "pedal", "brand": "JHS", "model": "Haunting Mids"}
+{"id": "jhs-moonshine-v2", "kind": "pedal", "brand": "JHS", "model": "Moonshine V2"}
+{"id": "jhs-morning-glory-v4", "kind": "pedal", "brand": "JHS", "model": "Morning Glory V4"}
+{"id": "jhs-packrat", "kind": "pedal", "brand": "JHS", "model": "PackRat"}
+{"id": "jhs-superbolt-v2", "kind": "pedal", "brand": "JHS", "model": "Superbolt V2"}
+{"id": "joyo-jf-01-vintage-overdrive", "kind": "pedal", "brand": "Joyo", "model": "JF-01 Vintage Overdrive"}
+{"id": "keeley-angry-orange", "kind": "pedal", "brand": "Keeley", "model": "Angry Orange"}
+{"id": "keeley-blues-disorder", "kind": "pedal", "brand": "Keeley", "model": "Blues Disorder"}
+{"id": "keeley-compressor-mini", "kind": "pedal", "brand": "Keeley", "model": "Compressor Mini"}
+{"id": "keeley-compressor-plus", "kind": "pedal", "brand": "Keeley", "model": "Compressor Plus"}
+{"id": "keeley-d-m-drive", "kind": "pedal", "brand": "Keeley", "model": "D&M Drive"}
+{"id": "keeley-fuzz-bender", "kind": "pedal", "brand": "Keeley", "model": "Fuzz Bender"}
+{"id": "keeley-katana-clean-boost", "kind": "pedal", "brand": "Keeley", "model": "Katana Clean Boost"}
+{"id": "keeley-manis", "kind": "pedal", "brand": "Keeley", "model": "Manis"}
+{"id": "keeley-mk3-driver", "kind": "pedal", "brand": "Keeley", "model": "Mk3 Driver"}
+{"id": "keeley-neutrino-v2", "kind": "pedal", "brand": "Keeley", "model": "Neutrino V2"}
+{"id": "keeley-noble-screamer", "kind": "pedal", "brand": "Keeley", "model": "Noble Screamer"}
+{"id": "keeley-super-rodent", "kind": "pedal", "brand": "Keeley", "model": "Super Rodent"}
+{"id": "klon-centaur", "kind": "pedal", "brand": "Klon", "model": "Centaur"}
+{"id": "klon-ktr", "kind": "pedal", "brand": "Klon", "model": "KTR"}
+{"id": "maxon-od808-overdrive", "kind": "pedal", "brand": "Maxon", "model": "OD808 Overdrive"}
+{"id": "mooer-green-mile", "kind": "pedal", "brand": "Mooer", "model": "Green Mile"}
+{"id": "mooer-ninety-orange", "kind": "pedal", "brand": "Mooer", "model": "Ninety Orange"}
+{"id": "mxr-m101-phase-90", "kind": "pedal", "brand": "MXR", "model": "M101 Phase 90"}
+{"id": "mxr-m102-dyna-comp", "kind": "pedal", "brand": "MXR", "model": "M102 Dyna Comp"}
+{"id": "mxr-m104-distortion-plus", "kind": "pedal", "brand": "MXR", "model": "M104 Distortion+"}
+{"id": "mxr-m107-phase-100", "kind": "pedal", "brand": "MXR", "model": "M107 Phase 100"}
+{"id": "mxr-m108s-ten-band-eq", "kind": "pedal", "brand": "MXR", "model": "M108S Ten Band EQ"}
+{"id": "mxr-m115-distortion-iii", "kind": "pedal", "brand": "MXR", "model": "M115 Distortion III"}
+{"id": "mxr-m116-fullbore-metal", "kind": "pedal", "brand": "MXR", "model": "M116 Fullbore Metal"}
+{"id": "mxr-m117r-flanger", "kind": "pedal", "brand": "MXR", "model": "M117R Flanger"}
+{"id": "mxr-m133-micro-amp", "kind": "pedal", "brand": "MXR", "model": "M133 Micro Amp"}
+{"id": "mxr-m134-stereo-chorus", "kind": "pedal", "brand": "MXR", "model": "M134 Stereo Chorus"}
+{"id": "mxr-m135-smart-gate", "kind": "pedal", "brand": "MXR", "model": "M135 Smart Gate"}
+{"id": "mxr-m148-micro-chorus", "kind": "pedal", "brand": "MXR", "model": "M148 Micro Chorus"}
+{"id": "mxr-m152-micro-flanger", "kind": "pedal", "brand": "MXR", "model": "M152 Micro Flanger"}
+{"id": "mxr-m169-carbon-copy", "kind": "pedal", "brand": "MXR", "model": "M169 Carbon Copy"}
+{"id": "mxr-m173-classic-108-fuzz", "kind": "pedal", "brand": "MXR", "model": "M173 Classic 108 Fuzz"}
+{"id": "mxr-m193-gt-od", "kind": "pedal", "brand": "MXR", "model": "M193 GT-OD"}
+{"id": "mxr-m195-noise-clamp", "kind": "pedal", "brand": "MXR", "model": "M195 Noise Clamp"}
+{"id": "mxr-m203-timmy-overdrive", "kind": "pedal", "brand": "MXR", "model": "M203 Timmy Overdrive"}
+{"id": "mxr-m234-analog-chorus", "kind": "pedal", "brand": "MXR", "model": "M234 Analog Chorus"}
+{"id": "mxr-m288-bass-octave-deluxe", "kind": "pedal", "brand": "MXR", "model": "M288 Bass Octave Deluxe"}
+{"id": "mxr-m290-phase-95", "kind": "pedal", "brand": "MXR", "model": "M290 Phase 95"}
+{"id": "mxr-m292-carbon-copy-deluxe", "kind": "pedal", "brand": "MXR", "model": "M292 Carbon Copy Deluxe"}
+{"id": "mxr-m299-carbon-copy-mini", "kind": "pedal", "brand": "MXR", "model": "M299 Carbon Copy Mini"}
+{"id": "mxr-m300-reverb", "kind": "pedal", "brand": "MXR", "model": "M300 Reverb"}
+{"id": "mxr-m68-uni-vibe-chorus-vibrato", "kind": "pedal", "brand": "MXR", "model": "M68 Uni-Vibe Chorus/Vibrato"}
+{"id": "mxr-m75-super-badass-distortion", "kind": "pedal", "brand": "MXR", "model": "M75 Super Badass Distortion"}
+{"id": "mxr-m77-custom-badass-modified-o-d", "kind": "pedal", "brand": "MXR", "model": "M77 Custom Badass Modified O.D."}
+{"id": "mxr-m87-bass-compressor", "kind": "pedal", "brand": "MXR", "model": "M87 Bass Compressor"}
+{"id": "mxr-zw44-wylde-overdrive", "kind": "pedal", "brand": "MXR", "model": "ZW44 Wylde Overdrive"}
+{"id": "nobels-odr-1", "kind": "pedal", "brand": "Nobels", "model": "ODR-1"}
+{"id": "origin-effects-cali76-compact-deluxe", "kind": "pedal", "brand": "Origin Effects", "model": "Cali76 Compact Deluxe"}
+{"id": "pro-co-rat-2", "kind": "pedal", "brand": "Pro Co", "model": "RAT 2"}
+{"id": "strymon-bigsky", "kind": "pedal", "brand": "Strymon", "model": "BigSky"}
+{"id": "strymon-bluesky", "kind": "pedal", "brand": "Strymon", "model": "blueSky"}
+{"id": "strymon-brig", "kind": "pedal", "brand": "Strymon", "model": "Brig"}
+{"id": "strymon-cloudburst", "kind": "pedal", "brand": "Strymon", "model": "Cloudburst"}
+{"id": "strymon-compadre", "kind": "pedal", "brand": "Strymon", "model": "Compadre"}
+{"id": "strymon-deco", "kind": "pedal", "brand": "Strymon", "model": "Deco"}
+{"id": "strymon-dig", "kind": "pedal", "brand": "Strymon", "model": "DIG"}
+{"id": "strymon-ec-1", "kind": "pedal", "brand": "Strymon", "model": "EC-1"}
+{"id": "strymon-el-capistan", "kind": "pedal", "brand": "Strymon", "model": "El Capistan"}
+{"id": "strymon-flint", "kind": "pedal", "brand": "Strymon", "model": "Flint"}
+{"id": "strymon-iridium", "kind": "pedal", "brand": "Strymon", "model": "Iridium"}
+{"id": "strymon-lex", "kind": "pedal", "brand": "Strymon", "model": "Lex"}
+{"id": "strymon-mobius", "kind": "pedal", "brand": "Strymon", "model": "Mobius"}
+{"id": "strymon-nightsky", "kind": "pedal", "brand": "Strymon", "model": "NightSky"}
+{"id": "strymon-riverside", "kind": "pedal", "brand": "Strymon", "model": "Riverside"}
+{"id": "strymon-sunset", "kind": "pedal", "brand": "Strymon", "model": "Sunset"}
+{"id": "strymon-timeline", "kind": "pedal", "brand": "Strymon", "model": "Timeline"}
+{"id": "strymon-volante", "kind": "pedal", "brand": "Strymon", "model": "Volante"}
+{"id": "strymon-zelzah", "kind": "pedal", "brand": "Strymon", "model": "Zelzah"}
+{"id": "tc-electronic-afterglow-chorus", "kind": "pedal", "brand": "TC Electronic", "model": "Afterglow Chorus"}
+{"id": "tc-electronic-blood-moon-phaser", "kind": "pedal", "brand": "TC Electronic", "model": "Blood Moon Phaser"}
+{"id": "tc-electronic-choka-tremolo", "kind": "pedal", "brand": "TC Electronic", "model": "Choka Tremolo"}
+{"id": "tc-electronic-corona-chorus", "kind": "pedal", "brand": "TC Electronic", "model": "Corona Chorus"}
+{"id": "tc-electronic-ditto-looper", "kind": "pedal", "brand": "TC Electronic", "model": "Ditto Looper"}
+{"id": "tc-electronic-echobrain-analog-delay", "kind": "pedal", "brand": "TC Electronic", "model": "Echobrain Analog Delay"}
+{"id": "tc-electronic-flashback-2-delay", "kind": "pedal", "brand": "TC Electronic", "model": "Flashback 2 Delay"}
+{"id": "tc-electronic-hall-of-fame-2-reverb", "kind": "pedal", "brand": "TC Electronic", "model": "Hall of Fame 2 Reverb"}
+{"id": "tc-electronic-polytune-3", "kind": "pedal", "brand": "TC Electronic", "model": "PolyTune 3"}
+{"id": "tc-electronic-polytune-3-mini", "kind": "pedal", "brand": "TC Electronic", "model": "PolyTune 3 Mini"}
+{"id": "tc-electronic-skysurfer-reverb", "kind": "pedal", "brand": "TC Electronic", "model": "Skysurfer Reverb"}
+{"id": "tc-electronic-spark-booster", "kind": "pedal", "brand": "TC Electronic", "model": "Spark Booster"}
+{"id": "tc-electronic-tailspin-vibrato", "kind": "pedal", "brand": "TC Electronic", "model": "Tailspin Vibrato"}
+{"id": "tc-electronic-thunderstorm-flanger", "kind": "pedal", "brand": "TC Electronic", "model": "Thunderstorm Flanger"}
+{"id": "tech-21-sansamp-bass-driver-di-v2", "kind": "pedal", "brand": "Tech 21", "model": "SansAmp Bass Driver DI V2"}
+{"id": "universal-audio-dream-65-reverb-amplifier", "kind": "pedal", "brand": "Universal Audio", "model": "Dream '65 Reverb Amplifier"}
+{"id": "universal-audio-golden-reverberator", "kind": "pedal", "brand": "Universal Audio", "model": "Golden Reverberator"}
+{"id": "vox-v847-a-wah", "kind": "pedal", "brand": "Vox", "model": "V847-A Wah"}
+{"id": "walrus-audio-385-mkii", "kind": "pedal", "brand": "Walrus Audio", "model": "385 MKII"}
+{"id": "walrus-audio-arp-87", "kind": "pedal", "brand": "Walrus Audio", "model": "ARP-87"}
+{"id": "walrus-audio-deep-six-v3", "kind": "pedal", "brand": "Walrus Audio", "model": "Deep Six V3"}
+{"id": "walrus-audio-eras", "kind": "pedal", "brand": "Walrus Audio", "model": "Eras"}
+{"id": "walrus-audio-julia-v2", "kind": "pedal", "brand": "Walrus Audio", "model": "Julia V2"}
+{"id": "walrus-audio-silt", "kind": "pedal", "brand": "Walrus Audio", "model": "Silt"}
+{"id": "walrus-audio-slo", "kind": "pedal", "brand": "Walrus Audio", "model": "Slo"}
+{"id": "walrus-audio-voyager-mkii", "kind": "pedal", "brand": "Walrus Audio", "model": "Voyager MKII"}
+{"id": "wampler-pantheon", "kind": "pedal", "brand": "Wampler", "model": "Pantheon"}
+{"id": "wampler-tumnus", "kind": "pedal", "brand": "Wampler", "model": "Tumnus"}
+{"id": "wampler-tumnus-deluxe", "kind": "pedal", "brand": "Wampler", "model": "Tumnus Deluxe"}
+{"id": "wampler-plexi-drive-deluxe", "kind": "pedal", "brand": "Wampler", "model": "Plexi-Drive Deluxe"}
+{"id": "way-huge-smalls-conspiracy-theory", "kind": "pedal", "brand": "Way Huge", "model": "Smalls Conspiracy Theory"}
+{"id": "way-huge-smalls-green-rhino-mkv", "kind": "pedal", "brand": "Way Huge", "model": "Smalls Green Rhino MkV"}
+{"id": "way-huge-smalls-red-llama-mkiii", "kind": "pedal", "brand": "Way Huge", "model": "Smalls Red Llama MkIII"}
+{"id": "way-huge-swollen-pickle-mkiis", "kind": "pedal", "brand": "Way Huge", "model": "Swollen Pickle MkIIS"}
+{"id": "xotic-ac-booster", "kind": "pedal", "brand": "Xotic", "model": "AC Booster"}
+{"id": "xotic-bb-preamp", "kind": "pedal", "brand": "Xotic", "model": "BB Preamp"}
+{"id": "xotic-ep-booster", "kind": "pedal", "brand": "Xotic", "model": "EP Booster"}
+{"id": "xotic-rc-booster-v2", "kind": "pedal", "brand": "Xotic", "model": "RC Booster V2"}
+{"id": "xotic-sl-drive", "kind": "pedal", "brand": "Xotic", "model": "SL Drive"}
+{"id": "xotic-soul-driven", "kind": "pedal", "brand": "Xotic", "model": "Soul Driven"}
+{"id": "xotic-sp-compressor", "kind": "pedal", "brand": "Xotic", "model": "SP Compressor"}
+{"id": "boss-gt-1", "kind": "multi", "brand": "BOSS", "model": "GT-1"}
+{"id": "boss-gt-1000", "kind": "multi", "brand": "BOSS", "model": "GT-1000"}
+{"id": "boss-gt-1000core", "kind": "multi", "brand": "BOSS", "model": "GT-1000CORE"}
+{"id": "boss-gx-100", "kind": "multi", "brand": "BOSS", "model": "GX-100"}
+{"id": "boss-me-90", "kind": "multi", "brand": "BOSS", "model": "ME-90"}
+{"id": "fender-tone-master-pro", "kind": "multi", "brand": "Fender", "model": "Tone Master Pro"}
+{"id": "fractal-audio-axe-fx-iii", "kind": "multi", "brand": "Fractal Audio", "model": "Axe-Fx III"}
+{"id": "fractal-audio-fm3", "kind": "multi", "brand": "Fractal Audio", "model": "FM3"}
+{"id": "fractal-audio-fm9", "kind": "multi", "brand": "Fractal Audio", "model": "FM9"}
+{"id": "headrush-core", "kind": "multi", "brand": "HeadRush", "model": "Core"}
+{"id": "headrush-mx5", "kind": "multi", "brand": "HeadRush", "model": "MX5"}
+{"id": "headrush-pedalboard", "kind": "multi", "brand": "HeadRush", "model": "Pedalboard"}
+{"id": "hotone-ampero-ii", "kind": "multi", "brand": "Hotone", "model": "Ampero II"}
+{"id": "ik-multimedia-tonex-one", "kind": "multi", "brand": "IK Multimedia", "model": "ToneX One"}
+{"id": "ik-multimedia-tonex-pedal", "kind": "multi", "brand": "IK Multimedia", "model": "ToneX Pedal"}
+{"id": "kemper-profiler-player", "kind": "multi", "brand": "Kemper", "model": "Profiler Player"}
+{"id": "line-6-helix-floor", "kind": "multi", "brand": "Line 6", "model": "Helix Floor"}
+{"id": "line-6-helix-lt", "kind": "multi", "brand": "Line 6", "model": "Helix LT"}
+{"id": "line-6-hx-effects", "kind": "multi", "brand": "Line 6", "model": "HX Effects"}
+{"id": "line-6-hx-stomp", "kind": "multi", "brand": "Line 6", "model": "HX Stomp"}
+{"id": "line-6-hx-stomp-xl", "kind": "multi", "brand": "Line 6", "model": "HX Stomp XL"}
+{"id": "line-6-pod-express-guitar", "kind": "multi", "brand": "Line 6", "model": "POD Express Guitar"}
+{"id": "line-6-pod-go", "kind": "multi", "brand": "Line 6", "model": "POD Go"}
+{"id": "mooer-ge200", "kind": "multi", "brand": "Mooer", "model": "GE200"}
+{"id": "neural-dsp-nano-cortex", "kind": "multi", "brand": "Neural DSP", "model": "Nano Cortex"}
+{"id": "neural-dsp-quad-cortex", "kind": "multi", "brand": "Neural DSP", "model": "Quad Cortex"}
+{"id": "nux-mg-30", "kind": "multi", "brand": "NUX", "model": "MG-30"}
+{"id": "valeton-gp-200", "kind": "multi", "brand": "Valeton", "model": "GP-200"}
+{"id": "zoom-b1-four", "kind": "multi", "brand": "Zoom", "model": "B1 FOUR"}
+{"id": "zoom-g1-four", "kind": "multi", "brand": "Zoom", "model": "G1 FOUR"}
+{"id": "zoom-g1x-four", "kind": "multi", "brand": "Zoom", "model": "G1X FOUR"}
+{"id": "zoom-g3xn", "kind": "multi", "brand": "Zoom", "model": "G3Xn"}
+{"id": "zoom-g6", "kind": "multi", "brand": "Zoom", "model": "G6"}
+{"id": "zoom-ms-50g-plus", "kind": "multi", "brand": "Zoom", "model": "MS-50G+"}
+{"id": "friedman-be-od", "kind": "pedal", "brand": "Friedman", "model": "BE-OD"}
+{"id": "friedman-dirty-shirley-pedal", "kind": "pedal", "brand": "Friedman", "model": "Dirty Shirley Pedal"}

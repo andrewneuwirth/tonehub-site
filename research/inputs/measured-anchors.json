@@ -1,0 +1,365 @@
+[
+ {
+  "artist": "Guns N' Roses",
+  "title": "Sweet Child O' Mine",
+  "measured": {
+   "gain": 5.7,
+   "bass": 6.5,
+   "mid": 1.2,
+   "treble": 7.4,
+   "presence": 6.0
+  }
+ },
+ {
+  "artist": "Nirvana",
+  "title": "Smells Like Teen Spirit",
+  "measured": {
+   "gain": 8.6,
+   "bass": 6.5,
+   "mid": 1.8,
+   "treble": 7.4,
+   "presence": 6.7
+  }
+ },
+ {
+  "artist": "Nirvana",
+  "title": "Come As You Are",
+  "measured": {
+   "gain": 4.4,
+   "bass": 6.6,
+   "mid": 2.2,
+   "treble": 8.0,
+   "presence": 7.6
+  }
+ },
+ {
+  "artist": "The Jimi Hendrix Experience",
+  "title": "Purple Haze",
+  "measured": {
+   "gain": 5.7,
+   "bass": 5.3,
+   "mid": 2.7,
+   "treble": 8.0,
+   "presence": 6.2
+  }
+ },
+ {
+  "artist": "Black Sabbath",
+  "title": "Paranoid",
+  "measured": {
+   "gain": 8.3,
+   "bass": 7.2,
+   "mid": 2.9,
+   "treble": 7.4,
+   "presence": 6.9
+  }
+ },
+ {
+  "artist": "Led Zeppelin",
+  "title": "Stairway to Heaven",
+  "measured": {
+   "gain": 1.5,
+   "bass": 5.0,
+   "mid": 3.2,
+   "treble": 7.5,
+   "presence": 5.6
+  }
+ },
+ {
+  "artist": "Aerosmith",
+  "title": "Dream On",
+  "measured": {
+   "gain": 5.5,
+   "bass": 6.1,
+   "mid": 3.2,
+   "treble": 7.0,
+   "presence": 6.4
+  }
+ },
+ {
+  "artist": "Led Zeppelin",
+  "title": "Rock and Roll",
+  "measured": {
+   "gain": 7.7,
+   "bass": 6.2,
+   "mid": 5.6,
+   "treble": 6.7,
+   "presence": 7.3
+  }
+ },
+ {
+  "artist": "The Rolling Stones",
+  "title": "Gimme Shelter (Remastered 2019)",
+  "measured": {
+   "gain": 3.9,
+   "bass": 5.5,
+   "mid": 3.8,
+   "treble": 7.6,
+   "presence": 6.0
+  }
+ },
+ {
+  "artist": "The Who",
+  "title": "Baba O'Riley",
+  "measured": {
+   "gain": 6.3,
+   "bass": 5.5,
+   "mid": 3.8,
+   "treble": 6.9,
+   "presence": 5.5
+  }
+ },
+ {
+  "artist": "Van Halen",
+  "title": "Panama",
+  "measured": {
+   "gain": 7.8,
+   "bass": 5.8,
+   "mid": 3.6,
+   "treble": 7.8,
+   "presence": 7.5
+  }
+ },
+ {
+  "artist": "Metallica",
+  "title": "Master of Puppets",
+  "measured": {
+   "gain": 8.0,
+   "bass": 8.2,
+   "mid": 0.5,
+   "treble": 7.5,
+   "presence": 7.1
+  }
+ },
+ {
+  "artist": "Megadeth",
+  "title": "Hangar 18",
+  "measured": {
+   "gain": 8.4,
+   "bass": 6.2,
+   "mid": 1.3,
+   "treble": 8.5,
+   "presence": 7.5
+  }
+ },
+ {
+  "artist": "Pantera",
+  "title": "Walk",
+  "measured": {
+   "gain": 6.6,
+   "bass": 7.0,
+   "mid": 1.7,
+   "treble": 7.8,
+   "presence": 7.2
+  }
+ },
+ {
+  "artist": "Slipknot",
+  "title": "Duality",
+  "measured": {
+   "gain": 8.8,
+   "bass": 6.5,
+   "mid": 2.2,
+   "treble": 7.7,
+   "presence": 7.1
+  }
+ },
+ {
+  "artist": "Megadeth",
+  "title": "Peace Sells",
+  "measured": {
+   "gain": 7.3,
+   "bass": 6.8,
+   "mid": 1.1,
+   "treble": 8.6,
+   "presence": 7.1
+  }
+ },
+ {
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "title": "Pride and Joy",
+  "measured": {
+   "gain": 3.8,
+   "bass": 7.2,
+   "mid": 1.5,
+   "treble": 7.7,
+   "presence": 7.0
+  }
+ },
+ {
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "title": "Texas Flood",
+  "measured": {
+   "gain": 4.5,
+   "bass": 8.0,
+   "mid": 0.6,
+   "treble": 7.7,
+   "presence": 6.3
+  }
+ },
+ {
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "title": "Couldn't Stand the Weather",
+  "measured": {
+   "gain": 1.7,
+   "bass": 5.9,
+   "mid": 1.4,
+   "treble": 7.9,
+   "presence": 6.4
+  }
+ },
+ {
+  "artist": "The Jimi Hendrix Experience",
+  "title": "Red House",
+  "measured": {
+   "gain": 6.3,
+   "bass": 7.2,
+   "mid": 2.2,
+   "treble": 6.3,
+   "presence": 6.0
+  }
+ },
+ {
+  "artist": "John Mayer",
+  "title": "Gravity",
+  "measured": {
+   "gain": 1.2,
+   "bass": 7.6,
+   "mid": 2.9,
+   "treble": 6.6,
+   "presence": 8.1
+  }
+ },
+ {
+  "artist": "John Lee Hooker",
+  "title": "Boom Boom",
+  "measured": {
+   "gain": 4.2,
+   "bass": 5.7,
+   "mid": 5.0,
+   "treble": 6.7,
+   "presence": 5.8
+  }
+ },
+ {
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "title": "Lenny",
+  "measured": {
+   "gain": 2.1,
+   "bass": 8.4,
+   "mid": 0.6,
+   "treble": 8.0,
+   "presence": 7.2
+  }
+ },
+ {
+  "artist": "Freddie King",
+  "title": "Hideaway",
+  "measured": {
+   "gain": 2.1,
+   "bass": 5.5,
+   "mid": 1.6,
+   "treble": 8.2,
+   "presence": 5.7
+  }
+ },
+ {
+  "artist": "The Allman Brothers Band",
+  "title": "Jessica",
+  "measured": {
+   "gain": 1.5,
+   "bass": 5.8,
+   "mid": 2.5,
+   "treble": 4.6,
+   "presence": 5.9
+  }
+ },
+ {
+  "artist": "Foo Fighters",
+  "title": "Everlong",
+  "measured": {
+   "gain": 8.6,
+   "bass": 6.2,
+   "mid": 3.0,
+   "treble": 7.5,
+   "presence": 6.4
+  }
+ },
+ {
+  "artist": "Stone Temple Pilots",
+  "title": "Plush",
+  "measured": {
+   "gain": 8.1,
+   "bass": 6.0,
+   "mid": 1.6,
+   "treble": 7.9,
+   "presence": 7.3
+  }
+ },
+ {
+  "artist": "The Cranberries",
+  "title": "Zombie",
+  "measured": {
+   "gain": 2.3,
+   "bass": 7.1,
+   "mid": 1.3,
+   "treble": 8.2,
+   "presence": 6.0
+  }
+ },
+ {
+  "artist": "The Smashing Pumpkins",
+  "title": "Cherub Rock",
+  "measured": {
+   "gain": 7.6,
+   "bass": 7.9,
+   "mid": 0.7,
+   "treble": 7.5,
+   "presence": 6.0
+  }
+ },
+ {
+  "artist": "The White Stripes",
+  "title": "Fell In Love With a Girl",
+  "measured": {
+   "gain": 9.2,
+   "bass": 4.8,
+   "mid": 4.4,
+   "treble": 7.3,
+   "presence": 6.7
+  }
+ },
+ {
+  "artist": "The Beatles",
+  "title": "Here Comes the Sun",
+  "measured": {
+   "gain": 2.6,
+   "bass": 7.6,
+   "mid": 2.1,
+   "treble": 7.4,
+   "presence": 7.0
+  }
+ },
+ {
+  "artist": "The Goo Goo Dolls",
+  "title": "Name",
+  "measured": {
+   "gain": 3.6,
+   "bass": 6.4,
+   "mid": 1.6,
+   "treble": 8.2,
+   "presence": 7.4
+  }
+ },
+ {
+  "artist": "Cat Stevens",
+  "title": "Wild World",
+  "measured": {
+   "gain": 2.2,
+   "bass": 6.2,
+   "mid": 2.4,
+   "treble": 7.9,
+   "presence": 7.0
+  }
+ }
+]

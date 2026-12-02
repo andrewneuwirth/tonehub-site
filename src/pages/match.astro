@@ -3,11 +3,20 @@ import Base from '@/layouts/Base.astro';
 import BackLink from '@/components/BackLink.astro';
 import Matcher from '@/components/Matcher.svelte';
 import { getSong, songPath } from '@/lib/apple';
+import { AMPS } from '@/lib/amp/gear';
 
 // /match?song=<apple id>: the song page's "Match this tone" button.
 const id = Astro.url.searchParams.get('song');
 let song: Awaited<ReturnType<typeof getSong>> = null;
 if (id) { try { song = await getSong(id); } catch { /* the matcher works without the song */ } }
+
+// "Your amp": ToneHub's amp, then every catalog amp the translator can set (a `tone` block), by brand.
+const ampOptions = [
+  { value: '', label: 'ToneHub amp' },
+  ...AMPS.filter((a) => a.tone)
+    .sort((a, b) => a.brand.localeCompare(b.brand) || a.model.localeCompare(b.model))
+    .map((a) => ({ value: a.slug, label: `${a.brand} ${a.model}`, group: a.brand })),
+];
 ---
 <Base title={song ? `Match the tone of ${song.name} · ToneHub` : 'Match a tone · ToneHub'} description="Upload a clip of a song and get amp settings for its guitar tone. Runs on your device; nothing is uploaded." noindex={!!id}>
   <div class="wrap">
@@ -16,6 +25,6 @@ if (id) { try { song = await getSong(id); } catch { /* the matcher works without
       <h1>{song ? `Match the tone of ${song.name}` : 'Match a tone'}</h1>
       <p>Drop in a clip of a song and get amp settings for its guitar tone. It runs on your device. Nothing is uploaded.</p>
     </header>
-    <section class="panel" style="margin-top:28px;padding:32px"><Matcher client:load songId={song?.id ?? null} /></section>
+    <div style="margin:28px 0 56px"><Matcher client:load songId={song?.id ?? null} songName={song?.name ?? null} artist={song?.artist ?? null} {ampOptions} /></div>
   </div>
 </Base>

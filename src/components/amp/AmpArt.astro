@@ -238,7 +238,7 @@ const front = (b: Box, rx = 9) => ({ x: b.x, y: b.y, width: b.w, height: b.h, rx
   {topRear && lid
     ? <path d={`M${panel.x} ${panel.y + panel.h} L${panel.x + 3} ${panel.y} H${panel.x + panel.w - 3} L${panel.x + panel.w} ${panel.y + panel.h} Z`} fill={look.panel} />
     : <rect x={panel.x} y={panel.y} width={panel.w} height={panel.h} rx="3" fill={look.panel} />}
-  <rect x={panel.x} y={panel.y} width={panel.w} height={panel.h} fill="none" data-panel />
+  <rect x={panel.x} y={panel.y} width={panel.w} height={panel.h} fill="none" data-panel="1" />
   <rect x={panel.x} y={panel.y} width={panel.w} height={panel.h} rx="3" fill={`url(#${id}-sheen)`} />
   {family === 'ampeg' && <rect x={panel.x} y={panel.y + panel.h + 2} width={panel.w} height="3" fill="#2f6fd1" />}
   {screen && <rect x={panel.x + 8} y={ky - screen.h / 2} width={screen.w} height={screen.h} rx="3" fill="#0d1513" stroke="#000" stroke-width="1" />}
@@ -282,8 +282,8 @@ const front = (b: Box, rx = 9) => ({ x: b.x, y: b.y, width: b.w, height: b.h, rx
   {switches.map((s) => <><circle cx={s.cx} cy={s.cy} r="8" fill="#9aa0a6" /><circle cx={s.cx} cy={s.cy} r="5.5" fill="#c9ced3" /></>)}
 
   <!-- nameplate: text only, where the maker's plate sits -->
-  <rect x={plateX} y={plate.y} width={plateW} height={pfs + 8} rx="3" fill={look.plate === 'none' ? 'none' : look.plate} opacity=".92" data-plate />
-  <text x={plate.center ? plateX + plateW / 2 : plateX + 6} y={plate.y + pfs + 2.5} font-size={pfs} fill={look.plateInk} font-family={ROUND} font-weight="900" text-anchor={plate.center ? 'middle' : 'start'} textLength={textW} lengthAdjust="spacingAndGlyphs" data-in-plate>{name}</text>
+  <rect x={plateX} y={plate.y} width={plateW} height={pfs + 8} rx="3" fill={look.plate === 'none' ? 'none' : look.plate} opacity=".92" data-plate="1" />
+  <text x={plate.center ? plateX + plateW / 2 : plateX + 6} y={plate.y + pfs + 2.5} font-size={pfs} fill={look.plateInk} font-family={ROUND} font-weight="900" text-anchor={plate.center ? 'middle' : 'start'} textLength={textW} lengthAdjust="spacingAndGlyphs" data-in-plate="1">{name}</text>
   </g>
 </svg>
 

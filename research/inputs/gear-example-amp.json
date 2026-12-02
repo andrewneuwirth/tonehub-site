@@ -1,0 +1,135 @@
+{
+ "id": "blackstar-debut-30e",
+ "kind": "amp",
+ "brand": "Blackstar",
+ "model": "Debut 30E",
+ "aka": [
+  "debut 30e",
+  "debut 30"
+ ],
+ "year_range": null,
+ "illustration": "combo112",
+ "finish": "black",
+ "tech": "solid-state",
+ "controls": {
+  "channels": [
+   "CLEAN",
+   "OVERDRIVE"
+  ],
+  "knobs": [
+   {
+    "label": "GAIN",
+    "role": "gain",
+    "dial": "unknown"
+   },
+   {
+    "label": "VOLUME",
+    "role": "volume",
+    "dial": "unknown"
+   },
+   {
+    "label": "BASS",
+    "role": "bass",
+    "dial": "unknown"
+   },
+   {
+    "label": "MIDDLE",
+    "role": "mid",
+    "dial": "unknown"
+   },
+   {
+    "label": "TREBLE",
+    "role": "treble",
+    "dial": "unknown"
+   },
+   {
+    "label": "ISF",
+    "role": "isf",
+    "dial": "unknown"
+   },
+   {
+    "label": "DELAY TIME",
+    "role": "time",
+    "dial": "unknown"
+   }
+  ],
+  "switches": [
+   {
+    "label": "OD",
+    "positions": [
+     "Clean",
+     "Overdrive"
+    ],
+    "role": "channel"
+   },
+   {
+    "label": "DELAY",
+    "positions": [
+     "Off",
+     "On"
+    ]
+   }
+  ]
+ },
+ "notes": "Single GAIN/VOLUME shared by Clean and Overdrive channels.",
+ "source": "https://www.blackstaramps.com/products/debut-30e",
+ "verified": true,
+ "tone": {
+  "family": "active_eq",
+  "confidence": "family-typical",
+  "basis": "Assumed solid-state active EQ (+-dB shelves/peak); estimate; dial assumed 0-10",
+  "scale": "0-10",
+  "eq": [
+   {
+    "knob": "bass",
+    "type": "low_shelf",
+    "freq": 120,
+    "min_db": -15,
+    "max_db": 15,
+    "q": 0.8
+   },
+   {
+    "knob": "mid",
+    "type": "peak",
+    "freq": 700,
+    "min_db": -12,
+    "max_db": 12,
+    "q": 0.6
+   },
+   {
+    "knob": "treble",
+    "type": "high_shelf",
+    "freq": 2500,
+    "min_db": -15,
+    "max_db": 15,
+    "q": 0.8
+   }
+  ],
+  "gain": [
+   {
+    "channel": "CLEAN",
+    "ref": [
+     0.0,
+     0.5
+    ],
+    "knob": [
+     0.15,
+     0.7
+    ],
+    "curve": 1.0
+   },
+   {
+    "channel": "OVERDRIVE",
+    "ref": [
+     0.5,
+     1.0
+    ],
+    "knob": [
+     0.2,
+     0.85
+    ],
+    "curve": 1.0
+   }
+  ]
+ }
+}

@@ -44,7 +44,7 @@
 {#snippet knob(k: KnobSetting, muted = false)}
   <li class:muted>
     <span class="dial" class:open={isOpen(k)} style={`--a:${angle(k)}deg`} aria-hidden="true"></span>
-    <b>{valueText(k)}</b>
+    <b class:open={isOpen(k)}>{valueText(k)}</b>
     <span class="kn">{k.name}</span>
     {#if hint(k)}<span class="hint">{hint(k)}</span>{/if}
   </li>
@@ -99,20 +99,22 @@
 </div>
 
 <style>
-  .oyr { display: grid; gap: 14px; }
+  .oyr { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
   .cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 20px 22px; border-radius: var(--radius); background: var(--tint); }
   .cta h3 { margin: 0; font-size: 18px; }
   .cta p { margin: 4px 0 0; color: var(--text2); }
   .chip-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
   .change { font-weight: 700; font-size: 14px; }
-  .ampcard { display: grid; gap: 18px; padding: 20px; border-radius: var(--radius); border: 1px solid var(--divider); background: var(--surface); box-shadow: var(--shadow); }
+  .ampcard { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; min-width: 0; padding: 20px; border-radius: var(--radius); border: 1px solid var(--divider); background: var(--surface); box-shadow: var(--shadow); }
   @media (min-width: 760px) { .ampcard { grid-template-columns: 220px minmax(0, 1fr); align-items: start; } }
   .art { width: 100%; max-width: 260px; height: auto; display: block; }
+  .body { min-width: 0; }
   .body h3 { margin: 0 0 12px; font-size: 19px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
   .ch { font: 700 12px var(--font); text-transform: uppercase; letter-spacing: .05em; padding: 3px 8px; border-radius: 999px; background: var(--surface2); color: var(--muted); }
-  .knobs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 12px 8px; }
+  .knobs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 12px 8px; }
   .knobs li { display: grid; justify-items: center; gap: 2px; text-align: center; min-width: 0; }
   .knobs b { font: 900 20px var(--font-round); }
+  .knobs li b.open { font: 700 13px/1.6 var(--font); color: var(--muted); }
   .knobs .kn { font-size: 12px; font-weight: 700; color: var(--muted); max-width: 100%; overflow-wrap: anywhere; }
   .knobs .hint { font-size: 11px; color: var(--muted); }
   .knobs li.muted b { color: var(--muted); }

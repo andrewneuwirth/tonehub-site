@@ -43,7 +43,8 @@
   const card = $derived.by<AmpCard>(() => {
     const k = knobs ?? NOON;
     const amp = ampSlug ? amps?.get(ampSlug) : null;
-    return amp ? ampCard(amp, k) : toneHubCard(k);
+    // Which built-in amp follows the matched gain (ToneHubAmp.closest), so it is named only once there is a match.
+    return amp ? ampCard(amp, k) : knobs ? toneHubCard(k) : { ...toneHubCard(k), title: 'ToneHub amp', subtitle: null };
   });
   const setIdx = $derived(card.knobs.map((k, i) => (k.open ? -1 : i)).filter((i) => i >= 0));
 
@@ -218,7 +219,9 @@
   const subtitle = $derived(songName ? artist : null);
   const shown = (i: number) => {
     const j = setIdx.indexOf(i);
-    return status === 'done' || !driver ? null : j < 0 ? null : { value: values[j] ?? 0, locked: driver.locked.has(j) };
+    if (status === 'done' || j < 0) return null;
+    // Before the knobs start (the clip is still being read) they rest at 0, like the app's match moment.
+    return driver ? { value: values[j] ?? 0, locked: driver.locked.has(j) } : { value: 0, locked: false };
   };
   // ToneReadout's columns and MatchedAmpCard.knobDiameter.
   const cols = $derived.by(() => { const n = card.knobs.length; return n <= 5 ? Math.max(n, 3) : n % 4 === 0 || n > 9 ? 4 : 3; });
@@ -297,14 +300,16 @@
                 locked={!live || live.locked} />
             {/each}
           </div>
-          {#if status === 'working'}
-            <div class="dots" role="img" aria-label={`Knobs set: ${locked} of ${setIdx.length}`}>
-              {#each setIdx as _, j}<span class:on={j < locked}></span>{/each}
-            </div>
-          {/if}
           {#if card.fitHint && status === 'done'}<p class="fit">{card.fitHint}</p>{/if}
-          {#if justDone}<p class="ready" aria-live="polite"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Ready</p>{/if}
-          <p class="foot">{status === 'done' ? 'Matched from the clip' : ''}</p>
+          <div class="foot">
+            {#if status === 'working'}
+              <span class="dots" role="img" aria-label={`Knobs set: ${locked} of ${setIdx.length}`}>{#each setIdx as _, j}<span class:on={j < locked}></span>{/each}</span>
+            {:else if justDone}
+              <span class="ready" aria-live="polite"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Ready</span>
+            {:else}
+              <span>Matched from the clip</span>
+            {/if}
+          </div>
         </section>
       </div>
 
@@ -361,7 +366,7 @@
   .live { display: flex; align-items: center; gap: 10px; margin: 0; font-weight: 700; }
   .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--primary); animation: pulse 1s ease-in-out infinite; }
   @keyframes pulse { 50% { opacity: .3; transform: scale(.7); } }
-  .hear { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--surface2); color: var(--text); cursor: pointer; }
+  .hear { flex: none; display: flex; align-items: center; justify-content: center; padding: 0; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--surface2); color: var(--text); cursor: pointer; }
   .hear:hover { background: var(--tint); color: var(--primary); }
 
   .card { padding: 22px 22px 18px; display: grid; gap: 16px; }
@@ -370,12 +375,12 @@
   .chip { justify-self: start; background: var(--surface2); border: 0; color: var(--text2); }
   .knobs { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 18px; max-width: 560px; width: 100%; justify-self: center; }
   .knobs > :global(*) { flex: 0 0 calc(100% / var(--cols)); }
-  .dots { display: flex; justify-content: center; gap: 8px; }
+  .dots { display: flex; justify-content: center; gap: 8px; width: 100%; }
   .dots span { width: 8px; height: 8px; border-radius: 50%; background: var(--surface2); box-shadow: inset 0 0 0 1px var(--divider); transition: background .2s; }
   .dots span.on { background: var(--text); box-shadow: none; }
   .fit { margin: 0; justify-self: start; font-size: 13px; font-weight: 700; color: var(--text2); background: var(--surface2); padding: 4px 10px; border-radius: 999px; }
-  .foot { margin: 0; font-size: 13px; color: var(--text3); min-height: 20px; border-top: 1px solid var(--divider); padding-top: 12px; }
-  .ready { margin: 0; display: flex; justify-content: center; align-items: center; gap: 6px; font: 800 18px var(--font-round); color: var(--text); }
+  .foot { display: flex; align-items: center; min-height: 33px; font-size: 13px; color: var(--text3); border-top: 1px solid var(--divider); padding-top: 12px; }
+  .ready { display: flex; width: 100%; justify-content: center; align-items: center; gap: 6px; font: 800 15px var(--font-round); color: var(--text); }
 
   .rig { padding: 18px; display: grid; gap: 10px; }
   .rig h3 { margin: 0; font-size: 17px; }
