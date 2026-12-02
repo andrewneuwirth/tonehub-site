@@ -181,30 +181,41 @@ const links = [
     const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; };
     const items = () => [...list.querySelectorAll<HTMLAnchorElement>('a')];
     const mark = (i: number) => { const it = items(); active = (i + it.length) % it.length; it.forEach((a, n) => a.setAttribute('aria-selected', String(n === active))); };
+    type Row = { href: string; title: string; meta: string; img?: string | null; round?: boolean };
+    type Group = { label: string; items: Row[] };
+    const row = (x: Row) => {
+      const ini = esc(x.title.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase());
+      const ph = `<span class="hs-ph${x.round ? ' hs-round' : ''}">${x.round ? ini : ''}</span>`;
+      // A cover not mirrored yet (404) quietly becomes the placeholder.
+      const pic = x.img ? `<img class="${x.round ? 'hs-round' : ''}" src="${esc(x.img)}" alt="" width="40" height="40" loading="lazy" onerror="this.outerHTML='${ph.replace(/'/g, '&#39;').replace(/"/g, '&quot;')}'" />` : ph;
+      return `<li><a role="option" href="${esc(x.href)}">${pic}<span class="hs-t"><b>${esc(x.title)}</b><span>${esc(x.meta)}</span></span></a></li>`;
+    };
+    const get = (v: string, part: string) => fetch(`/api/search?part=${part}&q=${encodeURIComponent(v)}`)
+      .then(async (r) => (r.ok ? ((await r.json()).groups as Group[]) : null)).catch(() => null);
+    // Our catalog answers in ~0.3 s, Apple songs in ~2 s cold: draw each as it lands, catalog groups first.
     const run = async () => {
       const v = input.value.trim();
       if (v.length < 2) return close();
       const mine = ++seq;
-      try {
-        const res = await fetch(`/api/search?q=${encodeURIComponent(v)}`);
-        const d = await res.json();
+      let cat: Group[] | null | undefined, apple: Group[] | null | undefined;
+      const draw = () => {
         if (mine !== seq) return;
-        if (!res.ok) { list.innerHTML = '<li class="hs-msg">Search isn’t available right now.</li>'; }
-        else {
-          type Row = { href: string; title: string; meta: string; img?: string | null; round?: boolean };
-          const all = (d.groups ?? []).flatMap((g: { label: string; items: Row[] }) => [
-            `<li class="hs-g" role="presentation">${esc(g.label)}</li>`,
-            ...g.items.map((x) => {
-              const ini = esc(x.title.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase());
-              const ph = `<span class="hs-ph${x.round ? ' hs-round' : ''}">${x.round ? ini : ''}</span>`;
-              // A cover not mirrored yet (404) quietly becomes the placeholder.
-              const pic = x.img ? `<img class="${x.round ? 'hs-round' : ''}" src="${esc(x.img)}" alt="" width="40" height="40" loading="lazy" onerror="this.outerHTML='${ph.replace(/'/g, '&#39;').replace(/"/g, '&quot;')}'" />` : ph;
-              return `<li><a role="option" href="${esc(x.href)}">${pic}<span class="hs-t"><b>${esc(x.title)}</b><span>${esc(x.meta)}</span></span></a></li>`;
-            })]);
-          list.innerHTML = all.length ? all.join('') + `<li class="hs-all"><a role="option" href="/search?q=${encodeURIComponent(v)}">All results for “${esc(v)}”</a></li>` : '<li class="hs-msg">No songs found.</li>';
+        const groups = [...(cat ?? []).filter((g) => g.label !== 'Lists'), ...(apple ?? []), ...(cat ?? []).filter((g) => g.label === 'Lists')];
+        const pending = apple === undefined || cat === undefined;
+        if (!groups.length && pending) {
+          // Our catalog found nothing: say Apple is still being searched instead of showing a blank box.
+          if (cat !== undefined) { list.innerHTML = '<li class="hs-msg hs-more"><span class="hs-dot"></span>Finding songs on Apple Music</li>'; list.hidden = false; input.setAttribute('aria-expanded', 'true'); }
+          return;
         }
+        const all = groups.flatMap((g) => [`<li class="hs-g" role="presentation">${esc(g.label)}</li>`, ...g.items.map(row)]);
+        list.innerHTML = all.length
+          ? all.join('') + (pending ? '<li class="hs-msg hs-more"><span class="hs-dot"></span>Finding songs on Apple Music</li>' : '')
+            + `<li class="hs-all"><a role="option" href="/search?q=${encodeURIComponent(v)}">All results for “${esc(v)}”</a></li>`
+          : cat === null && apple === null ? '<li class="hs-msg">Search isn’t available right now.</li>' : '<li class="hs-msg">No songs found.</li>';
         list.hidden = false; input.setAttribute('aria-expanded', 'true'); active = -1;
-      } catch { if (mine === seq) { list.innerHTML = '<li class="hs-msg">Search isn’t available right now.</li>'; list.hidden = false; } }
+      };
+      get(v, 'catalog').then((g) => { cat = g; draw(); });
+      get(v, 'apple').then((g) => { apple = g; draw(); });
     };
     input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(run, 140); });
     if (document.activeElement === input && input.value.trim().length >= 2) run();
@@ -262,23 +273,38 @@ const links = [
 
   // Live filters (Artists, Songs › Browse): a form marked data-live updates its page's [data-live-region] parts in
   // place: typing waits 220 ms, a dropdown applies at once. The URL follows (replaceState), so views stay shareable.
+  // Shared by filters and pagers: fetch the page, swap its [data-live-region] parts. Pages are cached per URL, so
+  // hovering Next starts the fetch and the click lands instantly.
+  const pages = new Map<string, Promise<string>>();
+  const load = (url: string) => {
+    let p = pages.get(url);
+    if (!p) { p = fetch(url, { headers: { 'X-Live': '1' } }).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.text(); }); pages.set(url, p); p.catch(() => pages.delete(url)); }
+    return p;
+  };
+  let liveSeq = 0;
+  const swap = async (url: string, how: 'replace' | 'push' | 'none') => {
+    const mine = ++liveSeq;
+    document.body.classList.add('live-loading');
+    try {
+      const html = await load(url);
+      if (mine !== liveSeq) return;
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      document.querySelectorAll<HTMLElement>('[data-live-region]').forEach((el) => {
+        const next = doc.querySelector(`[data-live-region="${el.dataset.liveRegion}"]`);
+        if (next) el.replaceWith(next); else el.innerHTML = '';
+      });
+      if (how === 'push') history.pushState({ live: 1 }, '', url); else if (how === 'replace') history.replaceState({ live: 1 }, '', url);
+    } catch { if (mine === liveSeq) location.href = url; } // fall back to a normal load
+    finally { if (mine === liveSeq) document.body.classList.remove('live-loading'); }
+  };
+
+  // Live filters (Artists, Songs › Browse, Amps): a form marked data-live updates its page's [data-live-region] parts
+  // in place: typing waits 220 ms, a dropdown applies at once. The URL follows (replaceState), so views stay shareable.
   document.querySelectorAll<HTMLFormElement>('form[data-live]').forEach((form) => {
-    let timer = 0, seq = 0;
-    const run = async () => {
+    let timer = 0;
+    const run = () => {
       const params = new URLSearchParams([...new FormData(form)].filter(([, v]) => String(v).trim() !== '') as [string, string][]);
-      const url = `${form.action.replace(location.origin, '')}${params.size ? `?${params}` : ''}`;
-      const mine = ++seq;
-      document.body.classList.add('live-loading');
-      try {
-        const html = await (await fetch(url, { headers: { 'X-Live': '1' } })).text();
-        if (mine !== seq) return;
-        const doc = new DOMParser().parseFromString(html, 'text/html');
-        document.querySelectorAll<HTMLElement>('[data-live-region]').forEach((el) => {
-          const next = doc.querySelector(`[data-live-region="${el.dataset.liveRegion}"]`);
-          if (next) el.replaceWith(next); else el.innerHTML = '';
-        });
-        history.replaceState(null, '', url);
-      } finally { if (mine === seq) document.body.classList.remove('live-loading'); }
+      swap(`${form.action.replace(location.origin, '')}${params.size ? `?${params}` : ''}`, 'replace');
     };
     form.addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(timer); run(); });
     form.addEventListener('input', (e) => {
@@ -286,6 +312,24 @@ const links = [
       clearTimeout(timer); timer = window.setTimeout(run, 220);
     });
   });
+
+  // Pagers inside a live region: Next/Previous/page numbers swap the grid in place (pushState, so Back works), and
+  // scroll back to the top of the list. Hover or touch starts loading the page early.
+  if (document.querySelector('[data-live-region="pager"]')) {
+    const pagerLink = (t: EventTarget | null) => (t as HTMLElement | null)?.closest?.<HTMLAnchorElement>('[data-live-region="pager"] a[href]') ?? null;
+    const warm = (e: Event) => { const a = pagerLink(e.target); if (a) load(a.pathname + a.search); };
+    document.addEventListener('pointerover', warm, { passive: true });
+    document.addEventListener('touchstart', warm, { passive: true });
+    document.addEventListener('click', async (e) => {
+      const a = pagerLink(e.target);
+      if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      await swap(a.pathname + a.search, 'push');
+      const top = document.querySelector<HTMLElement>('[data-live-region="grid"]') ?? document.querySelector('main');
+      if (top && top.getBoundingClientRect().top < 0) top.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+    addEventListener('popstate', () => swap(location.pathname + location.search, 'none'));
+  }
 
   // Phone menu: a drawer from the right.
   const menu = document.querySelector<HTMLDialogElement>('#drawer');

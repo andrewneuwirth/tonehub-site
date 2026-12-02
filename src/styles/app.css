@@ -43,7 +43,7 @@ h1, h2, h3 { font-family: var(--font-round); font-weight: 800; letter-spacing: -
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: -9999px; top: 8px; background: var(--surface); padding: 10px 14px; border-radius: 10px; z-index: 100; }
 .skip:focus { left: 8px; }
-[id] { scroll-margin-top: 80px; }
+[id], [data-live-region="grid"] { scroll-margin-top: 80px; }
 
 /* ---------- buttons, chips ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 46px; padding: 0 20px; border-radius: 999px;
@@ -96,6 +96,10 @@ main.pad { padding-top: 64px; }
 .hs-list .hs-g:not(:first-child) { border-top: 1px solid var(--divider); margin-top: 4px; }
 .hs-list .hs-all a { justify-content: center; color: var(--primary); font-size: 13px; font-weight: 700; border-top: 1px solid var(--divider); border-radius: 0; margin-top: 4px; }
 .hs-list .hs-msg { padding: 12px; font-size: 13px; color: var(--muted); }
+.hs-list .hs-more { display: flex; align-items: center; gap: 8px; }
+.hs-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); animation: hs-pulse 1s ease-in-out infinite alternate; }
+@keyframes hs-pulse { from { opacity: .3; transform: scale(.8); } }
+@media (prefers-reduced-motion: reduce) { .hs-dot { animation: none; } }
 /* Navigation progress bar. */
 .navbar-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 1000; background: var(--primary); opacity: 0; pointer-events: none; }
 .navbar-progress.on { opacity: 1; animation: nav-progress 8s cubic-bezier(.1,.7,.2,1) forwards; }

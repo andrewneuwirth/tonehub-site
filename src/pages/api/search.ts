@@ -1,4 +1,6 @@
-/** Search-as-you-type for the header box (Base.astro): picked lists, then Apple Music songs. Grouped like Leitwave's. */
+/** Search-as-you-type for the header box (Base.astro), grouped like Leitwave's. `part=catalog` (artists, albums,
+ * lists: our DB, fast) and `part=apple` (songs: Apple Music, ~2 s cold) let the box show our results without waiting
+ * on Apple; no `part` returns both. */
 import type { APIRoute } from 'astro';
 import { art, searchSongs, songPath } from '@/lib/apple';
 import { LISTS } from '@/lib/lists';
@@ -13,13 +15,15 @@ export const GET: APIRoute = async ({ url }) => {
   const q = (url.searchParams.get('q') ?? '').trim().slice(0, 80);
   if (q.length < 2) return json({ groups: [] });
   const ql = q.toLowerCase();
-  const lists = LISTS.filter((l) => l.title.toLowerCase().includes(ql)).slice(0, 3)
+  const part = url.searchParams.get('part');
+  const wantCat = part !== 'apple', wantApple = part !== 'catalog';
+  const lists = !wantCat ? [] : LISTS.filter((l) => l.title.toLowerCase().includes(ql)).slice(0, 3)
     .map((l) => ({ href: `/songs/${l.slug}`, title: l.title, meta: `List · ${l.songs.length} songs`, img: null }));
   try {
     // Our catalog first (artists, albums), then Apple Music songs; either failing leaves the other.
     const [cat, apple] = await Promise.all([
-      searchCatalog(q, 4).catch((e: Error) => { console.error('catalog search failed:', e.message); return null; }),
-      searchSongs(q, 6).catch((e: Error) => { console.error('apple search failed:', e.message); return []; }),
+      !wantCat ? null : searchCatalog(q, 4).catch((e: Error) => { console.error('catalog search failed:', e.message); return null; }),
+      !wantApple ? [] : searchSongs(q, 6).catch((e: Error) => { console.error('apple search failed:', e.message); return []; }),
     ]);
     const artists = (cat?.artists ?? []).map((a) => ({ href: artistPath(a), title: a.name, meta: `Artist · ${a.album_count} releases`, img: photoOf(a.mbid)?.src ?? null, round: true }));
     const albums = (cat?.releases ?? []).map((r) => ({ href: releasePath(r), title: r.title, meta: `${r.type} · ${r.artist}${r.year ? ` · ${r.year}` : ''}`, img: `https://img.tonehub.app/covers/${r.mbid}-250.jpg` }));
