@@ -9,8 +9,8 @@ export interface PartSettings {
   reverb: number; delay: number; delayMs: number | null; chorus: number; wah: number;
 }
 
-/** Tab order on the song page. */
-export const PART_ORDER = ['Riff', 'Clean', 'Chorus', 'Solo', 'Outro solo'];
+/** Tab order on the song page: the solo first, so it opens selected (what most visitors come for). */
+export const PART_ORDER = ['Solo', 'Outro solo', 'Riff', 'Clean', 'Chorus'];
 const rank = (p: string) => { const i = PART_ORDER.indexOf(p); return i < 0 ? PART_ORDER.length : i; };
 
 /** The song page's tabs: one per part, in PART_ORDER; the first is selected. */

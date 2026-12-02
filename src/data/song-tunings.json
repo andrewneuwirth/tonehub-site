@@ -1,352 +1,2495 @@
 {
+ "40458497": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/no-more-mr-nice-guy-guitar-lesson-alice-cooper/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "No More Mr. Nice Guy",
+  "artist": "Alice Cooper"
+ },
+ "40458562": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/schools-out-guitar-lesson-alice-cooper/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "School's Out",
+  "artist": "Alice Cooper"
+ },
+ "64806959": {
+  "name": "Open E",
+  "notes": "E B E G# B E",
+  "url": "https://www.guitarworld.com/lessons/chris-rea-soulful-slide-playing",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The Road to Hell (Part 2)",
+  "artist": "Chris Rea"
+ },
+ "89342575": {
+  "name": "Open G",
+  "notes": "D G D G B D",
+  "url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet_(Dire_Straits_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Romeo and Juliet",
+  "artist": "Dire Straits"
+ },
+ "135132647": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://www.musicradar.com/news/5-songs-guitarists-need-to-hear-by-neil-young",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Hey Hey, My My (Into the Black)",
+  "artist": "Neil Young"
+ },
+ "135132767": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Harvest_Moon_(Neil_Young_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Harvest Moon",
+  "artist": "Neil Young"
+ },
+ "157294440": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitarlessons365.com/feed-my-frankenstein-guitar-lesson-alice-cooper/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Feed My Frankenstein",
+  "artist": "Alice Cooper"
+ },
+ "157316531": {
+  "name": "Drop C#",
+  "notes": "C# G# C# F# A# D#",
+  "url": "https://www.musicradar.com/how-to/alice-in-chains-dirt-guitar-lesson-jerry-cantrell",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Them Bones",
+  "artist": "Alice In Chains"
+ },
+ "157316706": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://www.musicradar.com/how-to/alice-in-chains-dirt-guitar-lesson-jerry-cantrell",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Down In a Hole",
+  "artist": "Alice In Chains"
+ },
+ "157317003": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://www.musicradar.com/how-to/alice-in-chains-dirt-guitar-lesson-jerry-cantrell",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Rooster",
+  "artist": "Alice In Chains"
+ },
+ "157317093": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/angry-chair-guitar-lesson-alice-in-chains/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Angry Chair",
+  "artist": "Alice In Chains"
+ },
+ "157317248": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/would-guitar-lesson-alice-in-chains/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Would?",
+  "artist": "Alice In Chains"
+ },
+ "169004538": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitar--online--lessons.blogspot.com/2025/06/whos-crying-now-guitar-solo-lesson.html",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Who's Crying Now",
+  "artist": "Journey"
+ },
+ "184335560": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/waiting-on-the-world-to-change-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Waiting On the World to Change",
+  "artist": "John Mayer"
+ },
  "184335660": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/gravity-guitar-lesson-john-mayer/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Gravity",
+  "artist": "John Mayer"
  },
  "184335793": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/slow-dancing-in-a-burning-room-guitar-lesson-john-mayer/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Slow Dancing in a Burning Room",
+  "artist": "John Mayer"
+ },
+ "190178976": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/i-hate-myself-for-loving-you-guitar-lesson-joan-jett-the-blackhearts/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "I Hate Myself for Loving You",
+  "artist": "Joan Jett & The Blackhearts"
+ },
+ "190655992": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://line6.com/tone-templates-diagrams/kerry-livgren--rich-williams--carry-on-wayward-son.html",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Carry On Wayward Son",
+  "artist": "Kansas"
+ },
+ "191451241": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Wake_Up_(Rage_Against_the_Machine_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Wake Up",
+  "artist": "Rage Against the Machine"
+ },
+ "192816689": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Testify_(Rage_Against_the_Machine_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Testify",
+  "artist": "Rage Against the Machine"
  },
  "193063252": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/stevie-ray-vaughan-pride-and-joy-video-guitar-lessons/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Pride and Joy",
+  "artist": "Stevie Ray Vaughan & Double Trouble"
  },
  "193063274": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/lenny-guitar-lesson-stevie-ray-vaughan/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Lenny",
+  "artist": "Stevie Ray Vaughan & Double Trouble"
+ },
+ "193063613": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://www.jonmaclennan.com/blog/cold-shot-guitar-lesson",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Cold Shot",
+  "artist": "Stevie Ray Vaughan & Double Trouble"
  },
  "193730684": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/kansas-dust-in-the-wind-video-guitar-lessons/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Dust In the Wind",
+  "artist": "Kansas"
+ },
+ "205572093": {
+  "name": "Other",
+  "notes": "E B D G A D",
+  "url": "https://en.wikipedia.org/wiki/Guinnevere",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Guinnevere",
+  "artist": "David Crosby"
  },
  "207178166": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/painkiller-guitar-lesson-judas-priest/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Painkiller",
+  "artist": "Judas Priest"
+ },
+ "207915850": {
+  "name": "Other",
+  "notes": "E B D G A D",
+  "url": "https://totallyguitars.com/blog/tag/nash-and-young/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Deja Vu",
+  "artist": "David Crosby"
+ },
+ "209695192": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://www.musicradar.com/news/zakk-wylde-ozzy-osbourne-no-more-tears-interview",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Mama, I'm Coming Home",
+  "artist": "Ozzy Osbourne"
+ },
+ "214473109": {
+  "name": "Other",
+  "notes": "D A D F A E",
+  "url": "https://ragajunglism.org/tunings/menu/ghost-reveries/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Ghost of Perdition",
+  "artist": "Opeth"
+ },
+ "214473126": {
+  "name": "Other",
+  "notes": "D A D F A E",
+  "url": "https://ragajunglism.org/tunings/menu/ghost-reveries/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The Baying of the Hounds",
+  "artist": "Opeth"
+ },
+ "214475478": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.bonedo.de/artikel/die-besten-gitarrenriffs-in-noten-und-tabs-nickelback-how-you-remind-me/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "How You Remind Me",
+  "artist": "Nickelback"
+ },
+ "217292353": {
+  "name": "Open G",
+  "notes": "D G D G B D",
+  "url": "https://www.guitarworld.com/lessons/deep-unlocking-guitar-mysteries-delta-blues-great-robert-johnson",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Walkin' Blues",
+  "artist": "Robert Johnson"
+ },
+ "217292849": {
+  "name": "Open G",
+  "notes": "D G D G B D",
+  "url": "https://www.guitarworld.com/lessons/deep-unlocking-guitar-mysteries-delta-blues-great-robert-johnson",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Cross Road Blues",
+  "artist": "Robert Johnson"
+ },
+ "217293036": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.guitarworld.com/lessons/deep-unlocking-guitar-mysteries-delta-blues-great-robert-johnson",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Kind Hearted Woman Blues",
+  "artist": "Robert Johnson"
  },
  "217556132": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/gear/the-secrets-behind-the-guitar-tone-on-blue-oyster-cults-dont-fear-the-reaper",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "(Don't Fear) The Reaper",
+  "artist": "Blue Öyster Cult"
+ },
+ "251180437": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://americansongwriter.com/4-cool-jefferson-airplane-songs-written-by-or-showcasing-jorma-kaukonen-in-honor-of-his-85th-birthday/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Embryonic Journey",
+  "artist": "Jefferson Airplane"
+ },
+ "266221984": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.musicianwave.com/easy-songs-in-drop-d-tuning/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Never Too Late",
+  "artist": "Three Days Grace"
+ },
+ "268435292": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/nutshell-guitar-lesson-unplugged-alice-in-chains/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Nutshell",
+  "artist": "Alice In Chains"
+ },
+ "268435310": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/no-excuses-guitar-lesson-alice-in-chains-unplugged/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "No Excuses",
+  "artist": "Alice In Chains"
+ },
+ "269975544": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.musicianwave.com/easy-songs-in-drop-d-tuning/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "I Hate Everything About You",
+  "artist": "Three Days Grace"
  },
  "273714640": {
   "name": "Drop C",
   "notes": "C G C F A D",
   "url": "https://guitarlessons365.com/chop-suey-guitar-lesson-system-of-a-down/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Chop Suey!",
+  "artist": "System Of A Down"
  },
  "273714713": {
   "name": "Drop C",
   "notes": "C G C F A D",
   "url": "https://guitarlessons365.com/toxicity-guitar-lesson-system-of-a-down/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Toxicity",
+  "artist": "System Of A Down"
+ },
+ "283699777": {
+  "name": "Other",
+  "notes": "C A D G B E",
+  "url": "https://ragajunglism.org/tunings/menu/drop-c/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Neon",
+  "artist": "John Mayer"
+ },
+ "287374525": {
+  "name": "Other",
+  "notes": "A# F A# D# G C",
+  "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Gelotte",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Take This Life",
+  "artist": "In Flames"
+ },
+ "293102967": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/give-me-one-reason-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Give Me One Reason",
+  "artist": "Tracy Chapman"
+ },
+ "298099932": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitar.com/guides/essential-guide/black-sabbath-10-greatest-guitar-moments-ranked/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Heaven and Hell",
+  "artist": "Black Sabbath"
+ },
+ "317961372": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitargearfinder.com/lessons/top-muse-riffs/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Hysteria",
+  "artist": "Muse"
+ },
+ "321974250": {
+  "name": "Other",
+  "notes": "E E E E B E",
+  "url": "https://www.guitarworld.com/lessons/deft-fingerpicking-odd-tuning-riffage-stephen-stills",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Carry On",
+  "artist": "Crosby, Stills, Nash & Young"
+ },
+ "321974264": {
+  "name": "Other",
+  "notes": "E E E E B E",
+  "url": "https://www.guitarworld.com/lessons/deft-fingerpicking-odd-tuning-riffage-stephen-stills",
+  "capo": null,
+  "capoUrl": null,
+  "title": "4 + 20",
+  "artist": "Crosby, Stills, Nash & Young"
+ },
+ "322842581": {
+  "name": "Other",
+  "notes": "D A D G B D",
+  "url": "https://totallyguitars.com/lessons/480-find-the-cost-of-freedom-guitar-lesson",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Find the Cost of Freedom",
+  "artist": "Crosby, Stills, Nash & Young"
  },
  "329935736": {
   "name": "Other",
   "notes": "B D D D D D",
   "url": "https://guitarlessons365.com/iris-guitar-lesson-goo-goo-dolls/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Iris",
+  "artist": "The Goo Goo Dolls"
  },
  "344799976": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/intermediate-guitar-lesson-jimi-hendrix-style-chords-and-little-wing-pt-2/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Little Wing",
+  "artist": "The Jimi Hendrix Experience"
+ },
+ "357653347": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://en.wikipedia.org/wiki/Open_tuning",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Voodoo Child (Slight Return)",
+  "artist": "The Jimi Hendrix Experience"
+ },
+ "362133453": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Monkey_Wrench_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Monkey Wrench",
+  "artist": "Foo Fighters"
  },
  "362133505": {
   "name": "Drop D",
   "notes": "D A D G B E",
   "url": "https://guitarlessons365.com/everlong-guitar-lesson-foo-fighters/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Everlong",
+  "artist": "Foo Fighters"
+ },
+ "380907765": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/take-on-me-guitar-lesson-a-ha/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Take On Me",
+  "artist": "a-ha"
+ },
+ "388255993": {
+  "name": "Open D",
+  "notes": "D A D F# A D",
+  "url": "https://en.wikipedia.org/wiki/Mellow_Yellow_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Mellow Yellow",
+  "artist": "Donovan"
  },
  "390538384": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/bulls-on-parade-guitar-lesson-rage-against-the-machine/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Bulls On Parade",
+  "artist": "Rage Against the Machine"
+ },
+ "400864985": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/pearl-jam-jeremy-guitar-lesson/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Jeremy (Radio Edit)",
+  "artist": "Pearl Jam"
  },
  "425465318": {
   "name": "Drop D",
   "notes": "D A D G B E",
   "url": "https://guitarlessons365.com/even-flow-guitar-lesson-pearl-jam/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Even Flow",
+  "artist": "Pearl Jam"
+ },
+ "425465351": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/pearl-jam-black-guitar-lesson/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Black",
+  "artist": "Pearl Jam"
+ },
+ "426656373": {
+  "name": "Other",
+  "notes": "G G D G B D",
+  "url": "https://guitarlessons365.com/daughter-guitar-lesson-pearl-jam/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Daughter (Remastered)",
+  "artist": "Pearl Jam"
+ },
+ "457099798": {
+  "name": "Drop B",
+  "notes": "B F# B E G# C#",
+  "url": "https://www.musicradar.com/tuition/guitars/how-to-play-machine-head-locust-main-riff-537326",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Locust",
+  "artist": "Machine Head"
+ },
+ "474491581": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/no-one-like-you-guitar-lesson-scorpions/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "No One Like You (Re-Recorded)",
+  "artist": "Scorpions"
+ },
+ "491211917": {
+  "name": "Drop C#",
+  "notes": "C# G# C# F# A# D#",
+  "url": "https://bajaao.com/blogs/blog/350",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Ghost Walking",
+  "artist": "Lamb of God"
+ },
+ "509536631": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.andyguitar.co.uk/lessons/jason-mraz-i-wont-give-up",
+  "capo": 2,
+  "capoUrl": "https://www.andyguitar.co.uk/lessons/jason-mraz-i-wont-give-up",
+  "title": "I Won't Give Up",
+  "artist": "Jason Mraz"
+ },
+ "520504456": {
+  "name": "Other",
+  "notes": "G A B D E G",
+  "url": "https://en.wikipedia.org/wiki/Teen_Age_Riot",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Teen Age Riot (2012 Remastered Version)",
+  "artist": "Sonic Youth"
+ },
+ "520504466": {
+  "name": "Other",
+  "notes": "A C C G G# C",
+  "url": "https://www.guitarworld.com/artists/guitarists/how-and-why-thurston-moore-started-using-alternative-tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Silver Rocket (2012 Remastered Version)",
+  "artist": "Sonic Youth"
+ },
+ "541488105": {
+  "name": "Open D",
+  "notes": "D A D F# A D",
+  "url": "https://en.wikipedia.org/wiki/Both_Sides%2C_Now_(song)",
+  "capo": 4,
+  "capoUrl": "https://en.wikipedia.org/wiki/Both_Sides%2C_Now_(song)",
+  "title": "Both Sides Now",
+  "artist": "Joni Mitchell"
+ },
+ "546818156": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.guitarworld.com/lessons/deep-unlocking-guitar-mysteries-delta-blues-great-robert-johnson",
+  "capo": 1,
+  "capoUrl": "https://www.guitarworld.com/lessons/deep-unlocking-guitar-mysteries-delta-blues-great-robert-johnson",
+  "title": "Love in Vain (Alternate Take)",
+  "artist": "Robert Johnson"
+ },
+ "567302386": {
+  "name": "Other",
+  "notes": "F# B E A D G B E",
+  "url": "https://www.premierguitar.com/artists/deftones-a-little-darkness",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Rosemary",
+  "artist": "Deftones"
  },
  "578028952": {
   "name": "Drop D",
   "notes": "D A D G B E",
   "url": "https://guitarlessons365.com/killing-in-the-name-guitar-lesson-rage-against-the-machine/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Killing In The Name",
+  "artist": "Rage Against the Machine"
+ },
+ "579146168": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Seek_%26_Destroy",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Seek & Destroy",
+  "artist": "Metallica"
+ },
+ "580707918": {
+  "name": "Other",
+  "notes": "D G C G C D",
+  "url": "https://en.wikipedia.org/wiki/The_Rain_Song",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The Rain Song",
+  "artist": "Led Zeppelin"
+ },
+ "580708059": {
+  "name": "Other",
+  "notes": "D A D G A D",
+  "url": "https://en.wikipedia.org/wiki/Kashmir_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Kashmir",
+  "artist": "Led Zeppelin"
  },
  "580708178": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/led-zeppelin-rock-and-roll-video-guitar-lessons/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Rock and Roll",
+  "artist": "Led Zeppelin"
+ },
+ "580708184": {
+  "name": "Other",
+  "notes": "C F C F A C (Open F)",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "When the Levee Breaks",
+  "artist": "Led Zeppelin"
+ },
+ "634139966": {
+  "name": "Open G",
+  "notes": "D G D G B D",
+  "url": "https://www.guitarworld.com/lessons/deep-unlocking-guitar-mysteries-delta-blues-great-robert-johnson",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Come On In My Kitchen",
+  "artist": "Robert Johnson"
+ },
+ "635765929": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/already-gone-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Already Gone",
+  "artist": "Eagles"
  },
  "635770202": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/hotel-california-guitar-lesson-video-eagles/",
   "capo": 7,
-  "capoUrl": "https://guitarlessons365.com/hotel-california-guitar-lesson-video-eagles/"
+  "capoUrl": "https://guitarlessons365.com/hotel-california-guitar-lesson-video-eagles/",
+  "title": "Hotel California",
+  "artist": "Eagles"
+ },
+ "635791802": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/take-it-easy-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Take It Easy",
+  "artist": "Eagles"
+ },
+ "635829448": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/lyin-eyes-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Lyin' Eyes",
+  "artist": "Eagles"
+ },
+ "635830022": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/one-of-these-nights-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "One of These Nights",
+  "artist": "Eagles"
+ },
+ "651871680": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Never_Going_Back_Again",
+  "capo": 4,
+  "capoUrl": "https://en.wikipedia.org/wiki/Never_Going_Back_Again",
+  "title": "Never Going Back Again",
+  "artist": "Fleetwood Mac"
+ },
+ "651880159": {
+  "name": "Other",
+  "notes": "D A D G B D",
+  "url": "https://www.musicradar.com/how-to/learn-4-lindsey-buckingham-chords-from-classic-fleetwood-mac-songs",
+  "capo": 2,
+  "capoUrl": "https://www.musicradar.com/how-to/learn-4-lindsey-buckingham-chords-from-classic-fleetwood-mac-songs",
+  "title": "The Chain",
+  "artist": "Fleetwood Mac"
+ },
+ "668424101": {
+  "name": "Drop C",
+  "notes": "C G C F A D",
+  "url": "https://en.wikipedia.org/wiki/Drop_C_tuning",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Monster",
+  "artist": "Skillet"
  },
  "712732583": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/today-guitar-lesson-the-smashing-pumpkins/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Today",
+  "artist": "The Smashing Pumpkins"
+ },
+ "714628401": {
+  "name": "Other",
+  "notes": "Db Ab Db Ab Db Db",
+  "url": "https://www.musicradar.com/artists/its-just-the-most-emotive-piece-of-music-alter-bridges-mark-tremonti-on-the-greatest-guitar-solo-of-all-time-and-how-alternate-tunings-are-the-key-to-unlocking-his-lead-playing",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Ghost of Days Gone By",
+  "artist": "Alter Bridge"
  },
  "721207643": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/cherub-rock-guitar-lesson-the-smashing-pumpkins/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Cherub Rock",
+  "artist": "The Smashing Pumpkins"
  },
  "723403307": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/artists/the-secrets-behind-gary-moores-tone-on-still-got-the-blues",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Still Got the Blues",
+  "artist": "Gary Moore"
+ },
+ "723943371": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/a-tout-le-monde-guitar-lesson-megadeth/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "À Tout le Monde",
+  "artist": "Megadeth"
  },
  "725812418": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/symphony-of-destruction-guitar-lesson-megadeth/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Symphony of Destruction",
+  "artist": "Megadeth"
+ },
+ "725812461": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/sweating-bullets-guitar-lesson-megadeth/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sweating Bullets",
+  "artist": "Megadeth"
+ },
+ "785232525": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.guitarplayer.com/lessons/tony-iommi-heavy-metal-guitar",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Electric Funeral",
+  "artist": "Black Sabbath"
+ },
+ "785239189": {
+  "name": "Other",
+  "notes": "C# F# B E G# C#",
+  "url": "https://guitarworld.com/magazine/30-greatest-classic-black-sabbath-songs",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sweet Leaf",
+  "artist": "Black Sabbath"
+ },
+ "785239204": {
+  "name": "Other",
+  "notes": "C# F# B E G# C#",
+  "url": "https://guitarworld.com/magazine/30-greatest-classic-black-sabbath-songs",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Children of the Grave",
+  "artist": "Black Sabbath"
+ },
+ "785239258": {
+  "name": "Other",
+  "notes": "C# F# B E G# C#",
+  "url": "https://guitar.com/guides/essential-guide/black-sabbath-10-greatest-guitar-moments-ranked/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Into the Void",
+  "artist": "Black Sabbath"
+ },
+ "787645012": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.guitarplayer.com/lessons/tony-iommi-heavy-metal-guitar",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Black Sabbath",
+  "artist": "Black Sabbath"
  },
  "787845531": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/artists/tonal-recall-part-1",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Iron Man",
+  "artist": "Black Sabbath"
  },
  "912323300": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/fleetwood-mac-landslide-guitar-lesson/",
   "capo": 3,
-  "capoUrl": "https://guitarlessons365.com/fleetwood-mac-landslide-guitar-lesson/"
+  "capoUrl": "https://guitarlessons365.com/fleetwood-mac-landslide-guitar-lesson/",
+  "title": "Landslide",
+  "artist": "Fleetwood Mac"
+ },
+ "926184076": {
+  "name": "Drop B",
+  "notes": "B F# B E G# C#",
+  "url": "https://www.musicianwave.com/best-songs-in-drop-b-tuning/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Before I Forget",
+  "artist": "Slipknot"
  },
  "926187884": {
   "name": "Drop B",
   "notes": "B F# B E G# C#",
   "url": "https://guitarlessons365.com/duality-guitar-lesson-slipknot/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Duality",
+  "artist": "Slipknot"
+ },
+ "976820537": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitar--online--lessons.blogspot.com/2020/04/you-really-got-me-guitar-lesson-van.html",
+  "capo": null,
+  "capoUrl": null,
+  "title": "You Really Got Me",
+  "artist": "Van Halen"
+ },
+ "976820538": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://articles.boss.info/patch-work-aint-talkin-bout-love-by-van-halen/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Ain't Talkin' 'Bout Love",
+  "artist": "Van Halen"
+ },
+ "976835407": {
+  "name": "Drop C#",
+  "notes": "C# G# C# F# A# D#",
+  "url": "https://en.wikipedia.org/wiki/Unchained_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Unchained",
+  "artist": "Van Halen"
+ },
+ "977845331": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://learn.truefire.com/5-van-halen-song-lessons",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Dance the Night Away",
+  "artist": "Van Halen"
+ },
+ "992088659": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitargearfinder.com/lessons/top-muse-riffs/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "New Born",
+  "artist": "Muse"
+ },
+ "992088663": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitargearfinder.com/lessons/top-muse-riffs/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Plug In Baby",
+  "artist": "Muse"
+ },
+ "992221996": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/starlight-guitar-lesson-muse/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Starlight",
+  "artist": "Muse"
+ },
+ "992221997": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitargearfinder.com/lessons/top-muse-riffs/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Supermassive Black Hole",
+  "artist": "Muse"
+ },
+ "992222005": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitargearfinder.com/lessons/top-muse-riffs/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Knights of Cydonia",
+  "artist": "Muse"
+ },
+ "992627741": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitargearfinder.com/lessons/top-muse-riffs/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Stockholm Syndrome",
+  "artist": "Muse"
+ },
+ "992627891": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitarlessons365.com/uprising-guitar-lesson-muse/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Uprising",
+  "artist": "Muse"
+ },
+ "1015765350": {
+  "name": "Other",
+  "notes": "D A D G B D",
+  "url": "https://en.wikipedia.org/wiki/Cortez_the_Killer",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Cortez the Killer",
+  "artist": "Neil Young & Crazy Horse"
+ },
+ "1015769590": {
+  "name": "Other",
+  "notes": "D A D G B D",
+  "url": "https://en.wikipedia.org/wiki/Cinnamon_Girl_(Neil_Young_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Cinnamon Girl",
+  "artist": "Neil Young & Crazy Horse"
  },
  "1046187586": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/hallelujah-guitar-lesson-jeff-buckley/",
   "capo": 5,
-  "capoUrl": "https://guitarlessons365.com/hallelujah-guitar-lesson-jeff-buckley/"
+  "capoUrl": "https://guitarlessons365.com/hallelujah-guitar-lesson-jeff-buckley/",
+  "title": "Hallelujah",
+  "artist": "Jeff Buckley"
+ },
+ "1048475974": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/holy-diver-guitar-lesson-dio/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Holy Diver",
+  "artist": "Dio"
+ },
+ "1048476460": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/rainbow-in-the-dark-guitar-lesson-dio/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Rainbow In the Dark",
+  "artist": "Dio"
+ },
+ "1052966684": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.musicradar.com/tuition/guitars/how-to-play-the-black-keys-lonely-boy-intro-riff-531412",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Lonely Boy",
+  "artist": "The Black Keys"
+ },
+ "1065975105": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://en.wikipedia.org/wiki/Dogs_(Pink_Floyd_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Dogs",
+  "artist": "Pink Floyd"
+ },
+ "1065976163": {
+  "name": "Other",
+  "notes": "E A D G B E (Nashville-style, low E replaced by an E two octaves higher)",
+  "url": "https://en.wikipedia.org/wiki/Hey_You_(Pink_Floyd_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Hey You",
+  "artist": "Pink Floyd"
+ },
+ "1065976173": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Run_Like_Hell",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Run Like Hell",
+  "artist": "Pink Floyd"
+ },
+ "1076779225": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/in-the-air-tonight-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "In the Air Tonight",
+  "artist": "Phil Collins"
+ },
+ "1097861770": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Paranoid_Android_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Paranoid Android",
+  "artist": "Radiohead"
+ },
+ "1097861836": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Karma_Police",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Karma Police",
+  "artist": "Radiohead"
+ },
+ "1099843209": {
+  "name": "Drop C#",
+  "notes": "C# G# C# F# A# D#",
+  "url": "https://www.guitarchalk.com/my-own-summer-shove-it-amp-settings/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "My Own Summer (Shove It)",
+  "artist": "Deftones"
+ },
+ "1099846364": {
+  "name": "Other",
+  "notes": "F# B E A D G B E",
+  "url": "https://www.premierguitar.com/artists/deftones-a-little-darkness",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Diamond Eyes",
+  "artist": "Deftones"
+ },
+ "1099846497": {
+  "name": "Other",
+  "notes": "F# B E A D G B E",
+  "url": "https://www.premierguitar.com/artists/deftones-a-little-darkness",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sextape",
+  "artist": "Deftones"
  },
  "1109657724": {
   "name": "Other",
   "notes": "D A E A E E",
   "url": "https://www.guitarworld.com/features/john-rzeznik-goo-goo-dolls-tunings",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Name",
+  "artist": "The Goo Goo Dolls"
+ },
+ "1127410268": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/blitzkrieg-bop-guitar-lesson-ramones/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Blitzkrieg Bop",
+  "artist": "Ramones"
+ },
+ "1134746186": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/the-last-in-line-guitar-lesson-dio/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The Last In Line",
+  "artist": "Dio"
+ },
+ "1198293352": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.guitarplayer.com/lessons/tony-iommi-heavy-metal-guitar",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Fairies Wear Boots",
+  "artist": "Black Sabbath"
+ },
+ "1198293401": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.guitarplayer.com/lessons/tony-iommi-heavy-metal-guitar",
+  "capo": null,
+  "capoUrl": null,
+  "title": "N.I.B.",
+  "artist": "Black Sabbath"
+ },
+ "1224353031": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/john-mayer-love-on-the-weekend-guitar-lesson/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Love on the Weekend",
+  "artist": "John Mayer"
+ },
+ "1249418621": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitar.com/reviews/album/the-genius-of-funeral-by-arcade-fire/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Neighborhood #3 (Power Out)",
+  "artist": "Arcade Fire"
  },
  "1255104932": {
   "name": "Whole step down (D)",
   "notes": "D G C F A D",
   "url": "https://guitarlessons365.com/walk-guitar-lesson-w-onscreen-tab-pantera/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Walk",
+  "artist": "Pantera"
  },
  "1275819878": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/lessons/how-to-play-master-of-puppets-on-guitar",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Master of Puppets",
+  "artist": "Metallica"
+ },
+ "1329075086": {
+  "name": "Open E",
+  "notes": "E B E G# B E",
+  "url": "https://www.guitarworld.com/lessons/chris-rea-soulful-slide-playing",
+  "capo": null,
+  "capoUrl": null,
+  "title": "On the Beach",
+  "artist": "Chris Rea"
  },
  "1377826892": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://www.musicradar.com/tuition/guitars/weekend-riff-guns-n-roses-sweet-child-o-mine-intro-riff-601537",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Sweet Child O' Mine",
+  "artist": "Guns N' Roses"
+ },
+ "1422955215": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/wanted-dead-or-alive-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Wanted Dead or Alive",
+  "artist": "Bon Jovi"
+ },
+ "1423302726": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/maggie-may-guitar-lesson-rod-stewart/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Maggie May",
+  "artist": "Rod Stewart"
+ },
+ "1425259894": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://jonmaclennan.com/blog/California-dreamin-chords",
+  "capo": 4,
+  "capoUrl": "https://jonmaclennan.com/blog/California-dreamin-chords",
+  "title": "California Dreamin'",
+  "artist": "The Mamas & The Papas"
+ },
+ "1425262571": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/still-loving-you-guitar-lesson-scorpions/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Still Loving You",
+  "artist": "Scorpions"
+ },
+ "1434893738": {
+  "name": "Other",
+  "notes": "D D D D D D",
+  "url": "https://en.wikipedia.org/wiki/All_Tomorrow%27s_Parties_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "All Tomorrow's Parties (Mono Single Version)",
+  "artist": "The Velvet Underground"
  },
  "1435652290": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/all-along-the-watchtower-guitar-lesson-videos-jimi-hendrix/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "All Along the Watchtower",
+  "artist": "The Jimi Hendrix Experience"
+ },
+ "1436075883": {
+  "name": "Open D",
+  "notes": "D A D F# A D",
+  "url": "https://www.guitarworld.com/lessons/folky-funky-acoustic-stylings-donovans-hurdy-gurdy-man",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Colours",
+  "artist": "Donovan"
+ },
+ "1436256045": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/sunny-afternoon-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sunny Afternoon",
+  "artist": "The Kinks"
+ },
+ "1436281765": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/all-day-and-all-of-the-night-guitar-lesson-the-kinks/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "All Day and All of the Night",
+  "artist": "The Kinks"
+ },
+ "1436558373": {
+  "name": "Other",
+  "notes": "F F C C C F",
+  "url": "https://guitarlessons365.com/chris-cornell-seasons-guitar-lesson/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Seasons",
+  "artist": "Chris Cornell"
+ },
+ "1438813154": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/wind-of-change-guitar-lesson-scorpions/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Wind of Change",
+  "artist": "Scorpions"
+ },
+ "1438813160": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/send-me-an-angel-guitar-lesson-scorpions/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Send Me an Angel",
+  "artist": "Scorpions"
+ },
+ "1439539649": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://www.bonedo.de/artikel/die-besten-gitarrenriffs-in-noten-und-tabs-motoerhead-overkill-workshop/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Overkill",
+  "artist": "Motörhead"
+ },
+ "1440631605": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/With_Arms_Wide_Open",
+  "capo": null,
+  "capoUrl": null,
+  "title": "With Arms Wide Open",
+  "artist": "Creed"
+ },
+ "1440631671": {
+  "name": "Other",
+  "notes": "D A D A D D",
+  "url": "https://www.musicradar.com/artists/its-just-the-most-emotive-piece-of-music-alter-bridges-mark-tremonti-on-the-greatest-guitar-solo-of-all-time-and-how-alternate-tunings-are-the-key-to-unlocking-his-lead-playing",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Open Your Eyes",
+  "artist": "Alter Bridge"
+ },
+ "1440660653": {
+  "name": "C standard",
+  "notes": "C F A# D# G C",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sick, Sick, Sick",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440660659": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Make It Wit Chu",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440666233": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/My_Own_Prison_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "My Own Prison",
+  "artist": "Creed"
+ },
+ "1440718218": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Higher_(Creed_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Higher",
+  "artist": "Creed"
+ },
+ "1440718451": {
+  "name": "Other",
+  "notes": "D A D A D D",
+  "url": "https://en.wikipedia.org/wiki/My_Sacrifice",
+  "capo": null,
+  "capoUrl": null,
+  "title": "My Sacrifice",
+  "artist": "Creed"
+ },
+ "1440725537": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.musicianwave.com/easy-songs-in-drop-d-tuning/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sugar, We're Goin Down",
+  "artist": "Fall Out Boy"
+ },
+ "1440727146": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "In My Head",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440727148": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Little Sister",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440729860": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/with-or-without-you-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "With or Without You",
+  "artist": "U2"
+ },
+ "1440738795": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://en.wikipedia.org/wiki/One_Last_Breath_(Creed_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "One Last Breath",
+  "artist": "Creed"
+ },
+ "1440746893": {
+  "name": "Open G",
+  "notes": "D G D G B D",
+  "url": "https://americansongwriter.com/watch-over-you-alter-bridge-myles-kennedy-behind-the-song/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Watch Over You",
+  "artist": "Alter Bridge"
+ },
+ "1440755219": {
+  "name": "C standard",
+  "notes": "C F A# D# G C",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Feel Good Hit of the Summer",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440755220": {
+  "name": "C standard",
+  "notes": "C F A# D# G C",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The Lost Art of Keeping a Secret",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440759839": {
+  "name": "C standard",
+  "notes": "C F A# D# G C",
+  "url": "https://www.musicradar.com/artists/of-course-it-was-gonna-be-a-hit-this-song-is-one-of-the-few-tracks-from-that-period-of-the-noughties-that-really-is-original-its-got-a-super-distinctive-sonic-signature-inside-the-making-of-a-queens-of-the-stone-age-classic",
+  "capo": null,
+  "capoUrl": null,
+  "title": "No One Knows",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440759940": {
+  "name": "C standard",
+  "notes": "C F A# D# G C",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Go with the Flow",
+  "artist": "Queens of the Stone Age"
+ },
+ "1440765744": {
+  "name": "Open D",
+  "notes": "D A D F# A D",
+  "url": "https://en.wikipedia.org/wiki/Jumpin'_Jack_Flash",
+  "capo": null,
+  "capoUrl": "https://www.guitarworld.com/features/the-rolling-stones-best-riffs",
+  "title": "Jumpin' Jack Flash",
+  "artist": "The Rolling Stones"
+ },
+ "1440766030": {
+  "name": "Other",
+  "notes": "E A D G B E (Nashville/high-strung, Mick Taylor's part)",
+  "url": "https://en.wikipedia.org/wiki/Wild_Horses_(Rolling_Stones_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Wild Horses",
+  "artist": "The Rolling Stones"
  },
  "1440783625": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/features/the-secrets-behind-kurt-cobains-guitar-tone-on-nirvanas-smells-like-teen-spirit",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Smells Like Teen Spirit",
+  "artist": "Nirvana"
  },
  "1440783636": {
   "name": "Whole step down (D)",
   "notes": "D G C F A D",
   "url": "https://guitarlessons365.com/come-as-you-are-guitar-lesson-nirvana/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Come As You Are",
+  "artist": "Nirvana"
+ },
+ "1440783764": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://en.wikipedia.org/wiki/Lithium_(Nirvana_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Lithium",
+  "artist": "Nirvana"
+ },
+ "1440783774": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Drain You",
+  "artist": "Nirvana"
+ },
+ "1440811476": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/fell-on-black-days-guitar-lesson-soundgarden/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Fell On Black Days",
+  "artist": "Soundgarden"
+ },
+ "1440811873": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Spoonman",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Spoonman",
+  "artist": "Soundgarden"
+ },
+ "1440812665": {
+  "name": "Open G",
+  "notes": "(x) G D G B D",
+  "url": "https://en.wikipedia.org/wiki/Keith_Richards",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Brown Sugar",
+  "artist": "The Rolling Stones"
+ },
+ "1440814439": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/runaway-guitar-lesson-bon-jovi/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Runaway",
+  "artist": "Bon Jovi"
+ },
+ "1440822618": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/i-feel-free-guitar-lesson-cream/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "I Feel Free",
+  "artist": "Cream"
+ },
+ "1440826507": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/bad-medicine-guitar-lesson-bon-jovi/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Bad Medicine",
+  "artist": "Bon Jovi"
+ },
+ "1440833215": {
+  "name": "Other",
+  "notes": "F# F# F# F# E B",
+  "url": "https://faroutmagazine.co.uk/how-to-play-the-guitar-like-thurston-moore-of-sonic-youth/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "100%",
+  "artist": "Sonic Youth"
  },
  "1440838044": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/peace-sells-guitar-lesson-megadeth/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Peace Sells",
+  "artist": "Megadeth"
  },
  "1440838661": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/free-bird-guitar-lesson-lynyrd-skynyrd/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Free Bird",
+  "artist": "Lynyrd Skynyrd"
+ },
+ "1440839413": {
+  "name": "Other",
+  "notes": "F# F# F# F# E B",
+  "url": "https://faroutmagazine.co.uk/how-to-play-the-guitar-like-thurston-moore-of-sonic-youth/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Kool Thing",
+  "artist": "Sonic Youth"
+ },
+ "1440844745": {
+  "name": "Open G",
+  "notes": "(x) G D G B D",
+  "url": "https://en.wikipedia.org/wiki/Can't_You_Hear_Me_Knocking",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Can't You Hear Me Knocking",
+  "artist": "The Rolling Stones"
+ },
+ "1440851901": {
+  "name": "Other",
+  "notes": "D D D D D D",
+  "url": "https://en.wikipedia.org/wiki/Ostrich_tuning",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Venus In Furs",
+  "artist": "The Velvet Underground & Nico"
+ },
+ "1440859107": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.fender.com/articles/artists/learn-nirvana-songs-on-guitar",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Heart-Shaped Box",
+  "artist": "Nirvana"
+ },
+ "1440859612": {
+  "name": "Drop C#",
+  "notes": "C# G# C# F# A# D#",
+  "url": "https://www.fender.com/articles/artists/learn-nirvana-songs-on-guitar",
+  "capo": null,
+  "capoUrl": null,
+  "title": "All Apologies",
+  "artist": "Nirvana"
+ },
+ "1440866534": {
+  "name": "Other",
+  "notes": "C G C G G E",
+  "url": "https://en.wikipedia.org/wiki/Pretty_Noose",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Pretty Noose",
+  "artist": "Soundgarden"
+ },
+ "1440866781": {
+  "name": "Other",
+  "notes": "C G C G C E",
+  "url": "https://en.wikipedia.org/wiki/Burden_in_My_Hand",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Burden In My Hand",
+  "artist": "Soundgarden"
+ },
+ "1440868258": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/island-in-the-sun-guitar-lesson-weezer/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Island In the Sun",
+  "artist": "Weezer"
+ },
+ "1440871734": {
+  "name": "Other",
+  "notes": "D A D A D D",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Love Spreads",
+  "artist": "The Stone Roses"
+ },
+ "1440872599": {
+  "name": "Open G",
+  "notes": "(x) G D G B D",
+  "url": "https://en.wikipedia.org/wiki/Tumbling_Dice",
+  "capo": 4,
+  "capoUrl": "https://www.guitarworld.com/features/the-rolling-stones-best-riffs",
+  "title": "Tumbling Dice",
+  "artist": "The Rolling Stones"
+ },
+ "1440885671": {
+  "name": "Other",
+  "notes": "B A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Rusty_Cage",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Rusty Cage",
+  "artist": "Soundgarden"
+ },
+ "1440885678": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Outshined",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Outshined",
+  "artist": "Soundgarden"
+ },
+ "1440890622": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Jesus_Christ_Pose",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Jesus Christ Pose (Remastered 2016)",
+  "artist": "Soundgarden"
  },
  "1440891171": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/mr-brightside-guitar-lesson-the-killers/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Mr. Brightside",
+  "artist": "The Killers"
+ },
+ "1440894523": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/sunday-bloody-sunday-guitar-lesson-u2/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sunday Bloody Sunday",
+  "artist": "U2"
+ },
+ "1440902027": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/eyes-without-a-face-guitar-lesson-billy-idol/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Eyes Without a Face",
+  "artist": "Billy Idol"
+ },
+ "1440921642": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/white-room-guitar-lesson-cream/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "White Room",
+  "artist": "Cream"
+ },
+ "1440921755": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/blackout-guitar-lesson-scorpions/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Blackout",
+  "artist": "Scorpions"
  },
  "1441164589": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/the-beatles-here-comes-the-sun-video-guitar-lessons/",
   "capo": 7,
-  "capoUrl": "https://guitarlessons365.com/the-beatles-here-comes-the-sun-video-guitar-lessons/"
+  "capoUrl": "https://guitarlessons365.com/the-beatles-here-comes-the-sun-video-guitar-lessons/",
+  "title": "Here Comes the Sun",
+  "artist": "The Beatles"
+ },
+ "1442216697": {
+  "name": "Drop C#",
+  "notes": "C# G# C# F# A# D#",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Something Different",
+  "artist": "Godsmack"
  },
  "1442217683": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/ace-of-spades-guitar-lesson-motorhead/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Ace of Spades",
+  "artist": "Motörhead"
+ },
+ "1443129418": {
+  "name": "Other",
+  "notes": "D D# A# D# G G",
+  "url": "https://faroutmagazine.co.uk/how-to-play-the-guitar-like-thurston-moore-of-sonic-youth/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Incinerate",
+  "artist": "Sonic Youth"
+ },
+ "1443184298": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/pride-in-the-name-of-love-guitar-lesson-u2/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Pride (In the Name of Love)",
+  "artist": "U2"
  },
  "1443211417": {
   "name": "Drop D",
   "notes": "D A D G B E",
   "url": "https://guitarlessons365.com/black-hole-sun-guitar-lesson-soundgarden/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Black Hole Sun",
+  "artist": "Soundgarden"
+ },
+ "1443238754": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://en.wikipedia.org/wiki/My_Generation_(The_Who_song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "My Generation",
+  "artist": "The Who"
  },
  "1454395524": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/baba-oriley-guitar-lesson-the-who/",
   "capo": 1,
-  "capoUrl": "https://guitarlessons365.com/baba-oriley-guitar-lesson-the-who/"
+  "capoUrl": "https://guitarlessons365.com/baba-oriley-guitar-lesson-the-who/",
+  "title": "Baba O'Riley",
+  "artist": "The Who"
+ },
+ "1456789852": {
+  "name": "Drop C",
+  "notes": "C G C F A D",
+  "url": "https://www.bonedo.de/artikel/die-besten-gitarrenriffs-in-noten-und-tabs-rammstein-deutschland",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Deutschland",
+  "artist": "Rammstein"
+ },
+ "1461531285": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://www.guitarworld.com/magazine/austin-power-stevie-ray-vaughans-30-greatest-recordings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The House Is Rockin'",
+  "artist": "Stevie Ray Vaughan & Double Trouble"
  },
  "1469579716": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/free-fallin-guitar-lesson-tom-petty/",
   "capo": 1,
-  "capoUrl": "https://guitarlessons365.com/free-fallin-guitar-lesson-tom-petty/"
+  "capoUrl": "https://guitarlessons365.com/free-fallin-guitar-lesson-tom-petty/",
+  "title": "Free Fallin'",
+  "artist": "Tom Petty"
+ },
+ "1471704175": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/counting-stars-guitar-lesson-onerepublic/",
+  "capo": 4,
+  "capoUrl": "https://guitarlessons365.com/counting-stars-guitar-lesson-onerepublic/",
+  "title": "Counting Stars",
+  "artist": "OneRepublic"
+ },
+ "1474185338": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitarlessons365.com/tool-stinkfist-guitar-lesson/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Stinkfist",
+  "artist": "TOOL"
+ },
+ "1474185342": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitarlessons365.com/forty-six-2-guitar-lesson-tool/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Forty Six & 2",
+  "artist": "TOOL"
+ },
+ "1474185654": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitarlessons365.com/schism-guitar-lesson-tool/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Schism",
+  "artist": "TOOL"
+ },
+ "1474185842": {
+  "name": "Other",
+  "notes": "B E D G B E",
+  "url": "https://www.guitarplayer.com/players/adam-jones-tool-lateralus",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Parabola",
+  "artist": "TOOL"
+ },
+ "1474185845": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.guitarchalk.com/tool-guitar-tabs/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Lateralus",
+  "artist": "TOOL"
+ },
+ "1474250658": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.musicradar.com/how-to/tool-guitar-lesson-adam-jones",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Vicarious",
+  "artist": "TOOL"
+ },
+ "1475686698": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitarlessons365.com/fear-inoculum-guitar-lesson-tool/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Fear Inoculum",
+  "artist": "TOOL"
+ },
+ "1478502380": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://guitarlessons365.com/psycho-guitar-lesson-muse/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Psycho",
+  "artist": "Lex Muse"
+ },
+ "1479227464": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/the-end-of-the-game-guitar-lesson-weezer/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The End of the Game",
+  "artist": "Weezer"
+ },
+ "1488653325": {
+  "name": "Open G",
+  "notes": "(x) G D G B D",
+  "url": "https://en.wikipedia.org/wiki/Keith_Richards",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Honky Tonk Women",
+  "artist": "The Rolling Stones"
  },
  "1489665757": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/features/eric-clapton-cream-sunshine-of-your-love-tone",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Sunshine of Your Love (Mono version)",
+  "artist": "Cream"
+ },
+ "1492263131": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://en.wikipedia.org/wiki/A_Case_of_You_(song)",
+  "capo": null,
+  "capoUrl": null,
+  "title": "A Case of You",
+  "artist": "Joni Mitchell"
+ },
+ "1492312808": {
+  "name": "Open E",
+  "notes": "E B E G# B E",
+  "url": "https://faroutmagazine.co.uk/how-many-joni-mitchell-songs-are-in-standard-tuning/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Big Yellow Taxi",
+  "artist": "Joni Mitchell"
+ },
+ "1497540700": {
+  "name": "Other",
+  "notes": "A# F A# D# G C",
+  "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Gelotte",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The Mirror's Truth",
+  "artist": "In Flames"
+ },
+ "1497540711": {
+  "name": "Other",
+  "notes": "A# F A# D# G C",
+  "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Gelotte",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Alias",
+  "artist": "In Flames"
+ },
+ "1497545171": {
+  "name": "Other",
+  "notes": "A# F A# D# G C",
+  "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Gelotte",
+  "capo": null,
+  "capoUrl": null,
+  "title": "The Quiet Place",
+  "artist": "In Flames"
+ },
+ "1497545195": {
+  "name": "Other",
+  "notes": "A# F A# D# G C",
+  "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Gelotte",
+  "capo": null,
+  "capoUrl": null,
+  "title": "My Sweet Shadow",
+  "artist": "In Flames"
+ },
+ "1497661584": {
+  "name": "C standard",
+  "notes": "C F A# D# G C",
+  "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Gelotte",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Jotun",
+  "artist": "In Flames"
  },
  "1500642840": {
   "name": "Open E",
   "notes": "E B E G# B E",
   "url": "https://www.musicradar.com/how-to/rolling-stones-gimme-shelter-guitar-lesson",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Gimme Shelter (Remastered 2019)",
+  "artist": "The Rolling Stones"
  },
  "1517447333": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/wonderwall-guitar-lesson-oasis/",
   "capo": 2,
-  "capoUrl": "https://guitarlessons365.com/wonderwall-guitar-lesson-oasis/"
+  "capoUrl": "https://guitarlessons365.com/wonderwall-guitar-lesson-oasis/",
+  "title": "Wonderwall",
+  "artist": "Oasis"
+ },
+ "1530302202": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/fight-for-your-right-guitar-lesson-beastie-boys/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "(You Gotta ) Fight For Your Right (To Party)",
+  "artist": "Beastie Boys"
  },
  "1531535287": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/artists/guitarists/the-secrets-behind-randy-rhoads-guitar-tone-on-ozzy-osbournes-crazy-train-and-how-to-nail-it-on-a-budget",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Crazy Train",
+  "artist": "Ozzy Osbourne"
+ },
+ "1533513465": {
+  "name": "Drop D",
+  "notes": "D A D G B E",
+  "url": "https://www.electrikjam.com/jack-white-guitar-tuning/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Icky Thump",
+  "artist": "The White Stripes"
  },
  "1533513537": {
   "name": "Open A",
   "notes": "E A E A C# E",
   "url": "https://guitarlessons365.com/seven-nation-army-guitar-lesson-the-white-stripes/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Seven Nation Army",
+  "artist": "The White Stripes"
+ },
+ "1541904678": {
+  "name": "Other",
+  "notes": "C# F# B E G# C#",
+  "url": "https://guitar.com/guides/essential-guide/black-sabbath-10-greatest-guitar-moments-ranked/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Snowblind",
+  "artist": "Black Sabbath"
+ },
+ "1542322823": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/chris-cornell-nothing-compares-2-u-guitar-lesson/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Nothing Compares 2 U",
+  "artist": "Chris Cornell"
+ },
+ "1542626668": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/lola-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Lola",
+  "artist": "The Kinks"
+ },
+ "1556921236": {
+  "name": "Other",
+  "notes": "E A B G G E",
+  "url": "https://faroutmagazine.co.uk/kevin-shields-my-bloody-valentine-explains-his-guitar-technique/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "i only said",
+  "artist": "my bloody valentine"
+ },
+ "1568819307": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/last-train-home-guitar-lesson-john-mayer/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Last Train Home",
+  "artist": "John Mayer"
+ },
+ "1572051819": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://en.wikipedia.org/wiki/Sad_but_True",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Sad But True",
+  "artist": "Metallica"
+ },
+ "1572051822": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Wherever_I_May_Roam",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Wherever I May Roam",
+  "artist": "Metallica"
+ },
+ "1584861495": {
+  "name": "Open G",
+  "notes": "(x) G D G B D",
+  "url": "https://www.guitarworld.com/features/the-rolling-stones-best-riffs",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Start Me Up",
+  "artist": "The Rolling Stones"
+ },
+ "1586476458": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.electrikjam.com/queens-of-the-stone-age-guitar-tuning-a-guide/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "My God Is the Sun",
+  "artist": "Queens of the Stone Age"
+ },
+ "1638701943": {
+  "name": "Other",
+  "notes": "A# F A# D# G C",
+  "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Gelotte",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Deliver Us",
+  "artist": "In Flames"
+ },
+ "1658644943": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/mama-kin-guitar-lesson-aerosmith/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Mama Kin",
+  "artist": "Aerosmith"
+ },
+ "1669634305": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/tornado-of-souls-guitar-lesson-megadeth/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Tornado Of Souls (2004 Remix)",
+  "artist": "Megadeth"
  },
  "1673055723": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/basket-case-guitar-lesson-green-day/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Basket Case",
+  "artist": "Green Day"
+ },
+ "1676125925": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/run-to-you-chords",
+  "capo": 2,
+  "capoUrl": "https://www.jonmaclennan.com/blog/run-to-you-chords",
+  "title": "Run To You",
+  "artist": "Bryan Adams"
+ },
+ "1676125928": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://www.jonmaclennan.com/blog/summer-of-69-chords",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Summer Of '69",
+  "artist": "Bryan Adams"
+ },
+ "1679612971": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://en.wikipedia.org/wiki/Through_the_Fire_and_Flames",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Through the Fire and Flames",
+  "artist": "DragonForce"
  },
  "1713862910": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/hallowed-be-thy-name-guitar-lesson-iron-maiden/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Hallowed Be Thy Name (1982 Remaster)",
+  "artist": "Iron Maiden"
  },
  "1733769810": {
   "name": "Half step down (Eb)",
   "notes": "Eb Ab Db Gb Bb Eb",
   "url": "https://guitarlessons365.com/raining-blood-guitar-lesson-slayer/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Raining Blood",
+  "artist": "Slayer"
  },
  "1764544820": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://guitarlessons365.com/song-2-guitar-lesson-blur/",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Song 2",
+  "artist": "Blur"
+ },
+ "1767045534": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/mony-mony-guitar-lesson-billy-idol/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Mony Mony",
+  "artist": "Billy Idol"
+ },
+ "1767058973": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/white-wedding-guitar-lesson-billy-idol/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "White Wedding (Pts. 1 & 2) [Shotgun Mix / Remastered 2001]",
+  "artist": "Billy Idol"
+ },
+ "1767078696": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/billy-idol-dancing-with-myself/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Dancing With Myself (EP Version)",
+  "artist": "Billy Idol & Generation X"
+ },
+ "1776753997": {
+  "name": "Other",
+  "notes": "F A# D# G# C# F# A#",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Rational Gaze",
+  "artist": "Meshuggah"
+ },
+ "1776754276": {
+  "name": "Other",
+  "notes": "F A# D# G# C# F# A#",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Straws Pulled at Random",
+  "artist": "Meshuggah"
+ },
+ "1811687994": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://guitarlessons365.com/man-in-the-box-guitar-lesson-alice-in-chains/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Man in the Box",
+  "artist": "Mad Alice - A Tribute to Alice in Chains & Mad Season"
+ },
+ "1814697491": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://www.guitarworld.com/features/john-fogerty-creedence-clearwater-revival-travelin-band",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Proud Mary (John's Version)",
+  "artist": "John Fogerty"
+ },
+ "1814697765": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://www.nashvillescene.com/music/john-fogerty-the-cream-interview/article_927ff760-7360-5798-ace2-8d6403b583e0.html",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Lodi (John's Version)",
+  "artist": "John Fogerty"
+ },
+ "1814697803": {
+  "name": "Whole step down (D)",
+  "notes": "D G C F A D",
+  "url": "https://www.nashvillescene.com/music/john-fogerty-the-cream-interview/article_927ff760-7360-5798-ace2-8d6403b583e0.html",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Bad Moon Rising (John's Version)",
+  "artist": "John Fogerty"
+ },
+ "1819619821": {
+  "name": "Drop C",
+  "notes": "C G C F A D",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Someone, Somewhere (Popkong Remix)",
+  "artist": "Asking Alexandria"
+ },
+ "1819621014": {
+  "name": "Other",
+  "notes": "Ab Eb Ab Db F Bb",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Alone In A Room (Dex Luthor Remix)",
+  "artist": "Asking Alexandria"
+ },
+ "1826659460": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/pearl-jam-last-kiss-guitar-lesson/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Last Kiss",
+  "artist": "Pearl Jam"
+ },
+ "1831584736": {
+  "name": "Other",
+  "notes": "A D G C F A D",
+  "url": "https://guitarlessons365.com/falling-away-from-me-guitar-lesson-korn/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Falling Away from Me",
+  "artist": "Korn"
+ },
+ "1831584743": {
+  "name": "Other",
+  "notes": "A D G C F A D",
+  "url": "https://guitarlessons365.com/freak-on-a-leash-guitar-lesson-korn/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Freak On a Leash",
+  "artist": "Korn"
+ },
+ "1838027194": {
+  "name": "Other",
+  "notes": "D G D G B E (lap steel only)",
+  "url": "https://en.wikipedia.org/wiki/Shine_On_You_Crazy_Diamond",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Shine On You Crazy Diamond (Pts. 1-9, New Stereo Mix)",
+  "artist": "Pink Floyd"
+ },
+ "1839574285": {
+  "name": "Other",
+  "notes": "Ab Eb Ab Db F Bb",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Into The Fire (Radio Edit)",
+  "artist": "Asking Alexandria"
+ },
+ "1881634317": {
+  "name": "Drop C",
+  "notes": "C G C F A D",
+  "url": "https://en.wikipedia.org/wiki/List_of_guitar_tunings",
+  "capo": null,
+  "capoUrl": null,
+  "title": "Closure",
+  "artist": "Asking Alexandria"
+ },
+ "1881685586": {
+  "name": "Standard",
+  "notes": "E A D G B E",
+  "url": "https://guitarlessons365.com/i-love-rock-n-roll-guitar-lesson-joan-jett-the-blackhearts/",
+  "capo": null,
+  "capoUrl": null,
+  "title": "I Love Rock 'N Roll",
+  "artist": "Joan Jett & The Blackhearts"
  },
  "1883816638": {
   "name": "Standard",
   "notes": "E A D G B E",
   "url": "https://www.guitarworld.com/gear/the-secrets-behind-joe-perrys-guitar-tone-on-aerosmiths-walk-this-way",
   "capo": null,
-  "capoUrl": null
+  "capoUrl": null,
+  "title": "Walk This Way",
+  "artist": "Aerosmith"
+ },
+ "1890580957": {
+  "name": "Half step down (Eb)",
+  "notes": "Eb Ab Db Gb Bb Eb",
+  "url": "https://en.wikipedia.org/wiki/My_Name_Is_Jonas",
+  "capo": null,
+  "capoUrl": null,
+  "title": "My Name Is Jonas (2024 Remaster)",
+  "artist": "Weezer"
  }
 }

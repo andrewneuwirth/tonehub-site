@@ -260,7 +260,7 @@ describe('synth (GTRSynth.cpp)', () => {
 
 import { PEDALS, chainSlot, orderNotes, searchPedals, sortChain, splitLoop } from './pedals';
 describe('pedal order (PedalCatalog.swift)', () => {
-  it("has the app's 209 pedals", () => expect(PEDALS.length).toBe(209));
+  it("has the app's 209 pedals plus 8 from research/verified/gear.jsonl", () => expect(PEDALS.length).toBe(217));
   it('chainSlot', () => {
     expect(['compressor', 'pitch', 'fuzz', 'amp sim', 'eq', 'noise gate', 'phaser', 'delay', 'reverb', 'octave'].map(chainSlot)).toEqual([0, 1, 2, 3, 4, 5, 6, 7, 8, 6]);
   });

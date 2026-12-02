@@ -181,15 +181,15 @@ async function queues() {
   if (!catalogReady()) return { people, rgs, complete: false };
   const arts = readTsv(join(CAT, 'artists.tsv')).map((r) => r[0]);
   const rank = new Map(arts.map((a, i) => [a, i]));
-  people.push(...arts);
-  rgs.push(...readTsv(join(CAT, 'release_groups.tsv')).map((r) => [r[0], rank.get(r[5]) ?? 1e9]).sort((a, b) => a[1] - b[1]).map((r) => r[0]));
+  for (const a of arts) people.push(a);
+  for (const id of readTsv(join(CAT, 'release_groups.tsv')).map((r) => [r[0], rank.get(r[5]) ?? 1e9]).sort((a, b) => a[1] - b[1]).map((r) => r[0])) rgs.push(id); // not push(...): 414k args overflow the stack
   const guitar = new Map(), other = new Map();
   for await (const line of createInterface({ input: createReadStream(join(CAT, 'credits.tsv')), crlfDelay: Infinity })) {
     const [, a, , type, attrs] = line.split('\t');
     const m = isGuitar(type, attrs) ? guitar : other; m.set(a, (m.get(a) ?? 0) + 1);
   }
   const byCount = (m) => [...m].sort((a, b) => b[1] - a[1]).map((x) => x[0]);
-  people.push(...byCount(guitar), ...byCount(other));
+  for (const p of [...byCount(guitar), ...byCount(other)]) people.push(p);
   return { people: [...new Set(people)], rgs: [...new Set(rgs)], complete: true };
 }
 

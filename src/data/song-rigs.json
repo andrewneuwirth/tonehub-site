@@ -1,0 +1,917 @@
+{
+ "89342340": {
+  "name": "Sultans of Swing",
+  "artist": "Dire Straits",
+  "parts": [
+   {
+    "part": "Solos",
+    "player": null,
+    "guitar": {
+     "name": "1961 Fender Stratocaster",
+     "url": "https://www.fender.com/articles/fender-performances/one-track-mind-mark-knopflers-fingerstyle-mastery-on-sultans-of-swing"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "217556132": {
+  "name": "(Don't Fear) The Reaper",
+  "artist": "Blue Öyster Cult",
+  "parts": [
+   {
+    "part": "Riff and rhythm",
+    "player": null,
+    "guitar": {
+     "name": "Gibson ES-175",
+     "url": "https://www.guitarworld.com/gear/the-secrets-behind-the-guitar-tone-on-blue-oyster-cults-dont-fear-the-reaper"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Music Man 410-65 combo",
+     "url": "https://www.guitarworld.com/gear/the-secrets-behind-the-guitar-tone-on-blue-oyster-cults-dont-fear-the-reaper"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   },
+   {
+    "part": "Fills and solo",
+    "player": null,
+    "guitar": {
+     "name": "1969 SG",
+     "url": "https://www.guitarworld.com/gear/the-secrets-behind-the-guitar-tone-on-blue-oyster-cults-dont-fear-the-reaper"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "344799464": {
+  "name": "Purple Haze",
+  "artist": "The Jimi Hendrix Experience",
+  "parts": [
+   {
+    "part": "Solo",
+    "player": null,
+    "guitar": {
+     "name": "Butterscotch Blonde Fender Telecaster",
+     "url": "https://www.guitarworld.com/news/jimi-hendrix-telecaster-purple-haze"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "400072063": {
+  "name": "Barracuda",
+  "artist": "Heart",
+  "parts": [
+   {
+    "part": "Acoustic guitar",
+    "player": {
+     "name": "Nancy Wilson",
+     "url": "https://www.guitarplayer.com/players/nancy-wilson-on-hearts-barracuda"
+    },
+    "guitar": {
+     "name": "Guild acoustic (model unspecified)",
+     "url": "https://www.guitarplayer.com/players/nancy-wilson-on-hearts-barracuda"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "574050602": {
+  "name": "Back In Black",
+  "artist": "AC/DC",
+  "parts": [
+   {
+    "part": "Angus guitar",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": {
+     "name": "Marshall 100-watt Super Lead",
+     "url": "https://www.guitarworld.com/features/angus-malcolm-young-dirty-deeds"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "580708177": {
+  "name": "Black Dog",
+  "artist": "Led Zeppelin",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "Les Paul",
+     "url": "https://www.guitarplayer.com/music/jimmy-page-on-led-zeppelins-black-dog"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [
+     {
+      "name": "Two Urei 1176 Universal compressors in series",
+      "url": "https://www.guitarplayer.com/music/jimmy-page-on-led-zeppelins-black-dog"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "580708178": {
+  "name": "Rock and Roll",
+  "artist": "Led Zeppelin",
+  "parts": [
+   {
+    "part": "Basic guitar track",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": {
+     "name": "Headley Grange",
+     "url": "https://www.musicradar.com/news/recording-week-2023-engineer-andy-johns-on-the-recording-of-led-zep-IV-john-bonham"
+    }
+   }
+  ]
+ },
+ "580708180": {
+  "name": "Stairway to Heaven",
+  "artist": "Led Zeppelin",
+  "parts": [
+   {
+    "part": "Acoustic guitar",
+    "player": null,
+    "guitar": {
+     "name": "Harmony Sovereign H1260",
+     "url": "https://guitar.com/features/artist-rigs/the-gear-used-by-jimmy-page-on-led-zeppelin-iv/"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "580708471": {
+  "name": "Whole Lotta Love",
+  "artist": "Led Zeppelin",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": {
+     "name": "Vox Super Beatle",
+     "url": "https://www.guitarworld.com/news/jimmy-page-reveals-the-amp-he-really-used-to-record-whole-lotta-love"
+    },
+    "cab": {
+     "name": "Rickenbacker Transonic",
+     "url": "https://www.guitarworld.com/news/jimmy-page-reveals-the-amp-he-really-used-to-record-whole-lotta-love"
+    },
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "635770202": {
+  "name": "Hotel California",
+  "artist": "Eagles",
+  "parts": [
+   {
+    "part": "Don Felder electric guitar",
+    "player": null,
+    "guitar": {
+     "name": "1959 Les Paul",
+     "url": "https://www.premierguitar.com/artists/interview-don-felder-airborne-again?page=1"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "724649275": {
+  "name": "Holy Wars... The Punishment Due",
+  "artist": "Megadeth",
+  "parts": [
+   {
+    "part": "Dave Mustaine solo",
+    "player": null,
+    "guitar": {
+     "name": "Jackson King V",
+     "url": "https://www.guitarworld.com/features/megadeth-rust-never-sleeps"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Marshall JCM800",
+     "url": "https://www.guitarworld.com/features/megadeth-rust-never-sleeps"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "787845531": {
+  "name": "Iron Man",
+  "artist": "Black Sabbath",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "1965 Gibson SG Special",
+     "url": "https://www.guitarworld.com/artists/tonal-recall-part-1"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "100-watt Laney Supergroup MK 1",
+     "url": "https://www.guitarworld.com/artists/tonal-recall-part-1"
+    },
+    "cab": null,
+    "effects": [
+     {
+      "name": "Modified Dallas-Arbiter Rangemaster",
+      "url": "https://www.guitarworld.com/artists/tonal-recall-part-1"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "913902137": {
+  "name": "More Than a Feeling",
+  "artist": "Boston",
+  "parts": [
+   {
+    "part": "Electric guitar",
+    "player": null,
+    "guitar": {
+     "name": "1968 Les Paul Goldtop with P-90 pickups",
+     "url": "https://www.musicradar.com/news/boston-more-than-a-feeling-tom-scholz-guitar"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   },
+   {
+    "part": "Acoustic guitar",
+    "player": null,
+    "guitar": {
+     "name": "Yamaha 12-string acoustic",
+     "url": "https://www.musicradar.com/news/boston-more-than-a-feeling-tom-scholz-guitar"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "976820535": {
+  "name": "Runnin' with the Devil",
+  "artist": "Van Halen",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "Ibanez Destroyer",
+     "url": "https://www.guitarworld.com/features/van-halen-vh1"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "976832496": {
+  "name": "Panama",
+  "artist": "Van Halen",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "Kramer 5150",
+     "url": "https://www.guitarworld.com/artists/eddie-van-halen-looks-back-van-halen-1984-album-5150-studios"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1065976170": {
+  "name": "Comfortably Numb",
+  "artist": "Pink Floyd",
+  "parts": [
+   {
+    "part": "Solos",
+    "player": null,
+    "guitar": {
+     "name": "1969 Fender Strat",
+     "url": "https://www.guitarworld.com/features/the-secrets-behind-david-gilmours-tone-on-pink-floyds-comfortably-numb"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "100-watt Hiwatt",
+     "url": "https://www.guitarworld.com/features/the-secrets-behind-david-gilmours-tone-on-pink-floyds-comfortably-numb"
+    },
+    "cab": null,
+    "effects": [
+     {
+      "name": "Electro-Harmonix Big Muff Pi",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-david-gilmours-tone-on-pink-floyds-comfortably-numb"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "1099335223": {
+  "name": "Smoke On the Water",
+  "artist": "Deep Purple",
+  "parts": [
+   {
+    "part": "Rhythm guitar",
+    "player": {
+     "name": "Ritchie Blackmore",
+     "url": "https://www.premierguitar.com/secrets-of-the-masters-smoke-on-the-water-by-deep-purple"
+    },
+    "guitar": null,
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": {
+     "name": "Pavilion Theatre",
+     "url": "https://www.premierguitar.com/secrets-of-the-masters-smoke-on-the-water-by-deep-purple"
+    }
+   }
+  ]
+ },
+ "1163813971": {
+  "name": "Cowboys from Hell",
+  "artist": "Pantera",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "1981 Dean From Hell",
+     "url": "https://www.musicradar.com/artists/no-pro-tools-no-tricks-or-whistles-we-as-a-band-helped-change-the-production-of-heavy-metal-records-with-one-song-pantera-reinvented-their-sound-to-become-one-of-the-most-influential-metal-bands-of-all-time"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Randall RG-100",
+     "url": "https://www.guitarworld.com/gw-archive/archive-dimebag-darrell-discusses-panteras-1996-album-great-southern-trendkill"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1198293343": {
+  "name": "Paranoid",
+  "artist": "Black Sabbath",
+  "parts": [
+   {
+    "part": "Solo",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [
+     {
+      "name": "Ring modulator",
+      "url": "https://www.guitarworld.com/artists/guitarists/tony-iommi-on-jimmy-page-brian-may-and-jethro-tull"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "1255104932": {
+  "name": "Walk",
+  "artist": "Pantera",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "Dean From Hell",
+     "url": "https://www.premierguitar.com/artists/secrets-of-the-masters-walk-by-pantera"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Solid-state Randall (model unspecified)",
+     "url": "https://www.premierguitar.com/artists/secrets-of-the-masters-walk-by-pantera"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1377826892": {
+  "name": "Sweet Child O' Mine",
+  "artist": "Guns N' Roses",
+  "parts": [
+   {
+    "part": "Clean verse guitar",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": {
+     "name": "Roland Jazz Chorus 120",
+     "url": "https://www.musicradar.com/news/guns-n-roses-sweet-child-o-mine-song-story-slash-interview"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   },
+   {
+    "part": "Guitar overdubs",
+    "player": null,
+    "guitar": {
+     "name": "Handmade 1959 Les Paul copy",
+     "url": "https://www.musicradar.com/news/guns-n-roses-sweet-child-o-mine-song-story-slash-interview"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1425261763": {
+  "name": "Rock You Like a Hurricane",
+  "artist": "Scorpions",
+  "parts": [
+   {
+    "part": "Rudolf Schenker guitar",
+    "player": null,
+    "guitar": {
+     "name": "1958 Gibson Flying V",
+     "url": "https://www.guitarplayer.com/music/rudolf-schenker-on-scorpions-rock-you-like-a-hurricane"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Marshall (model unspecified)",
+     "url": "https://www.guitarplayer.com/music/rudolf-schenker-on-scorpions-rock-you-like-a-hurricane"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1433828082": {
+  "name": "One",
+  "artist": "Metallica",
+  "parts": [
+   {
+    "part": "James and Kirk recorded guitars",
+    "player": null,
+    "guitar": {
+     "name": "ESP guitars (models unspecified)",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-metallica-one"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1435652290": {
+  "name": "All Along the Watchtower",
+  "artist": "The Jimi Hendrix Experience",
+  "parts": [
+   {
+    "part": "Six-string acoustic backing",
+    "player": {
+     "name": "Jimi Hendrix",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
+    },
+    "guitar": {
+     "name": "Six-string acoustic (model unspecified)",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   },
+   {
+    "part": "Twelve-string backing",
+    "player": {
+     "name": "Dave Mason",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
+    },
+    "guitar": {
+     "name": "Twelve-string guitar (model unspecified)",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1440663520": {
+  "name": "Layla",
+  "artist": "Derek & The Dominos",
+  "parts": [
+   {
+    "part": "Eric and Duane guitar parts",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": {
+     "name": "Fender Tweed Champ",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-derek-dominos-layla"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1440743544": {
+  "name": "(I Can't Get No) Satisfaction",
+  "artist": "The Rolling Stones",
+  "parts": [
+   {
+    "part": "Main riff",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [
+     {
+      "name": "Gibson Fuzz-Tone",
+      "url": "https://www.guitarworld.com/features/keith-richards-10-riffs"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "1440783625": {
+  "name": "Smells Like Teen Spirit",
+  "artist": "Nirvana",
+  "parts": [
+   {
+    "part": "Verse guitar",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [
+     {
+      "name": "Small Clone",
+      "url": "https://guitar.com/features/interviews/butch-vig-guitar-recording-secrets-nirvana-the-smashing-pumpkins-foo-fighters/"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "1440783636": {
+  "name": "Come As You Are",
+  "artist": "Nirvana",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": null,
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [
+     {
+      "name": "Small Clone",
+      "url": "https://guitar.com/features/interviews/butch-vig-guitar-recording-secrets-nirvana-the-smashing-pumpkins-foo-fighters/"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "1444532513": {
+  "name": "Takin' Care of Business",
+  "artist": "Bachman-Turner Overdrive",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "1957 Gretsch 6120",
+     "url": "https://www.guitarplayer.com/guitarists/randy-bachman-spent-seven-years-writing-takin-care-of-business-it-finally-came-together-at-one-nearly-disastrous-show-i-said-play-these-three-chords-and-follow-me"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1454395524": {
+  "name": "Baba O'Riley",
+  "artist": "The Who",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "Gretsch Chet Atkins",
+     "url": "https://www.guitarplayer.com/players/pete-townshend-may-1972-guitar-player-interview-extract"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1489665757": {
+  "name": "Sunshine of Your Love (Mono version)",
+  "artist": "Cream",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "1964 SG",
+     "url": "https://www.guitarworld.com/features/eric-clapton-cream-sunshine-of-your-love-tone"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Marshall half-stack",
+     "url": "https://www.guitarworld.com/features/eric-clapton-cream-sunshine-of-your-love-tone"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1500642840": {
+  "name": "Gimme Shelter (Remastered 2019)",
+  "artist": "The Rolling Stones",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "Maton (model unspecified)",
+     "url": "https://www.guitarworld.com/features/keith-richards-10-riffs"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1517976020": {
+  "name": "Money for Nothing",
+  "artist": "Dire Straits",
+  "parts": [
+   {
+    "part": "Lead guitar",
+    "player": null,
+    "guitar": {
+     "name": "Les Paul Junior",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-dire-straits-money-nothing"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Laney amp (model unspecified)",
+     "url": "https://www.soundonsound.com/techniques/classic-tracks-dire-straits-money-nothing"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1531535287": {
+  "name": "Crazy Train",
+  "artist": "Ozzy Osbourne",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "1974 Gibson Les Paul Custom",
+     "url": "https://www.guitarworld.com/artists/guitarists/the-secrets-behind-randy-rhoads-guitar-tone-on-ozzy-osbournes-crazy-train-and-how-to-nail-it-on-a-budget"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Marshall JMP 1959 Super Lead MKII",
+     "url": "https://www.guitarworld.com/artists/guitarists/the-secrets-behind-randy-rhoads-guitar-tone-on-ozzy-osbournes-crazy-train-and-how-to-nail-it-on-a-budget"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1533513537": {
+  "name": "Seven Nation Army",
+  "artist": "The White Stripes",
+  "parts": [
+   {
+    "part": "Main riff",
+    "player": null,
+    "guitar": {
+     "name": "Kay hollowbody electric guitar",
+     "url": "https://www.guitarworld.com/features/the-secrets-behind-jack-whites-guitar-tone-on-the-white-stripes-seven-nation-army"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [
+     {
+      "name": "Whammy (octave down)",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-jack-whites-guitar-tone-on-the-white-stripes-seven-nation-army"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "1572051818": {
+  "name": "Enter Sandman",
+  "artist": "Metallica",
+  "parts": [
+   {
+    "part": "Solo",
+    "player": null,
+    "guitar": {
+     "name": "ESP electric guitar (model unspecified)",
+     "url": "https://www.guitarworld.com/magazine/prime-cuts-metallicas-james-hetfield-and-kirk-hammett-critique-key-songs-band-s-harsh-noble-history"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Boogie and modified Marshall blend",
+     "url": "https://www.guitarworld.com/magazine/prime-cuts-metallicas-james-hetfield-and-kirk-hammett-critique-key-songs-band-s-harsh-noble-history"
+    },
+    "cab": null,
+    "effects": [
+     {
+      "name": "Wah pedal (model unspecified)",
+      "url": "https://www.guitarworld.com/magazine/prime-cuts-metallicas-james-hetfield-and-kirk-hammett-critique-key-songs-band-s-harsh-noble-history"
+     }
+    ],
+    "studio": null
+   }
+  ]
+ },
+ "1595172446": {
+  "name": "Born To Be Wild (Single Version)",
+  "artist": "Steppenwolf",
+  "parts": [
+   {
+    "part": "Guitar",
+    "player": null,
+    "guitar": {
+     "name": "Fender Esquire",
+     "url": "https://www.guitarworld.com/artists/guitarists/steppenwolf-guitarist-that-defined-the-bands-career"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "Fender Concert Amp",
+     "url": "https://www.guitarworld.com/artists/guitarists/steppenwolf-guitarist-that-defined-the-bands-career"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1713861908": {
+  "name": "The Trooper (2015 Remaster)",
+  "artist": "Iron Maiden",
+  "parts": [
+   {
+    "part": "First solo",
+    "player": {
+     "name": "Adrian Smith",
+     "url": "https://www.guitarworld.com/artists/interview-iron-maidens-adrian-smith-and-dave-murray-their-first-guitar-world-feature-1983"
+    },
+    "guitar": null,
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1728071989": {
+  "name": "La Grange",
+  "artist": "ZZ Top",
+  "parts": [
+   {
+    "part": "Intro",
+    "player": null,
+    "guitar": {
+     "name": "1955 hardtail Fender Stratocaster",
+     "url": "https://www.guitarplayer.com/players/how-billy-gibbons-wrote-zz-tops-la-grange"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "1968 Marshall Super Lead 100-watt",
+     "url": "https://www.guitarplayer.com/players/how-billy-gibbons-wrote-zz-tops-la-grange"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   },
+   {
+    "part": "Overdriven riff",
+    "player": null,
+    "guitar": {
+     "name": "1959 Gibson Pearly Gates Les Paul",
+     "url": "https://www.guitarplayer.com/players/how-billy-gibbons-wrote-zz-tops-la-grange"
+    },
+    "pickup": null,
+    "amp": {
+     "name": "1968 Marshall Super Lead 100-watt",
+     "url": "https://www.guitarplayer.com/players/how-billy-gibbons-wrote-zz-tops-la-grange"
+    },
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ },
+ "1883816638": {
+  "name": "Walk This Way",
+  "artist": "Aerosmith",
+  "parts": [
+   {
+    "part": "Solo",
+    "player": null,
+    "guitar": {
+     "name": "Strat",
+     "url": "https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith"
+    },
+    "pickup": null,
+    "amp": null,
+    "cab": null,
+    "effects": [],
+    "studio": null
+   }
+  ]
+ }
+}

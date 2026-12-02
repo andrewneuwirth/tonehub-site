@@ -13,9 +13,7 @@ import { photoOf } from '@/lib/photos';
 import { fretNotes, soloShapes } from '@/lib/theory';
 import OnYourRig from '@/components/rig/OnYourRig.svelte';
 import toneMatches from '@/data/tone-matches.json';
-// shortcut: whole research files in the worker (~300 KB); move to the database when they grow past a few thousand songs.
-import estimates from '@/data/estimates.json';
-import songTunings from '@/data/song-tunings.json';
+import { estimateFor, rigFor, tuningFor } from '@/lib/research';
 import type { PartSettings } from '@/lib/amp/estimates';
 
 const id = (Astro.params.slug ?? '').split('-')[0];
@@ -45,13 +43,15 @@ const meta = [song.album, song.year, song.genres[0], mins].filter(Boolean);
 const match = (toneMatches as Record<string, { gain: number; bass: number; mid: number; treble: number; presence: number; cabTone?: number; cabResonance?: number; confidence?: string; guitar?: boolean }>)[song.id];
 const onRig = match?.guitar ? match : null;
 // Amp settings: the estimated parts (Riff / Solo / Clean); a song with only a measured tone shows that as one part.
-const est = (estimates as Record<string, { parts: PartSettings[] }>)[song.id]?.parts ?? null;
+const est = estimateFor(song)?.parts ?? null;
 const ampParts: PartSettings[] | null = est ?? (onRig ? [{ part: 'Recording', start: null, confidence: onRig.confidence ?? null, pickup: null, guitar: null, gain: onRig.gain, bass: onRig.bass, mid: onRig.mid,
   treble: onRig.treble, presence: onRig.presence, cabTone: onRig.cabTone ?? 5, cabResonance: onRig.cabResonance ?? 5, reverb: 0, delay: 0, delayMs: null, chorus: 0, wah: 0 }] : null);
-const tuning = (songTunings as Record<string, { name: string; notes: string | null; url: string; capo: number | null; capoUrl: string | null }>)[song.id] ?? null;
+const tuning = tuningFor(song);
+const rig = rigFor(song)?.parts ?? null;
+const RIG_ROWS = [['player', 'Player'], ['guitar', 'Guitar'], ['pickup', 'Pickup'], ['amp', 'Amp'], ['cab', 'Cab'], ['studio', 'Studio']] as const;
 const flat = (t: string) => t.replace(/\b([A-G])b\b/g, '$1♭');
 const TOC = [
-  ['play', 'Play it'], ...(ampParts ? [['rig', 'Amp settings']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
+  ['play', 'Play it'], ...(ampParts ? [['rig', 'Amp settings']] : []), ...(rig ? [['original-rig', 'Original rig']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
   ...(hasCredits ? [['credits', 'On the recording']] : []), ['tones', 'Tones from players'], ...(more.length ? [['more', 'More songs']] : []),
 ];
 ---
@@ -121,6 +121,23 @@ const TOC = [
         <section class="block" id="rig">
           <div class="block-head"><h2>Amp settings</h2><span>{est ? (est.length > 1 ? 'Per part of the song' : 'For the main part') : 'Measured from the recording’s preview'}</span></div>
           <OnYourRig client:visible parts={ampParts} estimated={!!est} measured={est ? onRig : null} />
+        </section>
+      )}
+
+      {rig && (
+        <section class="block" id="original-rig">
+          <div class="block-head"><h2>Original rig</h2><span>What was used on the recording, with sources</span></div>
+          {rig.map((p) => (
+            <>
+              <h3 class="rig-part">{p.part}</h3>
+              {RIG_ROWS.map(([k, label]) => p[k] && (
+                <p class="tuning rig"><span>{label}</span><b>{p[k]!.name}</b><a href={p[k]!.url} rel="noopener nofollow" target="_blank">Source</a></p>
+              ))}
+              {p.effects.length > 0 && (
+                <p class="tuning rig"><span>Effects</span>{p.effects.map((e) => <><b>{e.name}</b><a href={e.url} rel="noopener nofollow" target="_blank">Source</a></>)}</p>
+              )}
+            </>
+          ))}
         </section>
       )}
 
@@ -214,4 +231,7 @@ const TOC = [
   .tuning span { font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
   .tuning b { font: 800 17px var(--font-round); }
   .tuning a { font-size: 13px; color: var(--muted); }
+  .tuning.rig { margin-top: 8px; }
+  .rig-part { margin: 20px 0 0; }
+  .rig-part:first-of-type { margin-top: 0; }
 </style>

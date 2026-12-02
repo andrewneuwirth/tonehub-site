@@ -1,0 +1,80 @@
+{"artist": "Kerli", "title": "Love Is Dead", "part": "Riff", "start": null, "knobs": {"gain": 6, "bass": 5.5, "mid": 4, "treble": 6.5, "presence": 6, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 3, "delay": 1, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "low", "basis": "Gothic alt-rock single; layered distorted guitars sit under strings and vocals."}
+{"artist": "Kerli", "title": "Walking on Air", "found": false}
+{"artist": "Kerli", "title": "Tea Party", "found": false}
+{"artist": "Kerli", "title": "Army of Love", "found": false}
+{"artist": "Kerli", "title": "Zero Gravity", "found": false}
+{"artist": "Kerli", "title": "Feral Hearts", "found": false}
+{"artist": "Kerli", "title": "Can't Stop the Rain", "found": false}
+{"artist": "Kerli", "title": "Bulletproof", "found": false}
+{"artist": "Kerli", "title": "The Creationist", "found": false}
+{"artist": "Kerli", "title": "Strange Boy", "found": false}
+{"artist": "Kerli", "title": "Butterfly Cry", "found": false}
+{"artist": "Kerli", "title": "Hurt Me", "found": false}
+{"artist": "Kerli", "title": "Spectrum", "found": false}
+{"artist": "Kerli", "title": "Diamond Hard", "found": false}
+{"artist": "Kerli", "title": "Liberated", "found": false}
+{"artist": "My Dying Bride", "title": "The Cry of Mankind", "part": "Clean", "start": "0:00", "knobs": {"gain": 1.5, "bass": 5.5, "mid": 5, "treble": 5.5, "presence": 5, "cab_tone": 4.5, "cab_res": 5}, "effects": {"reverb": 5, "delay": 2, "delay_ms": null, "chorus": 1.5, "wah": 0}, "pickup": "neck", "guitar_type": "humbucker", "confidence": "medium", "basis": "Repeating clean arpeggio motif with chorus and reverb wash over the slow doom pulse."}
+{"artist": "My Dying Bride", "title": "The Cry of Mankind", "part": "Riff", "start": null, "knobs": {"gain": 7.5, "bass": 7, "mid": 4.5, "treble": 5.5, "presence": 5.5, "cab_tone": 4.5, "cab_res": 6}, "effects": {"reverb": 3, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "Slow, heavy downtuned chords with thick saturated doom tone, not modern-scooped."}
+{"artist": "My Dying Bride", "title": "Turn Loose the Swans", "part": "Riff", "start": null, "knobs": {"gain": 8, "bass": 7, "mid": 4.5, "treble": 5.5, "presence": 5.5, "cab_tone": 4.5, "cab_res": 6}, "effects": {"reverb": 3, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "Crushing death-doom rhythm guitars with fat low end and mid-heavy saturation."}
+{"artist": "My Dying Bride", "title": "Turn Loose the Swans", "part": "Solo", "start": null, "knobs": {"gain": 7, "bass": 5.5, "mid": 6.5, "treble": 6, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 4, "delay": 2, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "neck", "guitar_type": "humbucker", "confidence": "low", "basis": "Slow melodic lead lines over the riffs, smoother and more mid-forward."}
+{"artist": "My Dying Bride", "title": "Sear Me", "found": false}
+{"artist": "My Dying Bride", "title": "For You", "part": "Clean", "start": "0:00", "knobs": {"gain": 1.5, "bass": 5.5, "mid": 5, "treble": 6, "presence": 5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 5, "delay": 2, "delay_ms": null, "chorus": 1, "wah": 0}, "pickup": "neck", "guitar_type": "humbucker", "confidence": "low", "basis": "Ballad-like piece built on clean, reverbed arpeggios."}
+{"artist": "My Dying Bride", "title": "For You", "part": "Riff", "start": null, "knobs": {"gain": 7, "bass": 6.5, "mid": 5, "treble": 5.5, "presence": 5.5, "cab_tone": 4.5, "cab_res": 5.5}, "effects": {"reverb": 3.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "low", "basis": "Distorted sections thicken the arpeggiated theme with sustained doom chords."}
+{"artist": "My Dying Bride", "title": "The Dreadful Hours", "part": "Riff", "start": null, "knobs": {"gain": 8, "bass": 7, "mid": 4, "treble": 6, "presence": 6, "cab_tone": 4.5, "cab_res": 6}, "effects": {"reverb": 3, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "Late-era doom production: dense, saturated downtuned guitars with tight low end."}
+{"artist": "My Dying Bride", "title": "The Dreadful Hours", "part": "Clean", "start": null, "knobs": {"gain": 1.5, "bass": 5, "mid": 5, "treble": 6, "presence": 5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 5, "delay": 2, "delay_ms": null, "chorus": 1.5, "wah": 0}, "pickup": "neck", "guitar_type": "humbucker", "confidence": "low", "basis": "Quiet passages use clean, chorused arpeggios between heavy sections."}
+{"artist": "My Dying Bride", "title": "She Is the Dark", "part": "Riff", "start": null, "knobs": {"gain": 8, "bass": 7, "mid": 4, "treble": 6, "presence": 6, "cab_tone": 4.5, "cab_res": 6}, "effects": {"reverb": 3, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "Heavy, mournful riffing with saturated downtuned humbucker tone."}
+{"artist": "My Dying Bride", "title": "My Body, a Funeral", "part": "Riff", "start": null, "knobs": {"gain": 8, "bass": 7, "mid": 4, "treble": 6, "presence": 6, "cab_tone": 4.5, "cab_res": 6}, "effects": {"reverb": 3, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "low", "basis": "Funeral-pace doom chords with thick saturated rhythm tone."}
+{"artist": "My Dying Bride", "title": "Like Gods of the Sun", "part": "Riff", "start": null, "knobs": {"gain": 7, "bass": 6.5, "mid": 5, "treble": 6, "presence": 5.5, "cab_tone": 5, "cab_res": 5.5}, "effects": {"reverb": 3, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "More gothic-rock leaning album; distorted but less crushing guitars with twin melodic lines."}
+{"artist": "My Dying Bride", "title": "Like Gods of the Sun", "part": "Solo", "start": null, "knobs": {"gain": 6.5, "bass": 5.5, "mid": 6.5, "treble": 6, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 3.5, "delay": 2, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "neck", "guitar_type": "humbucker", "confidence": "low", "basis": "Melodic harmony leads over mid-tempo doom."}
+{"artist": "My Dying Bride", "title": "A Kiss to Remember", "found": false}
+{"artist": "My Dying Bride", "title": "The Raven and the Rose", "found": false}
+{"artist": "My Dying Bride", "title": "Your River", "part": "Riff", "start": null, "knobs": {"gain": 7.5, "bass": 7, "mid": 4.5, "treble": 5.5, "presence": 5.5, "cab_tone": 4.5, "cab_res": 6}, "effects": {"reverb": 3, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "low", "basis": "Slow saturated doom riffing typical of the band's 1990s albums."}
+{"artist": "My Dying Bride", "title": "From Darkness Come", "found": false}
+{"artist": "My Dying Bride", "title": "Catherine Blake", "found": false}
+{"artist": "My Dying Bride", "title": "Symphonaire Infernus et Spera Empyrium", "part": "Riff", "start": null, "knobs": {"gain": 8.5, "bass": 7, "mid": 3.5, "treble": 6, "presence": 6, "cab_tone": 4.5, "cab_res": 6}, "effects": {"reverb": 2.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "Early death-doom: rawer, heavily distorted downtuned guitars with death-metal edge."}
+{"artist": "My Dying Bride", "title": "Thy Raven Wings", "found": false}
+{"artist": "Glen Hansard", "title": "Falling Slowly", "part": "Riff", "start": "0:00", "knobs": {"gain": 0.5, "bass": 5.5, "mid": 5, "treble": 6.5, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 2, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": null, "guitar_type": "acoustic", "confidence": "high", "basis": "Strummed and picked acoustic guitar with piano; dry, intimate Once soundtrack recording."}
+{"artist": "Glen Hansard", "title": "When Your Mind's Made Up", "part": "Riff", "start": "0:00", "knobs": {"gain": 1, "bass": 6, "mid": 5, "treble": 6.5, "presence": 5.5, "cab_tone": 5, "cab_res": 5.5}, "effects": {"reverb": 2.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": null, "guitar_type": "acoustic", "confidence": "medium", "basis": "Hard-strummed acoustic that builds in intensity; Hansard's battered acoustic attack."}
+{"artist": "Glen Hansard", "title": "Say It to Me Now", "part": "Riff", "start": "0:00", "knobs": {"gain": 1, "bass": 6, "mid": 5, "treble": 6.5, "presence": 5.5, "cab_tone": 5, "cab_res": 5.5}, "effects": {"reverb": 2.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": null, "guitar_type": "acoustic", "confidence": "medium", "basis": "Aggressive solo acoustic strumming, raw and percussive."}
+{"artist": "Glen Hansard", "title": "Leave", "part": "Riff", "start": "0:00", "knobs": {"gain": 1, "bass": 5.5, "mid": 5, "treble": 6.5, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 2, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": null, "guitar_type": "acoustic", "confidence": "medium", "basis": "Solo acoustic performance with forceful strumming."}
+{"artist": "Glen Hansard", "title": "Lies", "part": "Riff", "start": "0:00", "knobs": {"gain": 0.5, "bass": 5.5, "mid": 5, "treble": 6.5, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 2.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": null, "guitar_type": "acoustic", "confidence": "low", "basis": "Gentle acoustic-led arrangement from the Once soundtrack."}
+{"artist": "Glen Hansard", "title": "Gold", "found": false}
+{"artist": "Glen Hansard", "title": "Love Don't Leave Me Waiting", "part": "Riff", "start": null, "knobs": {"gain": 1, "bass": 5.5, "mid": 5, "treble": 6.5, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 2.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": null, "guitar_type": "acoustic", "confidence": "low", "basis": "Acoustic-driven folk-rock arrangement from Rhythm and Repose."}
+{"artist": "Glen Hansard", "title": "High Hope", "found": false}
+{"artist": "Glen Hansard", "title": "Bird of Sorrow", "found": false}
+{"artist": "Glen Hansard", "title": "Didn't He Ramble", "found": false}
+{"artist": "Glen Hansard", "title": "Her Mercy", "found": false}
+{"artist": "Glen Hansard", "title": "Grace Beneath the Pines", "found": false}
+{"artist": "Glen Hansard", "title": "Winning Streak", "found": false}
+{"artist": "Glen Hansard", "title": "Wedding Ring", "found": false}
+{"artist": "Glen Hansard", "title": "Way Back in the Way Back When", "found": false}
+{"artist": "Soft Machine", "title": "Hazard Profile, Part One", "part": "Riff", "start": "0:00", "knobs": {"gain": 5.5, "bass": 5.5, "mid": 6, "treble": 6, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 2.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "Driving riff in the guitar-led Bundles era with Allan Holdsworth."}
+{"artist": "Soft Machine", "title": "Hazard Profile, Part One", "part": "Solo", "start": null, "knobs": {"gain": 6.5, "bass": 5, "mid": 7, "treble": 6, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 3, "delay": 1.5, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "medium", "basis": "Holdsworth's fluid legato lead: compressed, sustained, mid-forward overdrive."}
+{"artist": "Soft Machine", "title": "Bundles", "part": "Solo", "start": null, "knobs": {"gain": 6.5, "bass": 5, "mid": 7, "treble": 6, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 3, "delay": 1.5, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "low", "basis": "Holdsworth legato fusion lead with smooth sustain."}
+{"artist": "Soft Machine", "title": "Land of the Bag Snake", "part": "Solo", "start": null, "knobs": {"gain": 6.5, "bass": 5, "mid": 7, "treble": 6, "presence": 5.5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 3, "delay": 1, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "low", "basis": "Short Holdsworth showcase with fast, smooth overdriven legato."}
+{"artist": "Soft Machine", "title": "Song of Aeris", "part": "Clean", "start": "0:00", "knobs": {"gain": 1.5, "bass": 5, "mid": 5.5, "treble": 5.5, "presence": 5, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 4.5, "delay": 2, "delay_ms": null, "chorus": 1, "wah": 0}, "pickup": "neck", "guitar_type": "humbucker", "confidence": "low", "basis": "Holdsworth's quiet clean-guitar piece with volume swells and reverb."}
+{"artist": "Soft Machine", "title": "The Man Who Waved at Trains", "found": false}
+{"artist": "Soft Machine", "title": "Out of Season", "found": false}
+{"artist": "Soft Machine", "title": "Facelift", "found": false}
+{"artist": "Soft Machine", "title": "Slightly All the Time", "found": false}
+{"artist": "Soft Machine", "title": "Moon in June", "found": false}
+{"artist": "Soft Machine", "title": "Out-Bloody-Rageous", "found": false}
+{"artist": "Soft Machine", "title": "Teeth", "found": false}
+{"artist": "Soft Machine", "title": "Why Are We Sleeping?", "found": false}
+{"artist": "Soft Machine", "title": "Hope for Happiness", "found": false}
+{"artist": "Soft Machine", "title": "Joy of a Toy", "found": false}
+{"artist": "Enon", "title": "Rubber Car", "part": "Riff", "start": "0:00", "knobs": {"gain": 5.5, "bass": 5.5, "mid": 6, "treble": 6.5, "presence": 6, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 1.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": "humbucker", "confidence": "low", "basis": "Wiry, fuzzy indie-rock guitar riff driving a short, punchy track."}
+{"artist": "Enon", "title": "Knock That Guy Out", "part": "Riff", "start": null, "knobs": {"gain": 5, "bass": 5.5, "mid": 6, "treble": 6.5, "presence": 6, "cab_tone": 5, "cab_res": 5}, "effects": {"reverb": 1.5, "delay": 0, "delay_ms": null, "chorus": 0, "wah": 0}, "pickup": "bridge", "guitar_type": null, "confidence": "low", "basis": "Angular, overdriven post-punk guitar riff."}
+{"artist": "Enon", "title": "Window Display", "found": false}
+{"artist": "Enon", "title": "Cruel", "found": false}
+{"artist": "Enon", "title": "Disposable Parts", "found": false}
+{"artist": "Enon", "title": "Shave", "found": false}
+{"artist": "Enon", "title": "Murder Winter", "found": false}
+{"artist": "Enon", "title": "Come Into", "found": false}
+{"artist": "Enon", "title": "In This City", "found": false}
+{"artist": "Enon", "title": "Daughter in the Fight", "found": false}
+{"artist": "Enon", "title": "Pleasure and Privilege", "found": false}
+{"artist": "Enon", "title": "Mikazuki", "found": false}
+{"artist": "Enon", "title": "Starcastic", "found": false}
+{"artist": "Enon", "title": "Leave It to Rust", "found": false}
+{"artist": "Enon", "title": "Evidence", "found": false}

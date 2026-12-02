@@ -9,9 +9,9 @@ const P = (part: string, o: Partial<PartSettings> = {}): PartSettings => ({ part
 const G = (id: string) => (guitars as { id: string }[]).find((g) => g.id === id) as never;
 
 describe('partTabs', () => {
-  it('orders Riff, Clean, Chorus, Solo, Outro solo; unknown parts last; one tab per part', () => {
+  it('orders Solo, Outro solo, Riff, Clean, Chorus; unknown parts last; one tab per part', () => {
     const tabs = partTabs([P('Solo'), P('Outro solo'), P('Bridge'), P('Clean'), P('Riff'), P('Solo', { gain: 9 })]);
-    expect(tabs.map((t) => t.part)).toEqual(['Riff', 'Clean', 'Solo', 'Outro solo', 'Bridge']);
+    expect(tabs.map((t) => t.part)).toEqual(['Solo', 'Outro solo', 'Riff', 'Clean', 'Bridge']);
     expect(tabs.find((t) => t.part === 'Solo')!.gain).toBe(5); // the first row of a part wins
   });
   it('a song with only a solo opens on the solo', () => expect(partTabs([P('Solo')])[0].part).toBe('Solo'));

@@ -1,0 +1,86 @@
+{"artist":"Cher","title":"Bang Bang (My Baby Shot Me Down)","found":false}
+{"artist":"Cher","title":"Gypsys, Tramps & Thieves","found":false}
+{"artist":"Cher","title":"The Shoop Shoop Song (It's in His Kiss)","found":false}
+{"artist":"Cher","title":"Walking in Memphis","found":false}
+{"artist":"Cher","title":"Half-Breed","found":false}
+{"artist":"Cher","title":"Dark Lady","found":false}
+{"artist":"Cher","title":"Believe","found":false}
+{"artist":"Kurt Cobain","title":"Clean Up Before She Comes","found":false}
+{"artist":"Kurt Cobain","title":"Sea Monkeys","found":false}
+{"artist":"Kurt Cobain","title":"Aberdeen","found":false}
+{"artist":"Phil Collins","title":"I Wish It Would Rain Down","part":"Solo","start":null,"knobs":{"gain":6,"bass":5.5,"mid":7,"treble":6.5,"presence":6,"cab_tone":5.5,"cab_res":5},"effects":{"reverb":3,"delay":2,"chorus":0,"wah":0,"delay_ms":null},"pickup":"neck","guitar_type":"single_coil","confidence":"medium","basis":"Eric Clapton guest lead on Strat; smooth mid-boosted singing tone, moderate drive, light reverb."}
+{"artist":"Phil Collins","title":"I Wish It Would Rain Down","part":"Riff","start":null,"knobs":{"gain":2.5,"bass":5.5,"mid":6,"treble":6.5,"presence":5.5,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":1,"chorus":0,"wah":0,"delay_ms":null},"pickup":"neck+middle","guitar_type":"single_coil","confidence":"low","basis":"Clapton fills behind piano and organ are near-clean with slight edge."}
+{"artist":"Phil Collins","title":"Easy Lover","part":"Riff","start":"0:00","knobs":{"gain":6.5,"bass":5.5,"mid":6,"treble":7,"presence":6.5,"cab_tone":5.5,"cab_res":4.5},"effects":{"reverb":3,"delay":1.5,"chorus":2,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"medium","basis":"Daryl Stuermer's driving 80s distorted riff, bright and compressed with light chorus."}
+{"artist":"Phil Collins","title":"Easy Lover","part":"Solo","start":null,"knobs":{"gain":7.5,"bass":5,"mid":6.5,"treble":7,"presence":6.5,"cab_tone":5.5,"cab_res":4.5},"effects":{"reverb":3.5,"delay":3,"chorus":1.5,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"medium","basis":"Stuermer's fast saturated 80s lead with audible delay ambience."}
+{"artist":"Phil Collins","title":"In the Air Tonight","part":"Clean","start":"0:00","knobs":{"gain":1,"bass":4.5,"mid":5,"treble":6.5,"presence":5,"cab_tone":5,"cab_res":5},"effects":{"reverb":6,"delay":5,"chorus":3,"wah":0,"delay_ms":null},"pickup":null,"guitar_type":null,"confidence":"low","basis":"Sparse treated guitar textures sit in a cavernous ambient mix; heavy reverb and delay."}
+{"artist":"Phil Collins","title":"Sussudio","part":"Riff","start":null,"knobs":{"gain":1.5,"bass":4.5,"mid":5.5,"treble":7.5,"presence":6,"cab_tone":5.5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":1.5,"wah":0,"delay_ms":null},"pickup":"middle","guitar_type":"single_coil","confidence":"low","basis":"Clean compressed funk muted stabs under the horn section, bright 80s pop mix."}
+{"artist":"Phil Collins","title":"Something Happened on the Way to Heaven","part":"Riff","start":null,"knobs":{"gain":1.5,"bass":4.5,"mid":5.5,"treble":7.5,"presence":6,"cab_tone":5.5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":2,"wah":0,"delay_ms":null},"pickup":"bridge+middle","guitar_type":"single_coil","confidence":"low","basis":"Clean funk rhythm chops with chorus sheen in a horn-driven arrangement."}
+{"artist":"Phil Collins","title":"Two Hearts","part":"Riff","start":null,"knobs":{"gain":2.5,"bass":5,"mid":6,"treble":7,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":2.5,"delay":0,"chorus":1,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Motown-style bright rhythm strums, slightly edged clean."}
+{"artist":"Phil Collins","title":"You Can't Hurry Love","part":"Riff","start":null,"knobs":{"gain":2,"bass":5,"mid":6,"treble":6.5,"presence":5.5,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge+middle","guitar_type":"single_coil","confidence":"low","basis":"Supremes-style clean backbeat rhythm guitar with room reverb."}
+{"artist":"Phil Collins","title":"Another Day in Paradise","part":"Clean","start":null,"knobs":{"gain":1,"bass":5,"mid":5,"treble":6.5,"presence":5.5,"cab_tone":5,"cab_res":5},"effects":{"reverb":4,"delay":2,"chorus":3,"wah":0,"delay_ms":null},"pickup":"neck+middle","guitar_type":"single_coil","confidence":"low","basis":"Soft clean chorused fills behind synth pads."}
+{"artist":"Phil Collins","title":"Don't Lose My Number","part":"Riff","start":null,"knobs":{"gain":5,"bass":5.5,"mid":5.5,"treble":7,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":1,"chorus":2,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"low","basis":"Light 80s crunch rhythm with chorus behind the keyboard hook."}
+{"artist":"Phil Collins","title":"I Don't Care Anymore","found":false}
+{"artist":"Phil Collins","title":"Take Me Home","found":false}
+{"artist":"Phil Collins","title":"Against All Odds (Take a Look at Me Now)","found":false}
+{"artist":"Phil Collins","title":"One More Night","found":false}
+{"artist":"Phil Collins","title":"Do You Remember?","found":false}
+{"artist":"Mick Jagger","title":"Just Another Night","part":"Riff","start":null,"knobs":{"gain":4.5,"bass":5,"mid":6,"treble":7,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":1,"chorus":1,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Bright 80s crunch rhythm guitar under the vocal."}
+{"artist":"Mick Jagger","title":"Just Another Night","part":"Solo","start":null,"knobs":{"gain":6.5,"bass":5,"mid":6.5,"treble":7,"presence":6.5,"cab_tone":5.5,"cab_res":5},"effects":{"reverb":3,"delay":2,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"medium","basis":"Jeff Beck's guest lead: Strat with vocal bends and moderate overdrive."}
+{"artist":"Mick Jagger","title":"Lucky in Love","part":"Riff","start":null,"knobs":{"gain":5,"bass":5,"mid":6,"treble":7,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":1,"chorus":1,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Jeff Beck-era She's the Boss production; bright crunch rhythm."}
+{"artist":"Mick Jagger","title":"Throwaway","part":"Riff","start":null,"knobs":{"gain":5.5,"bass":5.5,"mid":6,"treble":7,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":1,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Primitive Cool rocker with Jeff Beck guitar; mid-gain bright crunch."}
+{"artist":"Mick Jagger","title":"God Gave Me Everything","part":"Riff","start":"0:00","knobs":{"gain":7,"bass":6,"mid":6.5,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":4.5},"effects":{"reverb":1.5,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"medium","basis":"Lenny Kravitz-produced raw, dry fuzzy riff with thick mids."}
+{"artist":"Mick Jagger","title":"Memo from Turner","part":"Riff","start":null,"knobs":{"gain":4,"bass":5.5,"mid":6.5,"treble":6.5,"presence":5.5,"cab_tone":5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Ry Cooder slide over gritty blues-rock backing, mid-forward light overdrive."}
+{"artist":"Mick Jagger","title":"Don't Tear Me Up","part":"Riff","start":null,"knobs":{"gain":5,"bass":5.5,"mid":6,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":0,"chorus":0.5,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"low","basis":"Stones-like mid-gain rhythm on Wandering Spirit."}
+{"artist":"Mick Jagger","title":"Old Habits Die Hard","part":"Riff","start":"0:00","knobs":{"gain":0.5,"bass":5,"mid":5.5,"treble":7,"presence":5.5,"cab_tone":5.5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":null,"guitar_type":"acoustic","confidence":"medium","basis":"Acoustic strummed rhythm from the Alfie soundtrack with Dave Stewart."}
+{"artist":"Mick Jagger","title":"Eazy Sleazy","part":"Riff","start":"0:00","knobs":{"gain":6,"bass":5.5,"mid":6,"treble":7,"presence":6.5,"cab_tone":5,"cab_res":4.5},"effects":{"reverb":1.5,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"low","basis":"Garage-rock crunch riff with Dave Grohl; dry and punchy."}
+{"artist":"Mick Jagger","title":"Let's Work","part":"Riff","start":null,"knobs":{"gain":3,"bass":5,"mid":5.5,"treble":7,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":2.5,"delay":0,"chorus":1,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Clean-edged funk-rock rhythm under 80s dance production."}
+{"artist":"Mick Jagger","title":"Dancing in the Street","found":false}
+{"artist":"Mick Jagger","title":"Sweet Thing","found":false}
+{"artist":"Mick Jagger","title":"Ruthless People","found":false}
+{"artist":"Mick Jagger","title":"Wired All Night","found":false}
+{"artist":"Mick Jagger","title":"Charmed Life","found":false}
+{"artist":"Ryan Gosling","title":"I'm Just Ken","part":"Riff","start":null,"knobs":{"gain":7,"bass":6,"mid":6,"treble":7,"presence":6.5,"cab_tone":5,"cab_res":4.5},"effects":{"reverb":3,"delay":1.5,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"medium","basis":"80s power-ballad hard-rock rhythm guitars in the Mark Ronson production."}
+{"artist":"Ryan Gosling","title":"I'm Just Ken","part":"Solo","start":null,"knobs":{"gain":7.5,"bass":5.5,"mid":6.5,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":3,"chorus":0,"wah":0,"delay_ms":null},"pickup":"neck","guitar_type":"humbucker","confidence":"medium","basis":"Slash plays the lead; Les Paul neck-pickup tone with Marshall-style drive."}
+{"artist":"Ryan Gosling","title":"City of Stars","found":false}
+{"artist":"Ryan Gosling","title":"A Lovely Night","found":false}
+{"artist":"Ryan Gosling","title":"In the Room Where You Sleep","found":false}
+{"artist":"Ryan Gosling","title":"My Body's a Zombie for You","found":false}
+{"artist":"Ryan Gosling","title":"Pa Pa Power","found":false}
+{"artist":"Ryan Gosling","title":"Werewolf Heart","found":false}
+{"artist":"Ryan Gosling","title":"Name in Stone","found":false}
+{"artist":"John Cale","title":"Fear Is a Man's Best Friend","part":"Riff","start":null,"knobs":{"gain":5.5,"bass":5.5,"mid":6.5,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Driving mid-gain rock rhythm on Fear; raw mid-70s production."}
+{"artist":"John Cale","title":"Gun","part":"Riff","start":null,"knobs":{"gain":6,"bass":5.5,"mid":6,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"low","basis":"Repetitive distorted groove with Phil Manzanera on guitar."}
+{"artist":"John Cale","title":"Gun","part":"Solo","start":null,"knobs":{"gain":7.5,"bass":5,"mid":6.5,"treble":7,"presence":6.5,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":3,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"low","basis":"Manzanera's long, treated, noisy lead section."}
+{"artist":"John Cale","title":"Pablo Picasso","part":"Riff","start":null,"knobs":{"gain":6,"bass":5.5,"mid":6.5,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"low","basis":"Helen of Troy cover with Chris Spedding; aggressive crunch rhythm."}
+{"artist":"John Cale","title":"Paris 1919","found":false}
+{"artist":"John Cale","title":"Hallelujah","found":false}
+{"artist":"John Cale","title":"Child's Christmas in Wales","found":false}
+{"artist":"John Cale","title":"Ship of Fools","found":false}
+{"artist":"John Cale","title":"Heartbreak Hotel","found":false}
+{"artist":"John Cale","title":"Guts","found":false}
+{"artist":"John Cale","title":"Dirty Ass Rock 'n' Roll","found":false}
+{"artist":"John Cale","title":"Leaving It Up to You","found":false}
+{"artist":"John Cale","title":"Helen of Troy","found":false}
+{"artist":"John Cale","title":"Dying on the Vine","found":false}
+{"artist":"John Cale","title":"Close Watch","found":false}
+{"artist":"Yoko Ono","title":"Why","part":"Riff","start":"0:00","knobs":{"gain":8,"bass":6,"mid":5.5,"treble":7,"presence":6.5,"cab_tone":5,"cab_res":4.5},"effects":{"reverb":2,"delay":1,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"medium","basis":"John Lennon's heavily distorted, frantic guitar on Yoko Ono/Plastic Ono Band."}
+{"artist":"Yoko Ono","title":"Walking on Thin Ice","part":"Riff","start":null,"knobs":{"gain":5,"bass":5,"mid":5.5,"treble":7,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":2,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"New-wave dance-rock rhythm; Lennon's final session guitar."}
+{"artist":"Yoko Ono","title":"Walking on Thin Ice","part":"Solo","start":null,"knobs":{"gain":7,"bass":5,"mid":6,"treble":7,"presence":6.5,"cab_tone":5,"cab_res":5},"effects":{"reverb":3,"delay":3,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Lennon's feedback-laden lead fragments."}
+{"artist":"Yoko Ono","title":"Don't Worry Kyoko (Mummy's Only Looking for Her Hand in the Snow)","part":"Riff","start":null,"knobs":{"gain":7,"bass":5.5,"mid":6.5,"treble":7,"presence":6.5,"cab_tone":5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Clapton and Lennon's raw driving distorted riff, Plastic Ono Band era."}
+{"artist":"Yoko Ono","title":"Mind Train","part":"Riff","start":null,"knobs":{"gain":6,"bass":5.5,"mid":6,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":2,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"single_coil","confidence":"low","basis":"Hypnotic grinding distorted groove from Fly."}
+{"artist":"Yoko Ono","title":"Move On Fast","part":"Riff","start":null,"knobs":{"gain":6,"bass":5.5,"mid":6,"treble":6.5,"presence":6,"cab_tone":5,"cab_res":5},"effects":{"reverb":2.5,"delay":0,"chorus":0,"wah":0,"delay_ms":null},"pickup":"bridge","guitar_type":"humbucker","confidence":"low","basis":"Elephant's Memory rock backing on Approximately Infinite Universe; mid-gain."}
+{"artist":"Yoko Ono","title":"Kiss Kiss Kiss","found":false}
+{"artist":"Yoko Ono","title":"Death of Samantha","found":false}
+{"artist":"Yoko Ono","title":"Sisters O Sisters","found":false}
+{"artist":"Yoko Ono","title":"Yang Yang","found":false}
+{"artist":"Yoko Ono","title":"Mrs. Lennon","found":false}
+{"artist":"Yoko Ono","title":"Midsummer New York","found":false}
+{"artist":"Yoko Ono","title":"Every Man Has a Woman Who Loves Him","found":false}
+{"artist":"Алла Пугачёва","title":"Миллион алых роз","found":false}
+{"artist":"Алла Пугачёва","title":"Арлекино","found":false}
+{"artist":"Алла Пугачёва","title":"Айсберг","found":false}
+{"artist":"Алла Пугачёва","title":"Позови меня с собой","found":false}
+{"artist":"Алла Пугачёва","title":"Без меня","found":false}
+{"artist":"Алла Пугачёва","title":"Маэстро","found":false}
+{"artist":"Алла Пугачёва","title":"Женщина, которая поёт","found":false}
+{"artist":"Алла Пугачёва","title":"Даром преподаватели ваши время со мною тратили","found":false}

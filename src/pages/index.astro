@@ -14,8 +14,17 @@ import { photoOf } from '@/lib/photos';
 
 const quiet = <T,>(p: Promise<T>, what: string) => p.catch((e: Error) => { console.error(`home ${what} failed:`, e.message); return null; });
 const [stats, artists, fresh, opts] = await Promise.all([
-  quiet(catalogStats(), 'stats'), quiet(listArtists({ limit: 12 }), 'artists'), quiet(newReleases(8), 'new'), quiet(browseOptions(), 'genres'),
+  quiet(catalogStats(), 'stats'), quiet(listArtists({ limit: 120 }), 'artists'), quiet(newReleases(8), 'new'), quiet(browseOptions(), 'genres'),
 ]);
+// "Popular guitar artists": the catalog ranks by fame and its genre tags are loose (Lana Del Rey, Cher and Demi Lovato
+// pass as rock), so the home row keeps only guitar-led acts, most famous first.
+const GUITAR_ACTS = new Set(['The Beatles', 'The Rolling Stones', 'Jimi Hendrix', 'Led Zeppelin', 'Queen', 'Metallica', 'Pink Floyd',
+  'AC/DC', 'Nirvana', 'Red Hot Chili Peppers', 'Iron Maiden', 'Ozzy Osbourne', 'Black Sabbath', 'Guns N’ Roses', "Guns N' Roses", 'Eagles',
+  'Eric Clapton', 'Van Halen', 'Foo Fighters', 'Green Day', 'Deep Purple', 'The Who', 'Radiohead', 'Santana', 'Stevie Ray Vaughan',
+  'Dire Straits', 'Pearl Jam', 'The Doors', 'Linkin Park', 'Slash', 'Kiss', 'Aerosmith', 'Rush', 'Megadeth', 'Slayer', 'Pantera',
+  'Muse', 'The White Stripes', 'Arctic Monkeys', 'Fleetwood Mac', 'Lynyrd Skynyrd', 'B.B. King', 'Chuck Berry', 'Judas Priest',
+  'Def Leppard', 'Bon Jovi', 'The Smiths', 'Rage Against the Machine', 'System of a Down', 'Soundgarden', 'Alice in Chains']);
+const guitarArtists = artists ? artists.items.filter((a) => GUITAR_ACTS.has(a.name)).slice(0, 12) : [];
 const k = (n: number) => (n >= 1000 ? `${Math.floor(n / 1000)}K+` : String(n));
 const heroStats: Stat[] = stats
   ? [
@@ -46,11 +55,11 @@ const TOOLS = [
   <AmpHero variant="tweed" stats={heroStats} phone="/assets/shots/result-amp@2x.webp" wall={wall} />
 
   <div class="wrap">
-    {artists && artists.items.length > 0 && (
+    {guitarArtists.length > 0 && (
       <section class="section">
         <div class="section-head"><div><h2>Popular guitar artists</h2><p>Every album, EP and single.</p></div><a class="see-all" href="/artists">All artists</a></div>
         <ul class="artist-row" data-stagger>
-          {artists.items.map((a) => {
+          {guitarArtists.map((a) => {
             const ph = photoOf(a.mbid);
             return (
               <li><a href={artistPath(a)}>

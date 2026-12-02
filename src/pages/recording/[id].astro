@@ -1,6 +1,6 @@
 ---
 // A catalog recording (album tracks, artist songs, browse and search link here). One Apple Music lookup by the
-// recording's ISRC (else title + artist), cached at the edge by lib/apple, then a redirect to /song/<apple id>.
+// recording's ISRC, then title + artist when that misses, cached at the edge by lib/apple, then a redirect to /song/<apple id>.
 // No Apple match: a plain page from our catalog (title, artist, album, length, credits).
 import Base from '@/layouts/Base.astro';
 import Art from '@/components/Art.astro';
@@ -19,7 +19,7 @@ let song: Song | null = null;
 try {
   const given = Astro.url.searchParams.get('isrc');
   for (const isrc of [given, ...rec.isrcs].filter((x): x is string => !!x).slice(0, 2)) if ((song = await songByIsrc(isrc))) break;
-  if (!song && !rec.isrcs.length) {
+  if (!song) { // ISRC missed (remasters get new ISRCs): fall back to title + artist
     const want = normTitle(rec.title), who = normArtist(rec.credit);
     song = (await searchSongs(`${rec.title} ${rec.credit}`, 10)).find((s) => normTitle(s.name) === want && normArtist(s.artist).includes(who.split(' ')[0])) ?? null;
   }
