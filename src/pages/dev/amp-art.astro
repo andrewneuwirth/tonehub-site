@@ -1,0 +1,30 @@
+---
+// Dev preview of AmpArt for the owner's approval: two amps at card and large size. Not linked, not indexed.
+import Base from '@/layouts/Base.astro';
+import AmpArt from '@/components/amp/AmpArt.astro';
+import { ampBySlug } from '@/lib/amp/gear';
+
+export const prerender = true;
+const amps = ['marshall-1959slp-super-lead', 'fender-65-deluxe-reverb', 'vox-ac30c2', 'boss-katana-50-mkii', 'ampeg-rocket-bass-rb-108', 'yamaha-thr10'].map((s) => ampBySlug(s)!);
+---
+<Base title="AmpArt preview · ToneHub" description="AmpArt preview" noindex>
+  <div class="wrap">
+    <header class="page-head"><h1>AmpArt preview</h1></header>
+    {amps.map((a) => (
+      <section class="dv-row">
+        <h2>{a.brand} {a.model} <small>{a.illustration} · {a.finish}</small></h2>
+        <div class="dv-sizes">
+          <div class="dv-card"><AmpArt slug={a.slug} brand={a.brand} model={a.model} illustration={a.illustration} finish={a.finish} knobs={a.panel} tech={a.tech} /></div>
+          <div class="dv-large"><AmpArt slug={a.slug} brand={a.brand} model={a.model} illustration={a.illustration} finish={a.finish} knobs={a.panel} tech={a.tech} size="hero" /></div>
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .dv-row { margin-top: 32px; }
+  .dv-row h2 { font-size: 22px; } .dv-row small { font: 600 14px var(--font); color: var(--muted); }
+  .dv-sizes { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; }
+  .dv-card { width: 260px; padding: 10px; border-radius: var(--radius); background: var(--surface2); }
+  .dv-large { width: min(720px, 100%); }
+</style>

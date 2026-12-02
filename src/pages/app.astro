@@ -1,0 +1,200 @@
+---
+// The old marketing page (legacy/index.html), now the "The app" tab.
+import Base from '@/layouts/Base.astro';
+import AppStoreBadge from '@/components/AppStoreBadge.astro';
+---
+<Base legacy title={'ToneHub: Get the tone. Learn the song.'} description={'ToneHub is a guitar app for iPhone. Hear a song, get its tone on your own amp, then learn it with tabs, loops, a tuner and more.'} mainClass="">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <h1 id="hero-title">Get the tone. <span class="accent">Learn the song.</span></h1>
+        <p class="lede">Play ToneHub a song. Get its tone on your amp, then learn it.</p>
+        <p class="free-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Free forever. No ads, ever.</p>
+        <div class="cta-row">
+          <AppStoreBadge height={52} />
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="phone front">
+          <img src="/assets/shots/songs.webp?v=1df4ff29" srcset="/assets/shots/songs.webp?v=1df4ff29 640w, /assets/shots/songs@2x.webp?v=1df4ff29 1280w" sizes="(min-width: 900px) 316px, 58vw" width="640" height="1206" alt="The Songs screen in ToneHub: a What's Playing? card to listen and match a tone, a search field for songs or YouTube, Recent songs with a saved tone, and songs to start with." fetchpriority="high">
+        </div>
+        <div class="phone back">
+          <img src="/assets/shots/result.webp?v=1df4ff29" srcset="/assets/shots/result.webp?v=1df4ff29 640w, /assets/shots/result@2x.webp?v=1df4ff29 1280w" sizes="(min-width: 900px) 272px, 50vw" width="640" height="1206" alt="A match result for Everlong: Gain 7.5, Bass 6, Mid 4.5 and Treble 6.5, with a Close match badge.">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="features-title">Everything for guitar. One app.</h2>
+      </div>
+      <ul class="car-chips" aria-label="Jump to">
+        <li><button type="button" data-jump="match" aria-pressed="true">Match</button></li>
+        <li><button type="button" data-jump="learn" aria-pressed="false">Learn</button></li>
+        <li><button type="button" data-jump="play" aria-pressed="false">Play</button></li>
+        <li><button type="button" data-jump="practice" aria-pressed="false">Practice</button></li>
+      </ul>
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-label="ToneHub features">
+        <ul class="car-track" tabindex="0" aria-label="Features. Use the arrow keys to move between slides.">
+          <li class="slide" id="f-songs" data-group="match" role="group" aria-roledescription="slide" aria-label="1 of 15: What&#39;s playing?">
+            <div class="phone"><img src="/assets/shots/songs.webp?v=1df4ff29" srcset="/assets/shots/songs.webp?v=1df4ff29 640w, /assets/shots/songs@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206"  alt="The Songs screen: a What's Playing? card to listen and match a tone, a search field for songs or YouTube, and Recent songs, one with a saved tone."></div>
+            <h3>What's playing?</h3>
+            <p>Let it listen, or use a file.</p>
+          </li>
+          <li class="slide" id="f-listen" data-group="match" role="group" aria-roledescription="slide" aria-label="2 of 15: Just let it listen">
+            <div class="phone"><img src="/assets/shots/listen.webp?v=1df4ff29" srcset="/assets/shots/listen.webp?v=1df4ff29 640w, /assets/shots/listen@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206"  alt="The What's Playing? screen: play the song out loud with the phone near the speaker, a Start listening button and a Use a file link."></div>
+            <h3>Just let it listen</h3>
+            <p>Hold your phone near the speaker.</p>
+          </li>
+          <li class="slide" id="f-result" data-group="match" role="group" aria-roledescription="slide" aria-label="3 of 15: Your amp, dialed in">
+            <div class="phone"><img src="/assets/shots/result.webp?v=1df4ff29" srcset="/assets/shots/result.webp?v=1df4ff29 640w, /assets/shots/result@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206"  alt="A match result: Gain 7.5, Bass 6, Mid 4.5 and Treble 6.5, a Close match badge, Hear it, and What we heard versus Your tone."></div>
+            <h3>Your amp, dialed in</h3>
+            <p>Settings in your amp's own knobs.</p>
+          </li>
+          <li class="slide" id="f-song" data-group="learn" role="group" aria-roledescription="slide" aria-label="4 of 15: One page per song">
+            <div class="phone"><img src="/assets/shots/song.webp?v=1df4ff29" srcset="/assets/shots/song.webp?v=1df4ff29 640w, /assets/shots/song@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206"  alt="A song page for Everlong with a preview, Match this song, Practice, the saved Main riff tone, and Tuner, Key and Tabs rows."></div>
+            <h3>One page per song</h3>
+            <p>Tuning, key, tempo and tabs.</p>
+          </li>
+          <li class="slide" id="f-playalong" data-group="learn" role="group" aria-roledescription="slide" aria-label="5 of 15: Play along, slow it down">
+            <div class="phone"><img src="/assets/shots/playalong.webp?v=1df4ff29" srcset="/assets/shots/playalong.webp?v=1df4ff29 640w, /assets/shots/playalong@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="Practice mode with the song's YouTube video, your saved tone, Loop a part, and speed buttons for 0.5×, 0.75× and 1×."></div>
+            <h3>Play along, slow it down</h3>
+            <p>Loop a part at 0.5× or 0.75×.</p>
+          </li>
+          <li class="slide" id="f-tabs" data-group="learn" role="group" aria-roledescription="slide" aria-label="6 of 15: Tabs in one tap">
+            <div class="phone"><img src="/assets/shots/tabs.webp?v=1df4ff29" srcset="/assets/shots/tabs.webp?v=1df4ff29 640w, /assets/shots/tabs@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The Tabs sheet with Songsterr, Ultimate Guitar and a YouTube guitar lesson."></div>
+            <h3>Tabs in one tap</h3>
+            <p>Songsterr, Ultimate Guitar and lessons.</p>
+          </li>
+          <li class="slide" id="f-play" data-group="play" role="group" aria-roledescription="slide" aria-label="7 of 15: Plug in and play">
+            <div class="phone"><img src="/assets/shots/play.webp?v=1df4ff29" srcset="/assets/shots/play.webp?v=1df4ff29 640w, /assets/shots/play@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The Play screen: ToneHub's amp set to Clean with Gain, Bass, Mid and Treble knobs, plus Tuner and Effects."></div>
+            <h3>Plug in and play</h3>
+            <p>A real amp, right on your iPhone.</p>
+          </li>
+          <li class="slide" id="f-effects" data-group="play" role="group" aria-roledescription="slide" aria-label="8 of 15: A full pedalboard">
+            <div class="phone"><img src="/assets/shots/effects.webp?v=1df4ff29" srcset="/assets/shots/effects.webp?v=1df4ff29 640w, /assets/shots/effects@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The Effects screen with presets on top and Compressor and Chorus switched on, each with its own knobs."></div>
+            <h3>A full pedalboard</h3>
+            <p>Compressor, drive, chorus, delay, reverb.</p>
+          </li>
+          <li class="slide" id="f-tuner" data-group="practice" role="group" aria-roledescription="slide" aria-label="9 of 15: Tune up fast">
+            <div class="phone"><img src="/assets/shots/tuner.webp?v=1df4ff29" srcset="/assets/shots/tuner.webp?v=1df4ff29 640w, /assets/shots/tuner@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The tuner in standard tuning, with Capo and Strobe options, a needle gauge and the six strings."></div>
+            <h3>Tune up fast</h3>
+            <p>Strobe, capo and alternate tunings.</p>
+          </li>
+          <li class="slide" id="f-metronome" data-group="practice" role="group" aria-roledescription="slide" aria-label="10 of 15: Keep perfect time">
+            <div class="phone"><img src="/assets/shots/metronome.webp?v=1df4ff29" srcset="/assets/shots/metronome.webp?v=1df4ff29 640w, /assets/shots/metronome@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The metronome at 120 BPM with four beats, Tap tempo and a Start button."></div>
+            <h3>Keep perfect time</h3>
+            <p>Tap tempo and accents.</p>
+          </li>
+          <li class="slide" id="f-looper" data-group="practice" role="group" aria-roledescription="slide" aria-label="11 of 15: Loop and layer">
+            <div class="phone"><img src="/assets/shots/looper.webp?v=1df4ff29" srcset="/assets/shots/looper.webp?v=1df4ff29 640w, /assets/shots/looper@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The Looper: Make a loop, a record button, and a Free or Bars loop length."></div>
+            <h3>Loop and layer</h3>
+            <p>Record a few bars, play over them.</p>
+          </li>
+          <li class="slide" id="f-recorder" data-group="practice" role="group" aria-roledescription="slide" aria-label="12 of 15: Record your takes">
+            <div class="phone"><img src="/assets/shots/recorder.webp?v=1df4ff29" srcset="/assets/shots/recorder.webp?v=1df4ff29 640w, /assets/shots/recorder@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The Recorder with a Plug in to record card and a Connect button."></div>
+            <h3>Record your takes</h3>
+            <p>Every idea, saved.</p>
+          </li>
+          <li class="slide" id="f-fretboard" data-group="practice" role="group" aria-roledescription="slide" aria-label="13 of 15: Learn the fretboard">
+            <div class="phone"><img src="/assets/shots/fretboard.webp?v=1df4ff29" srcset="/assets/shots/fretboard.webp?v=1df4ff29 640w, /assets/shots/fretboard@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The Fretboard in A minor pentatonic, position 1, with notes on the neck and Listen with the mic."></div>
+            <h3>Learn the fretboard</h3>
+            <p>Scales and shapes, all up the neck.</p>
+          </li>
+          <li class="slide" id="f-ear" data-group="practice" role="group" aria-roledescription="slide" aria-label="14 of 15: Train your ear">
+            <div class="phone"><img src="/assets/shots/ear.webp?v=1df4ff29" srcset="/assets/shots/ear.webp?v=1df4ff29 640w, /assets/shots/ear@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="Ear training on Intervals: a Play button and answers Major 3rd, 4th, 5th and Octave."></div>
+            <h3>Train your ear</h3>
+            <p>Intervals, chords and keys.</p>
+          </li>
+          <li class="slide" id="f-drills" data-group="practice" role="group" aria-roledescription="slide" aria-label="15 of 15: Technique drills">
+            <div class="phone"><img src="/assets/shots/drills.webp?v=1df4ff29" srcset="/assets/shots/drills.webp?v=1df4ff29 640w, /assets/shots/drills@2x.webp?v=1df4ff29 1280w" sizes="276px" width="640" height="1206" loading="lazy" alt="The Drills list: Alternate picking, Legato, Bends, String skipping and Palm muting."></div>
+            <h3>Technique drills</h3>
+            <p>Picking, legato, bends and more.</p>
+          </li>
+        </ul>
+        <div class="car-nav">
+          <div class="car-dots" role="group" aria-label="Choose a page"></div>
+          <div class="car-arrows">
+            <button type="button" class="car-prev" aria-label="Previous features"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button type="button" class="car-next" aria-label="Next features"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          </div>
+        </div>
+        <p class="sr-only" aria-live="polite" id="car-status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="how-grid">
+        <div>
+          <div class="section-head">
+            <h2 id="how-title">How Match works</h2>
+            <p>Three steps from song to sound.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="tile teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v4"/></svg></span>
+              <div><h3><span class="num">1</span>Play it</h3><p>Let it listen, or trim a file to the part.</p></div>
+            </li>
+            <li>
+              <span class="tile teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0"/></svg></span>
+              <div><h3><span class="num">2</span>Match it</h3><p>ToneHub hears the tone and finds the settings.</p></div>
+            </li>
+            <li>
+              <span class="tile teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="m12 13 3.5-4M5 21h14"/></svg></span>
+              <div><h3><span class="num">3</span>Play it on your amp</h3><p>Set your amp's own knobs and play.</p></div>
+            </li>
+          </ol>
+        </div>
+        <div class="how-art">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="phone">
+            <img src="/assets/shots/result-amp.webp?v=1df4ff29" srcset="/assets/shots/result-amp.webp?v=1df4ff29 640w, /assets/shots/result-amp@2x.webp?v=1df4ff29 1280w" sizes="(min-width: 900px) 306px, 70vw" width="640" height="1206" loading="lazy" alt="A match result for Everlong on a Katana 50: Amp Type Brown, Gain 3.5, Bass 6, Middle 4.5 and Treble 7, with suggested effects.">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="free" aria-labelledby="free-title">
+    <div class="wrap">
+      <div class="free-band">
+        <h2 id="free-title">Free forever. <span>No ads, ever.</span></h2>
+        <ul class="free-points">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>No ads</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Nothing to unlock</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Every feature included</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">FAQ</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does Match work with my amp?</summary>
+          <p>Yes. Pick your amp and you get settings in its own knobs.</p>
+        </details>
+        <details>
+          <summary>Do I need an audio interface?</summary>
+          <p>Only to play through ToneHub's amp. Everything else uses your iPhone's mic.</p>
+        </details>
+        <details>
+          <summary>Is my audio uploaded?</summary>
+          <p>No. Audio stays on your iPhone. See the <a href="/privacy">Privacy Policy</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</Base>
+<script is:inline src="/assets/carousel.js" defer></script>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /search
+Disallow: /img/
+
+Sitemap: https://tonehub.app/sitemap.xml

@@ -1,0 +1,121 @@
+---
+// A scale's page: the whole neck (the app's fretboard), its notes and intervals, the chords in it, and the same scale in
+// other keys. Fully computed from lib/theory.ts, so every page is built ahead.
+import Base from '@/layouts/Base.astro';
+import BackLink from '@/components/BackLink.astro';
+import Fretboard from '@/components/Fretboard.svelte';
+import {
+  SHAPES, SHAPE_IDS, chordsFor, degreeLabel, fretNotes, intervalName, noteName, positions, sameNotes, scalePath, scaleSlug,
+  scaleTitle, shapeTonic, spelled, type ShapeId,
+} from '@/lib/theory';
+
+export const prerender = true;
+export function getStaticPaths() {
+  return SHAPE_IDS.flatMap((shape) => Array.from({ length: 12 }, (_, root) => ({ params: { slug: scaleSlug(shape, root) }, props: { shape, root } })));
+}
+const { shape, root } = Astro.props as { shape: ShapeId; root: number };
+const d = SHAPES[shape];
+const title = scaleTitle(shape, root);
+const tonic = noteName(shapeTonic(shape, root));
+const notes = spelled(shape, root).map(noteName);
+const degrees = d.intervals.map((iv) => degreeLabel(shape, iv));
+const boxes = positions(shape, root);
+const chords = chordsFor(shape, root);
+const same = sameNotes(shape, root);
+const posName = d.intervals.length === 7 ? 'three-notes-per-string patterns' : 'boxes';
+const TOC = [['neck', 'On the fretboard'], ['notes', 'Notes and intervals'], ['chords', 'Chords'], ...(same.length ? [['same', 'Same notes']] : []), ['keys', 'Other keys'], ['scales', `Other scales on ${tonic}`]];
+---
+<Base title={`${title} scale: guitar fretboard, notes and chords · ToneHub`} description={`${title} scale on guitar: ${notes.join(' ')}. Fretboard diagram in standard tuning with ${boxes.length} positions, intervals and the chords in the scale.`}>
+  <section class="song-hero scale-hero">
+    <div class="wrap">
+      <div>
+        <p class="crumbs"><BackLink href="/scales" label="Scales" /></p>
+        <h1>{title}</h1>
+        <p class="by">{d.intervals.length} notes · {degrees.join(' ')}</p>
+        <ol class="note-row" aria-label="Notes">
+          {notes.map((n, i) => <li class:list={[i === 0 && 'root']}><b>{n}</b><span>{degrees[i]}</span></li>)}
+        </ol>
+      </div>
+      <aside class="side-card">
+        <h2>Same scale, other keys</h2>
+        <nav class="keys" aria-label={`${d.title} in other keys`}>
+          {Array.from({ length: 12 }, (_, r) => <a href={scalePath(shape, r)} aria-current={r === root ? 'page' : undefined}>{noteName(shapeTonic(shape, r))}</a>)}
+        </nav>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap song-body">
+    <nav class="toc" aria-label="On this page">
+      <div class="mini"><span class="cover-ph mini-ph">{tonic}</span><div><b>{title}</b><span>{notes.join(' ')}</span></div></div>
+      <h4>On this page</h4>
+      {TOC.map(([href, label]) => <a href={`#${href}`}>{label}</a>)}
+    </nav>
+
+    <div>
+      <section class="block" id="neck">
+        <div class="block-head"><h2>On the fretboard</h2><span>Standard tuning · frets 0–15 · {boxes.length} {posName}</span></div>
+        <div class="panel">
+          <Fretboard client:visible notes={fretNotes(shape, root)} positions={boxes} title={title} />
+          <p class="legend"><span class="lg-root"></span>Root ({tonic}) <span class="lg-note"></span>Other notes</p>
+        </div>
+      </section>
+
+      <section class="block" id="notes">
+        <div class="block-head"><h2>Notes and intervals</h2><span>From {tonic}</span></div>
+        <div class="panel flush">
+          <table class="tbl">
+            <thead><tr><th>Degree</th><th>Note</th><th>Interval</th><th class="num">Semitones</th></tr></thead>
+            <tbody>
+              {d.intervals.map((iv, i) => <tr><td><b>{degrees[i]}</b></td><td>{notes[i]}</td><td>{intervalName(degrees[i])}</td><td class="num">{iv}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block" id="chords">
+        <div class="block-head"><h2>Chords</h2><span>{d.intervals.length === 7 ? 'Built on each degree' : `Using only the notes of ${title}`}</span></div>
+        <div class="panel">
+          {chords.triads.length > 0 && (
+            <>
+              <h3>Triads</h3>
+              <ul class="chords">{chords.triads.map((c) => <li><button type="button" data-strum={c.midis.join(',')} aria-pressed="false" aria-label={`Play ${c.name}`}><span class="rn">{c.numeral}</span><b>{c.name}</b><small>{c.notes.join(' ')}</small></button></li>)}</ul>
+              <h3 class="mt">7th chords</h3>
+              <ul class="chords">{chords.sevenths.map((c) => <li><button type="button" data-strum={c.midis.join(',')} aria-pressed="false" aria-label={`Play ${c.name}`}><span class="rn">{c.numeral}</span><b>{c.name}</b><small>{c.notes.join(' ')}</small></button></li>)}</ul>
+            </>
+          )}
+          {chords.other.length > 0 && <ul class="chords">{chords.other.map((c) => <li><button type="button" data-strum={c.midis.join(',')} aria-pressed="false" aria-label={`Play ${c.name}`}><b>{c.name}</b><small>{c.notes.join(' ')}</small></button></li>)}</ul>}
+        </div>
+      </section>
+
+      {same.length > 0 && (
+        <section class="block" id="same">
+          <div class="block-head"><h2>Same notes</h2><span>{notes.join(' ')}</span></div>
+          <ul class="link-rows">
+            {same.map((x) => <li><a href={scalePath(x.shape, x.root)}><b>{scaleTitle(x.shape, x.root)}</b><span>{spelled(x.shape, x.root).map(noteName).join(' ')}</span></a></li>)}
+          </ul>
+        </section>
+      )}
+
+      <section class="block" id="keys">
+        <div class="block-head"><h2>Other keys</h2><span>{d.title[0].toUpperCase() + d.title.slice(1)} on every root</span></div>
+        <ul class="link-rows grid">
+          {Array.from({ length: 12 }, (_, r) => r).map((r) => (
+            <li><a href={scalePath(shape, r)} aria-current={r === root ? 'page' : undefined}><b>{scaleTitle(shape, r)}</b><span>{spelled(shape, r).map(noteName).join(' ')}</span></a></li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="block" id="scales">
+        <div class="block-head"><h2>Other scales on {tonic}</h2></div>
+        <ul class="link-rows grid">
+          {SHAPE_IDS.filter((s) => s !== shape).map((s) => (
+            <li><a href={scalePath(s, root)}><b>{scaleTitle(s, root)}</b><span>{spelled(s, root).map(noteName).join(' ')}</span></a></li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<script>import '@/lib/sound-buttons';</script>

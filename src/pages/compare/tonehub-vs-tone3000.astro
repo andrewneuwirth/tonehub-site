@@ -1,0 +1,49 @@
+---
+// Sources, checked 2026-12-02 (TONE3000 facts only from tone3000.com):
+//   https://www.tone3000.com/                                   free community library of NAM captures and IRs (amps, pedals,
+//                                                               cabs, outboard, rooms), updated daily; hardware partners
+//   https://www.tone3000.com/guides/get-started-with-tone3000   free TONE3000 Plugin, standalone or in a DAW, Mac/Windows/Linux
+//   https://www.tone3000.com/guides/tone3000-plugin             browse signed out; loading a tone needs a free account
+//   https://www.tone3000.com/api                                public API: OAuth 2.0 + PKCE, free for independent developers
+// ToneHub facts: ~/Developer/tonehub-app/app/ToneHub/Tone3000/Tone3000Client.swift (per-user OAuth, the user picks a capture
+// in TONE3000's own browser, it downloads into their library with creator and licence kept).
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+---
+<Compare
+  title="ToneHub and TONE3000: how they work together · ToneHub"
+  description="TONE3000 is a free library of NAM amp captures and IRs. ToneHub's iPhone app plays TONE3000 captures, and ToneHub's site measures a song's amp settings."
+  h1="ToneHub and TONE3000"
+  answer="TONE3000 and ToneHub work together. TONE3000 is a free, community-run library of Neural Amp Modeler (NAM) captures and impulse responses of real amps, pedals and cabs, with its own free plugin for Mac, Windows and Linux. ToneHub’s free iPhone app connects to your TONE3000 account, lets you pick a capture in TONE3000’s browser, and plays it through ToneHub’s amp sim, keeping the creator’s name and license. ToneHub’s website adds what TONE3000 doesn’t aim to do: it measures amp settings for a specific song from a clip of its audio."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'What ToneHub and TONE3000 each do',
+    head: ['', 'ToneHub', 'TONE3000'],
+    rows: [
+      ['What it is', 'Song pages, a tone matcher and practice tools; an iPhone app with an amp sim', 'A library of NAM captures and IRs'],
+      ['Song-specific settings', 'Yes, measured from a clip of the song', 'No; captures are of gear, not songs'],
+      ['Plays captures', 'In the iPhone app, from your TONE3000 account', 'In the free TONE3000 Plugin and supported hardware'],
+      ['Price', 'Free, no ads', 'Free'],
+      ['Account', 'None on the site', 'Free account to load tones'],
+      ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> (iOS 17+); no Android', 'Web; plugin on Mac, Windows, Linux'],
+    ],
+  }}
+  sections={[
+    { h: 'What TONE3000 is', p: [
+      'TONE3000 hosts captures and IRs uploaded by its community: amps, pedals, cabs, outboard gear and rooms. You browse on the website and load tones into the free TONE3000 Plugin, standalone or in a DAW, or into hardware that supports it. It also has a public API that apps like ToneHub use.',
+    ] },
+    { h: 'How ToneHub uses it', p: [
+      'In ToneHub’s iPhone app you sign in to TONE3000 once. Picking a capture opens TONE3000’s own catalog; the capture downloads into your library on the phone, with its creator and license shown, and plays through ToneHub’s amp sim with cab IRs and effects. Playing through the amp sim needs a guitar audio interface. The app is free on the App Store, iPhone only.',
+      'On the website, <a href="/match">Match a tone</a> measures gain, bass, mid, treble, presence and cab from a clip of a song, in your browser, with nothing uploaded, and <a href="/amps">amp pages</a> show those settings on real amps’ knobs.',
+    ] },
+  ]}
+  choose={[
+    { h: 'Use TONE3000 for', p: ['Finding a capture of a particular amp or pedal and playing it in a DAW, on a computer, or on supported hardware.'] },
+    { h: 'Use ToneHub for', p: ['Finding the settings that match a specific song, on your own amp, and playing TONE3000 captures on your iPhone.'] },
+  ]}
+  faq={[
+    { q: 'Is ToneHub a TONE3000 alternative?', a: 'No. ToneHub’s iPhone app uses TONE3000 captures. The two do different jobs.' },
+    { q: 'Is TONE3000 free?', a: 'Yes. Loading tones in its plugin needs a free account.' },
+    { q: 'Do I need a TONE3000 account for ToneHub?', a: 'Not for the website. In the app, only to load TONE3000 captures.' },
+  ]}
+/>

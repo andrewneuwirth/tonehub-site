@@ -1,0 +1,20 @@
+---
+// The app's metronome (MetronomeScreen.swift) on the site.
+import Base from '@/layouts/Base.astro';
+import Metronome from '@/components/tools/Metronome.svelte';
+
+export const prerender = true;
+---
+<Base title="Metronome with tap tempo and a speed trainer · ToneHub" description="Free online metronome: tap tempo, time signatures, accents, subdivisions and swing, gap training and a speed trainer." back={{ href: '/tools', label: 'Practice tools' }}>
+  <div class="wrap tool-page">
+    <header class="page-head">
+      <h1>Metronome</h1>
+      <p>20 to 400 BPM. Tap a beat to accent or mute it.</p>
+    </header>
+    <div class="tool-body"><Metronome client:load keys /></div>
+  </div>
+</Base>
+<style>
+  .tool-page .page-head { padding-top: 16px; }
+  .tool-body { margin-top: 24px; }
+</style>

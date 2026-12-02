@@ -1,0 +1,54 @@
+---
+// Sources, checked 2026-12-02 (IK Multimedia facts only from IK's own pages and its App Store listing):
+//   https://www.ikmultimedia.com/products/tonenet/          ToneNET: share TONEX Tone Models and presets; IK account; browse by
+//                                                           song, artist, genre or style; community, IK and Tone Partners
+//   https://www.ikmultimedia.com/products/tonex-ecosystem   60,000+ free Tone Models on ToneNET; TONEX Control app (iOS/Android)
+//                                                           for Plug and ONE+
+//   https://www.ikmultimedia.com/en-us/products/tonex/      TONEX 2 editions: CS free (120 models), SE $99.99, TONEX 2 and MAX
+//                                                           (on sale at the time); Mac AU/VST3/AAX, Windows VST3/AAX; internet
+//                                                           needed to authorise and use ToneNET; hardware: Plug $149.99 list,
+//                                                           ONE $199.99 list, Pedal $429.99 list; "AI Machine Modeling" captures
+//   https://apps.apple.com/us/app/amplitube-tonex/id1613359930   free iOS app with in-app purchases; ToneNET browsing
+// Sale prices left out (temporary). Not verified: whether song/artist browsing covers Tone Models or only preset rigs.
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+---
+<Compare
+  title="ToneHub vs TONEX ToneNET: song tones · ToneHub"
+  description="ToneNET is IK Multimedia's library of 60,000+ TONEX Tone Models and presets. ToneHub measures amp settings from a song's audio for any amp. When to use each."
+  h1="ToneHub vs TONEX ToneNET"
+  answer="ToneNET is IK Multimedia’s free sharing site for TONEX Tone Models (captures of real amps and pedals) and presets, with over 60,000 Tone Models and rigs you can browse by song, artist, genre or style. You play them through TONEX software on Mac or Windows (there’s a free CS edition), an iOS app, or TONEX hardware, with an IK account. ToneHub measures amp and cab settings from a clip of the song’s audio and shows them on the knobs of the amp you already own. ToneNET is the better choice if you play through TONEX; ToneHub is for dialing a song in on a regular amp or modeler."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'ToneHub compared with TONEX ToneNET',
+    head: ['', 'ToneHub', 'TONEX ToneNET'],
+    rows: [
+      ['What you get', 'Amp settings measured from the recording; in the app, also guitar, pickup position and suggested pedals', 'Tone Models (captures) and presets shared by players, IK and partners'],
+      ['How you play it', 'On your own amp; you set the knobs', 'Through TONEX software, the iOS app or TONEX hardware'],
+      ['Gear', 'Settings for <a href="/amps">319 amps and modelers</a>, any brand', 'TONEX software and devices'],
+      ['Song coverage', 'Any song you have a clip of', 'Rigs browsable by song and artist, where shared'],
+      ['Price', 'Free, no ads', 'ToneNET downloads free; TONEX 2 CS free, SE $99.99; hardware from $149.99 list (Plug)'],
+      ['Account', 'None', 'IK account'],
+      ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> (iOS 17+); no Android', 'Mac, Windows, iOS; Control app for some hardware'],
+    ],
+  }}
+  sections={[
+    { h: 'How TONEX and ToneNET work', p: [
+      'A Tone Model is a capture of a real amp, cab or pedal made with IK’s modeling. ToneNET hosts models and preset rigs from the community, IK and official Tone Partners, and you download them inside TONEX or its apps. You can also capture your own gear.',
+      'To hear a model you need a TONEX player: the desktop software (the CS edition is free), the iOS app, or a TONEX device such as the Plug, ONE or Pedal, plus a way to get your guitar into it.',
+    ] },
+    { h: 'How ToneHub works', p: [
+      'On <a href="/match">Match a tone</a> you drop in a clip and ToneHub’s open-source model (<a href="https://github.com/andrewneuwirth/tonematch">ToneMatch</a>) measures gain, bass, mid, treble, presence and cab from the audio, in your browser, with nothing uploaded. ToneHub translates them onto the knobs of your amp.',
+      'ToneHub doesn’t give you a capture of the exact amp a player used; its app suggests pedals and pickups for the song. Settings on song pages come from Apple Music’s 30-second previews and are a starting point. ToneHub’s iPhone app plays neural amp models through its own amp sim with an audio interface.',
+    ] },
+  ]}
+  choose={[
+    { h: 'Choose ToneNET if', p: ['You play through TONEX, or want a capture of the exact amp model a player used, with an interface or TONEX hardware to play it.'] },
+    { h: 'Choose ToneHub if', p: ['You want to dial a song in on the amp you already own, with no plug-in, hardware or account.'] },
+  ]}
+  faq={[
+    { q: 'Is ToneNET free?', a: 'Downloads from ToneNET are free with an IK account. You need a TONEX player to use them; TONEX 2 CS is a free desktop edition.' },
+    { q: 'Do I need TONEX hardware?', a: 'No. The desktop software and iOS app can play Tone Models; hardware is one option.' },
+    { q: 'Does ToneHub play captures?', a: 'Not on the website. The iPhone app plays NAM captures through its amp sim. TONEX Tone Models are a different format.' },
+  ]}
+/>

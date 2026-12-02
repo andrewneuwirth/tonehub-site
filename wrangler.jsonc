@@ -1,0 +1,8 @@
+// Cloudflare Worker for tonehub.app, set up like Leitwave's (film-music/apps/web/wrangler.jsonc).
+// The old static site was on Cloudflare Pages; routes are added when the owner says to switch over.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tonehub-web",
+  "compatibility_date": "2026-11-23",
+  "assets": { "binding": "ASSETS", "html_handling": "drop-trailing-slash" }
+}

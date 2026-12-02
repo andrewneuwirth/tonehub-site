@@ -1,0 +1,35 @@
+{
+  "source": "ToneHub/Practice/Tuner/Tuning.swift (Tuning presets and Tuning.groups). MIDI notes, low string first; a ukulele's re-entrant G comes first.",
+  "groups": [
+    { "id": "standard", "name": "Standard", "tunings": [
+      { "id": "standard", "name": "Standard", "notes": [40, 45, 50, 55, 59, 64] },
+      { "id": "eflat", "name": "E♭ standard", "notes": [39, 44, 49, 54, 58, 63], "prefersFlats": true },
+      { "id": "d", "name": "D standard", "notes": [38, 43, 48, 53, 57, 62] },
+      { "id": "cstd", "name": "C standard", "notes": [36, 41, 46, 51, 55, 60], "prefersFlats": true },
+      { "id": "bstd", "name": "B standard", "notes": [35, 40, 45, 50, 54, 59] }
+    ] },
+    { "id": "drop", "name": "Drop", "tunings": [
+      { "id": "dropd", "name": "Drop D", "notes": [38, 45, 50, 55, 59, 64] },
+      { "id": "dropcsharp", "name": "Drop C♯", "notes": [37, 44, 49, 54, 58, 63] },
+      { "id": "dropc", "name": "Drop C", "notes": [36, 43, 48, 53, 57, 62] },
+      { "id": "dropb", "name": "Drop B", "notes": [35, 42, 47, 52, 56, 61] }
+    ] },
+    { "id": "open", "name": "Open", "tunings": [
+      { "id": "openg", "name": "Open G", "notes": [38, 43, 50, 55, 59, 62] },
+      { "id": "opend", "name": "Open D", "notes": [38, 45, 50, 54, 57, 62] },
+      { "id": "opene", "name": "Open E", "notes": [40, 47, 52, 56, 59, 64] },
+      { "id": "dadgad", "name": "DADGAD", "notes": [38, 45, 50, 55, 57, 62] }
+    ] },
+    { "id": "7string", "name": "7-string", "tunings": [
+      { "id": "7std", "name": "7-string", "notes": [35, 40, 45, 50, 55, 59, 64] },
+      { "id": "7dropa", "name": "7-string drop A", "notes": [33, 40, 45, 50, 55, 59, 64] }
+    ] },
+    { "id": "bass", "name": "Bass", "tunings": [
+      { "id": "bass4", "name": "Bass", "notes": [28, 33, 38, 43] },
+      { "id": "bass5", "name": "Bass 5-string", "notes": [23, 28, 33, 38, 43] }
+    ] },
+    { "id": "uke", "name": "Ukulele", "tunings": [
+      { "id": "uke", "name": "Ukulele", "notes": [67, 60, 64, 69] }
+    ] }
+  ]
+}

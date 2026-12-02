@@ -1,0 +1,68 @@
+---
+// Sources, checked 2026-12-02 (ToneAdapt facts only from ToneAdapt's own pages and its App Store listing):
+//   https://toneadapt.com                                                  song -> original rig settings adapted to your gear;
+//                                                                          researched from rig rundowns and interviews; 435 amps and
+//                                                                          multi-FX with exact settings; 12,357 songs; iOS + Android links
+//   https://toneadapt.com/compare/best-apps-for-amp-settings-for-songs     web, iPhone and Android; song and amp pages free to read;
+//                                                                          gives settings, doesn't make sound or load patches
+//   https://apps.apple.com/us/app/toneadapt-guitar-tone-match/id6761394160 free download with in-app purchases ("ToneAdapt Pro":
+//                                                                          unlimited adaptations, full gear database; e.g. $14.99/mo,
+//                                                                          $59.99/yr unlimited); account required (Apple, Google or email
+//                                                                          code); iOS 18+; guitar and bass; data from forums, reviews,
+//                                                                          rig rundowns, manufacturer specs
+//   https://play.google.com/store/apps/details?id=com.toneadapt.android    Android app (listing didn't load; price not checked)
+// ToneHub app: App Store id6823261222 + public/assets/shots/result-amp@2x.webp (guitar, pickup, tone knob, suggested pedals);
+// app gear catalog ~/Developer/tonehub-app/data/catalog/gear.json: 304 amps, 208 guitars, 229 pedals (+34 multi-FX).
+// Not verified, left out: free-tier limits in the app, whether the website needs an account, any use of AI.
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+---
+<Compare
+  title="ToneHub vs ToneAdapt: amp settings for songs · ToneHub"
+  description="ToneHub measures a song's tone from the recording with its own open-source model, free with no account. ToneAdapt adapts a song's researched original rig to your gear. Which to use."
+  h1="ToneHub vs ToneAdapt"
+  answer="ToneHub and ToneAdapt both give you a song’s tone on your own gear, but they get it differently. ToneHub measures the tone from the recording itself with its own open-source model, so it works on any song, including ones nobody has documented and your own clips; its iPhone app adds the guitar, pickup position, tone knob and suggested pedals, and both the website and the app are free with no ads. ToneAdapt starts from the original rig, researched from rig rundowns and interviews, and adapts it to your gear; it covers bass, runs on Android, and has a larger gear catalog, with a paid Pro tier in its app."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'ToneHub compared with ToneAdapt',
+    head: ['', 'ToneHub', 'ToneAdapt'],
+    rows: [
+      ['Where the tone comes from', 'Measured from the recording by ToneHub’s own open-source model', 'Researched original rigs (rig rundowns, interviews, forums, manufacturer specs), adapted to your gear'],
+      ['Songs covered', 'Any song: every song on Apple Music has a page, and you can match your own clip', '12,357 songs listed on its home page'],
+      ['What you get', 'Amp settings on your amp’s knobs; in the app, also guitar, pickup position, tone knob and suggested pedals, the source gear, and a side-by-side listen (the song vs your tone)', 'Amp, guitar and pedal settings, plus the original gear'],
+      ['Play the tone', 'App: amp sim with neural amp models and a pedalboard, through any audio interface', 'No; it gives settings only'],
+      ['Practice', 'Free browser tools (tuner, metronome, chords, scales, backing, capo, pedal order, a practice room per song); app: looper, recorder, drills, ear training', 'Tuner tab in the app'],
+      ['Price', 'Free, no ads, no in-app purchases', 'Free download; Pro subscription in the app (for example $14.99/mo or $59.99/yr for unlimited)'],
+      ['Account', 'None on the site; optional in the app to sync', 'Required in the app'],
+      ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a>', 'Web, iPhone, Android'],
+      ['Where ToneAdapt is ahead', 'No Android app; no bass; smaller gear catalog (319 amps and modelers on the site; 304 amps, 208 guitars and 229 pedals in the app)', 'Android and bass; 435 amps and multi-FX with exact settings, per its home page'],
+    ],
+  }}
+  sections={[
+    { h: 'How ToneHub works', p: [
+      'ToneHub reads the tone from audio. On the website, <a href="/match">Match a tone</a> takes a clip and its model (ToneMatch, <a href="https://github.com/andrewneuwirth/tonematch">open source, Apache-2.0</a>) measures the amp settings in your browser, with nothing uploaded. In the iPhone app you can also let it listen to a song playing nearby. You get the settings on your own amp’s knobs, and the app adds the guitar, pickup position and tone knob, suggested pedals, and a button to hear the song and your tone side by side.',
+      'Because it measures the recording, it works for a live version, a cover, a deep cut with no documented rig, or something you recorded yourself. In ToneMatch’s public benchmark the model alone cut median tone error from 3.68 dB to 1.84 dB on full band mixes (24 real recordings).',
+      'Every song on Apple Music has a ToneHub page with key, tempo, tabs, what to solo with and, where credits exist, who played guitar. The website is free with no account; the app is free with no ads or in-app purchases, and adds an amp sim, a looper and technique drills.',
+    ] },
+    { h: 'How ToneAdapt works', p: [
+      'You pick a song and ToneAdapt shows the gear and settings used on it, then translates them to the amp, guitar and pedals you own. Its pages say the settings are researched from rig rundowns, interviews, forums, reviews and manufacturer specs, and its comparison pages cite sources.',
+      'Song pages and amp pages are free to read on its website. In its app, a Pro subscription unlocks unlimited adaptations and the full gear database. It covers bass and has an Android app.',
+    ] },
+    { h: 'Limits on each side', p: [
+      'ToneHub has no Android app and doesn’t cover bass, and its gear catalog is smaller than ToneAdapt’s. Measured settings are a starting point: the settings pre-filled on song pages come from Apple Music’s 30-second previews, and a clip of the exact part you’re learning gives a closer match. The amp sim needs an audio interface.',
+      'ToneAdapt depends on what has been documented about a song, so a recording with no rig rundown or interview behind it has less to go on. Its app needs an account, and unlimited use is a subscription.',
+    ] },
+  ]}
+  choose={[
+    { h: 'Choose ToneHub if', p: ['You want the tone measured from the recording, for any song, free and without an account; you want pickups and pedals suggested for the sound you hear; or you want to play the tone through an amp sim and practice with it.'] },
+    { h: 'Choose ToneAdapt if', p: ['You use Android, you play bass, or you want a song’s documented original rig translated onto your exact gear.'] },
+  ]}
+  faq={[
+    { q: 'What is the difference between ToneHub and ToneAdapt?', a: 'ToneHub measures the tone from the song’s audio with its own model. ToneAdapt adapts the original rig, researched from rig rundowns and interviews, to your gear.' },
+    { q: 'Does ToneHub suggest pickups and pedals?', a: 'Yes, in the iPhone app: it shows the guitar, pickup position and tone knob, and suggested pedals, alongside the amp settings. The website gives the amp settings.' },
+    { q: 'Is ToneHub free?', a: 'Yes. The website is free with no ads and no account, and the iPhone app is free with no in-app purchases.' },
+    { q: 'Is ToneAdapt free?', a: 'Its website’s song and amp pages are free to read. The app is a free download with a Pro subscription for unlimited adaptations and the full gear database.' },
+    { q: 'Does ToneAdapt listen to the song?', a: 'Its own pages describe researched rigs from rig rundowns, interviews and other sources. They don’t describe analyzing the song’s audio.' },
+    { q: 'Which one works with my amp?', a: 'Both map settings onto specific amps’ knobs. ToneAdapt’s catalog is larger; check ToneHub’s <a href="/amps">amp list</a> and ToneAdapt’s for your model.' },
+  ]}
+/>

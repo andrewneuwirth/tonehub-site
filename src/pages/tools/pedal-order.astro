@@ -1,0 +1,20 @@
+---
+// Pedal order guide: the app's pedal list and its usual chain order (PedalCatalog.swift).
+import Base from '@/layouts/Base.astro';
+import PedalOrder from '@/components/tools/PedalOrder.svelte';
+
+export const prerender = true;
+---
+<Base title="Pedal order guide: where each pedal goes · ToneHub" description="Put your guitar pedals in order: compressor, drive, modulation, delay and reverb, with or without your amp's effects loop. 209 pedals." back={{ href: '/tools', label: 'Practice tools' }}>
+  <div class="wrap tool-page">
+    <header class="page-head">
+      <h1>Pedal order</h1>
+      <p>Add your pedals, then drag them or sort them into the usual order.</p>
+    </header>
+    <div class="tool-body"><PedalOrder client:load /></div>
+  </div>
+</Base>
+<style>
+  .tool-page .page-head { padding-top: 16px; }
+  .tool-body { margin-top: 24px; }
+</style>

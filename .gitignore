@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+.dev.vars
+*.p8
+.env
+
+# Catalog build outputs (regenerable from catalog/scripts): SQL load batches and the image run's caches/results.
+catalog/load*/
+catalog/images/out/

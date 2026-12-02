@@ -1,0 +1,93 @@
+---
+// One /compare page: a direct answer up top (the paragraph search and chat answers quote), a comparison table,
+// sections, "When to choose which", an FAQ, and JSON-LD (Article with dateModified, FAQPage). Strings may hold
+// simple links (set:html); they're our own copy, never user input.
+// ToneHub app facts: https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222 (checked 2026-12-02: free, no in-app
+// purchases, iPhone, iOS 17+; listen or file tone match with suggested pedals, source gear, amp sim with neural amp models and
+// pedalboard via any audio interface, Sonos/AirPlay, tuner, metronome, looper, fretboard, ear training, drills; optional Apple/
+// Google sign-in to sync). Catalog: catalog_stats 2026-12-02 = 41,650 guitar artists, 200,409 albums.
+import Base from '@/layouts/Base.astro';
+import AppStoreBadge from '@/components/AppStoreBadge.astro';
+
+type Block = { h: string; p: string[] };
+interface Props {
+  title: string; description: string; h1: string; answer: string;
+  /** ISO dates: when we last edited the page, and when the other products' facts were last checked on their own sites. */
+  updated: string; checked: string;
+  table: { caption: string; head: string[]; rows: string[][] };
+  sections: Block[]; choose: Block[]; faq: { q: string; a: string }[];
+}
+const { title, description, h1, answer, updated, checked, table, sections, choose, faq } = Astro.props;
+const url = new URL(Astro.url.pathname, 'https://tonehub.app').href;
+const day = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const plain = (s: string) => s.replace(/<[^>]+>/g, '');
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: h1, description, url, dateModified: updated, datePublished: '2026-12-02',
+    author: { '@type': 'Organization', name: 'ToneHub', url: 'https://tonehub.app' }, publisher: { '@type': 'Organization', name: 'ToneHub', url: 'https://tonehub.app' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })) },
+];
+---
+<Base title={title} description={description} back={{ href: '/compare', label: 'All comparisons' }}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
+  <article class="wrap cmp">
+    <header class="page-head">
+      <h1>{h1}</h1>
+      <p class="answer" set:html={answer} />
+      <p class="dates">Last updated {day(updated)} · Other products last checked {day(checked)} on their own sites</p>
+    </header>
+
+    <section class="panel flush scroll" aria-label={table.caption}>
+      <table class="tbl">
+        <caption class="sr-only">{table.caption}</caption>
+        <thead><tr>{table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{table.rows.map((r) => <tr>{r.map((c, i) => i === 0 ? <th scope="row" set:html={c} /> : <td set:html={c} />)}</tr>)}</tbody>
+      </table>
+    </section>
+
+    {sections.map((s) => <section class="sec"><h2>{s.h}</h2>{s.p.map((p) => <p set:html={p} />)}</section>)}
+
+    {choose.length > 0 && (
+      <section class="sec">
+        <h2>When to choose which</h2>
+        {choose.map((c) => <><h3>{c.h}</h3>{c.p.map((p) => <p set:html={p} />)}</>)}
+      </section>
+    )}
+
+    <section class="sec">
+      <h2>FAQ</h2>
+      {faq.map((f) => <details><summary>{f.q}</summary><p set:html={f.a} /></details>)}
+    </section>
+
+    <section class="panel cta">
+      <h2>Try ToneHub</h2>
+      <p>Free on the web and on iPhone, with no ads. Match a song’s tone in your browser, or get the app for phone-mic matching, an amp sim and practice tools.</p>
+      <p class="cta-row"><AppStoreBadge height={44} /><a class="btn primary" href="/match">Match a tone</a></p>
+      <p class="fine">App Store listing last checked {day(checked)}.</p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .cmp { max-width: 920px; }
+  .answer { color: var(--text) !important; font-size: 19px; line-height: 1.55; }
+  .dates { font-size: 14px !important; margin-top: 14px !important; }
+  .scroll { margin-top: 28px; overflow-x: auto; }
+  @media (max-width: 640px) { .tbl { font-size: 14px; } .tbl th[scope='row'] { font-size: 14px; } }
+  .tbl th[scope='row'] { text-transform: none; letter-spacing: 0; font-size: 15px; color: var(--text); border-bottom: 0; border-top: 1px solid var(--divider); }
+  .tbl tbody tr:first-child th { border-top: 0; }
+  .tbl td, .tbl th { vertical-align: top; line-height: 1.45; white-space: normal; }
+  .tbl th[scope='row'] { width: 22%; }
+  .sec { margin-top: 48px; }
+  .sec h2 { font-size: clamp(24px, 3vw, 30px); margin: 0 0 14px; }
+  .sec h3 { font-size: 19px; margin: 24px 0 8px; }
+  .sec p { margin: 0 0 12px; color: var(--text2); font-size: 17px; line-height: 1.6; }
+  details { border-top: 1px solid var(--divider); padding: 14px 0; }
+  details:last-child { border-bottom: 1px solid var(--divider); }
+  summary { cursor: pointer; font-weight: 700; font-size: 17px; color: var(--text); }
+  details p { margin: 10px 0 0 !important; }
+  .cta { margin-top: 56px; padding: 28px; }
+  .cta h2 { font-size: 26px; margin: 0 0 8px; }
+  .cta p { margin: 0 0 16px; color: var(--text2); }
+  .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+  .cta .fine { margin: 0; font-size: 13px; color: var(--muted); }
+</style>

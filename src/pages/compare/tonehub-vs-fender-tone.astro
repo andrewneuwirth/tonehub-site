@@ -1,0 +1,55 @@
+---
+// Sources, checked 2026-12-02 (Fender facts only from Fender's own pages and its App Store / Google Play listings):
+//   https://apps.apple.com/us/app/fender-tone/id1174113426        free, no in-app purchases listed; iOS/iPadOS 15+; wireless
+//                                                                  preset editing, cloud backup, community and artist presets;
+//                                                                  needs Mustang Micro Plus, LTX, GTX, GT, Rumble Stage/Studio
+//   https://play.google.com/store/apps/details?id=com.fender.tone  Android, same amp list, compatible amp required
+//   https://www.fender.com/tone/artist-signature/                  artist presets; also /tone/fender-official, /tone/community-featured
+//   https://support.fender.com/hc/en-us/articles/42657003591707-How-do-I-browse-and-download-new-Tone-presets
+//   https://support.fender.com/hc/en-us/articles/46588217085339-How-do-I-backup-and-restore-the-presets-on-my-Mustang-LT-or-Rumble-LT-amplifier
+//                                                                  Mustang LT / Rumble LT use Fender Tone desktop over USB
+//   https://apps.apple.com/us/app/fender-pro-control/id1520261115  Tone Master Pro uses Fender Pro Control, not Fender Tone
+// fender.com/tone and Fender support pages blocked direct fetching; read through the search tool on those exact URLs.
+// Not verified, left out: whether an account is required, song-named presets, browsing without an amp.
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+---
+<Compare
+  title="ToneHub vs Fender Tone: song tones for your amp · ToneHub"
+  description="Fender Tone is Fender's free app for editing and downloading presets on Mustang and Rumble amps. ToneHub measures amp settings from a song's audio for any amp."
+  h1="ToneHub vs Fender Tone"
+  answer="Fender Tone is Fender’s free iOS and Android app for Mustang GT, GTX, LTX, Micro Plus and Rumble Stage and Studio amps: it edits presets wirelessly, backs them up, and downloads presets from Fender, artists and the community. It needs one of those amps. ToneHub measures amp and cab settings from a clip of a song’s audio and maps them onto the knobs of any of 319 amps and modelers, free in the browser. With a supported Mustang, Fender Tone is the direct way to load a full preset; ToneHub covers other amps and songs no one has made a preset for."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'ToneHub compared with Fender Tone',
+    head: ['', 'ToneHub', 'Fender Tone'],
+    rows: [
+      ['What you get', 'Amp settings measured from the recording; in the app, also guitar, pickup position and suggested pedals', 'Presets from Fender, artists and the community; full preset editing'],
+      ['Gear', 'Settings for <a href="/amps">319 amps and modelers</a>, any brand', 'Mustang Micro Plus, LTX, GTX, GT, Rumble Stage, Rumble Studio (Mustang LT uses the desktop app)'],
+      ['Needs an amp to use', 'No; it’s a reference you dial in yourself', 'Yes, a compatible Fender amp'],
+      ['Loads onto the amp', 'No', 'Yes, wirelessly'],
+      ['Price', 'Free, no ads', 'Free'],
+      ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> (iOS 17+); no Android', 'iOS and Android; desktop app for Mustang LT'],
+    ],
+  }}
+  sections={[
+    { h: 'How Fender Tone works', p: [
+      'Fender Tone connects to a supported amp, lets you edit its presets live, and backs them up to Fender’s cloud. You can browse, audition and download presets in categories such as Artist Signature, Fender Official and community picks, and share your own.',
+      'Tone Master Pro is handled by a different app, Fender Pro Control. Mustang LT amps use the Fender Tone desktop app over USB.',
+    ] },
+    { h: 'How ToneHub works', p: [
+      'On <a href="/match">Match a tone</a> you add a clip of the song and ToneHub’s open-source model (<a href="https://github.com/andrewneuwirth/tonematch">ToneMatch</a>) measures gain, bass, mid, treble, presence and cab settings, in your browser, with nothing uploaded. Pick your amp and they’re shown on its own knobs.',
+      'The iPhone app suggests pedals and pickups for the song and plays the result through its amp sim, but ToneHub doesn’t send presets to a Fender amp. Settings on song pages come from Apple Music’s 30-second previews and are a starting point; a clip of the part you’re learning gives a closer match.',
+    ] },
+  ]}
+  choose={[
+    { h: 'Choose Fender Tone if', p: ['You own a supported Mustang or Rumble and want a complete preset, with effects, loaded straight onto the amp, or you want artist presets made for it.'] },
+    { h: 'Choose ToneHub if', p: ['Your amp isn’t supported by Fender Tone, no preset exists for your song, or you want settings measured from the recording.'] },
+  ]}
+  faq={[
+    { q: 'Is Fender Tone free?', a: 'Yes. Its App Store listing shows no in-app purchases.' },
+    { q: 'Does Fender Tone work without a Fender amp?', a: 'Its store listings say a compatible amp is required.' },
+    { q: 'Does Fender Tone work with Tone Master Pro?', a: 'No. Tone Master Pro uses Fender Pro Control.' },
+    { q: 'Does ToneHub have settings for Fender amps?', a: 'Yes. Fender amps and Mustang modelers are on ToneHub’s <a href="/amps">amp list</a>, with settings on each one’s knobs.' },
+  ]}
+/>

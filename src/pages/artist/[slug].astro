@@ -1,0 +1,45 @@
+---
+// An artist (Leitwave's composer page): photo, genres, then every studio album, EP and single with its cover.
+import Base from '@/layouts/Base.astro';
+import Art from '@/components/Art.astro';
+import { getArtist, photoUrl, releasePath } from '@/lib/catalog';
+import { photoOf } from '@/lib/photos';
+
+let a: Awaited<ReturnType<typeof getArtist>> = null;
+try { a = await getArtist(Astro.params.slug ?? ''); } catch (e) { console.error('artist failed:', (e as Error).message); }
+if (!a) return Astro.rewrite('/404');
+const ph = photoOf(a.mbid);
+const groups = (['Album', 'EP', 'Single'] as const).map((t) => ({ t, items: a!.releases.filter((r) => r.type === t) })).filter((g) => g.items.length);
+const LABEL = { Album: 'Albums', EP: 'EPs', Single: 'Singles' } as const;
+const years = a.releases.map((r) => r.year).filter((y): y is number => !!y);
+const span = years.length ? `${Math.min(...years)}–${Math.max(...years)}` : null;
+const initials = a.name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+---
+<Base back={{ href: '/artists', label: 'Artists' }} title={`${a.name}: albums, songs and guitar tones · ToneHub`} description={`${a.name}: ${a.releases.length} studio releases${span ? ` (${span})` : ''}, with key, tempo, tabs and guitar tones for every song.`}>
+  <div class="wrap">
+    <header class="artist-head">
+      {ph ? <Art src={photoUrl(a.mbid, 512)} alt={a.name} label={initials} px={200} round eager /> : <span class="cover-ph round big">{initials}</span>}
+      <div>
+        <h1>{a.name}</h1>
+        <p class="muted">{[`${a.releases.length} releases`, span].filter(Boolean).join(' · ')}</p>
+        {a.genres.length > 0 && <p class="chips">{a.genres.slice(0, 6).map((g) => <a class="chip" href={`/artists?genre=${encodeURIComponent(g)}`}>{g.replace(/ music$/, '')}</a>)}</p>}
+        {ph && <p class="photo-credits">Photo: <a href={ph.source} rel="noopener">{ph.credit.replace(/^Photo: /, '')}</a></p>}
+      </div>
+    </header>
+
+    {groups.map((g) => (
+      <section class="section">
+        <div class="section-head"><h2>{LABEL[g.t]}</h2><span class="muted">{g.items.length}</span></div>
+        <ul class="release-grid" data-stagger>
+          {g.items.map((r) => (
+            <li><a href={releasePath(r)}>
+              <Art rg={r.mbid} alt="" label={r.title} px={200} />
+              <b>{r.title}</b><span>{r.year ?? '—'}</span>
+            </a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p class="source">Releases from <a href={`https://musicbrainz.org/artist/${a.mbid}`} rel="noopener">MusicBrainz</a>{a.qid && <>, genres from <a href={`https://www.wikidata.org/wiki/${a.qid}`} rel="noopener">Wikidata</a></>}.</p>
+  </div>
+</Base>

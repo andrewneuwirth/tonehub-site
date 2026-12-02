@@ -1,0 +1,289 @@
+---
+// An amp drawn in ToneHub's own style (like the home hero's tweed amp), from gear.json data only: `illustration` picks
+// the shape, `finish` the cabinet colours, `knobs` (the panel's real labels, in printed order) the controls, and a
+// layout family (FAMILIES below, from brand + model) where the controls sit. The nameplate is the brand and model as
+// plain text in the site font, placed where the maker's plate sits: no logos, no traced photos. Colours are the amp's
+// own and stay the same in light and dark. Everything is clipped to the viewBox.
+interface Props { slug: string; brand: string; model: string; illustration: string; finish: string | null; knobs: string[]; size?: 'card' | 'hero'; tech?: string | null }
+const { slug, brand, model, illustration, finish, knobs: allKnobs, size = 'card', tech } = Astro.props;
+
+// ---------- colours by finish ----------
+interface Look {
+  tolex: [string, string]; grille: [string, string]; weave: 'cloth' | 'basket' | 'diamond' | 'salt';
+  panel: string; ink: string; knob: string; rim: string; pointer: string; plate: string; plateInk: string; piping: string;
+}
+const BLACK: Look = { tolex: ['#1c1c1e', '#27272a'], grille: ['#2e2b27', '#1d1b19'], weave: 'cloth', panel: '#c6c9cc', ink: '#1a1a1a', knob: '#151515', rim: '#050505', pointer: '#f1ead8', plate: '#111111', plateInk: '#ece6d6', piping: '#d9d2c2' };
+const LOOKS: Record<string, Partial<Look>> = {
+  black: {}, 'black tolex': {},
+  'black, gold panel': { panel: '#d3b56c', ink: '#2b2210', plateInk: '#e7cf8f', piping: '#b99a57' },
+  'black tolex, silver grille': { grille: ['#c1c4c8', '#a2a6ab'], panel: '#1e1e20', ink: '#e8e8e8', knob: '#d6d9dc', rim: '#8d9196', pointer: '#151515' },
+  'black, diamond grille': { grille: ['#4a4640', '#1b1a18'], weave: 'diamond', panel: '#1e1e20', ink: '#e8e2d2', knob: '#ece4cf', rim: '#9a917c', pointer: '#151515' },
+  'black, diamond plate': { panel: '#b8bcc0', ink: '#151515' },
+  'black and pink': { panel: '#e9709f', ink: '#2a0f1c', piping: '#e9709f' },
+  'black and cream': { grille: ['#ddd1b6', '#c8b994'], panel: '#efe5cf', ink: '#2b2014', piping: '#efe5cf' },
+  orange: { tolex: ['#e8661c', '#d65a18'], grille: ['#dccdb0', '#c4b28c'], weave: 'basket', panel: '#f0e9da', ink: '#2a1a0c', plate: '#1b1b1b', plateInk: '#f3a25c', piping: '#f0e9da' },
+  tweed: { tolex: ['#e1cfa3', '#c9b383'], grille: ['#70302a', '#56221c'], panel: '#1f1c1c', ink: '#eadcc0', knob: '#f2ead8', rim: '#8c7f66', pointer: '#2b2014', plate: '#f2e7cc', plateInk: '#3b2a14', piping: '#8b7444' },
+  cream: { tolex: ['#efe5cf', '#ded1b4'], grille: ['#6b4f3a', '#553e2d'], panel: '#f7f0e2', ink: '#2b2014', plate: '#2b2014', plateInk: '#efe5cf', piping: '#bfae8a' },
+  tan: { tolex: ['#cdac76', '#b9985f'], grille: ['#4b3a2a', '#3a2c1f'], panel: '#efe4cc', ink: '#2b2014', piping: '#efe4cc' },
+  brown: { tolex: ['#6d4729', '#5a3920'], grille: ['#cfbd9a', '#b7a37e'], weave: 'basket', panel: '#2a1d14', ink: '#ead9bd', knob: '#efe3c8', rim: '#9a8a6c', pointer: '#2a1d14', plate: '#efe3c8', plateInk: '#2a1d14', piping: '#cfbd9a' },
+  silver: { tolex: ['#c7cbcf', '#b2b7bc'], grille: ['#3b3d41', '#2a2c2f'], panel: '#e4e7ea', ink: '#202224' },
+  chrome: { tolex: ['#dde1e5', '#bcc1c6'], grille: ['#2f3134', '#202225'], panel: '#f0f2f4', ink: '#202224' },
+  white: { tolex: ['#f3f3f1', '#e3e3e0'], grille: ['#47474a', '#36363a'], panel: '#1f1f21', ink: '#eeeeee', knob: '#f5f5f5', rim: '#9a9a9a', pointer: '#151515', piping: '#bdbdbd' },
+  aqua: { tolex: ['#62c7c1', '#4fb3ad'], grille: ['#e8e3d7', '#d3ccbd'], weave: 'basket', panel: '#f4f1ea', ink: '#10302d', piping: '#f4f1ea' },
+};
+
+// ---------- layout families: where the controls sit, by brand + model ----------
+// marshall:  tolex face, piping border and a line across it, the brand plate centred high, the control strip along the
+//            face's BOTTOM edge (toggles, knobs, inputs on the right); 4x12 cabs with salt-and-pepper grille, vintage
+//            heads' cabs with the slanted top half.
+// fenderBF:  Fender blackface-style front strip at the top (black, skirted knobs, inputs on the left), plate on the grille.
+// topRear:   control panel on top at the back, seen over the cabinet's top edge (Fender tweed/Hot Rod/Blues: chrome with
+//            pointer knobs; Vox AC: copper/gold, diamond grille, brass piping and vent, plate centred on the grille).
+// ampeg:     silver front panel with a blue line under it, plate centred on the grille; SVT heads on an 8x10 cab.
+// generic:   everything else (Katana, modelers, THR, Blackstar...): a front strip at the top.
+type Family = 'marshall' | 'fenderBF' | 'fenderTop' | 'vox' | 'ampeg' | 'generic';
+const FAMILIES: { brand: RegExp; model: RegExp; family: Family; vintage?: RegExp }[] = [
+  { brand: /^marshall$/i, model: /^(1959|1987|1962|1974|JCM|JTM|JVM|DSL|Origin|Silver Jubilee|Studio|Valvestate)/i, family: 'marshall', vintage: /^(1959|1987|JTM|JCM800|Studio (Vintage|JTM|Classic))/i },
+  { brand: /^fender$/i, model: /(Deluxe Reverb|Princeton Reverb|Twin Reverb|Super Reverb|Vibrolux|Pro Reverb)/i, family: 'fenderBF' },
+  { brand: /^fender$/i, model: /^('5\d|Blues Junior|Blues Deluxe|Hot Rod)/i, family: 'fenderTop' },
+  { brand: /^vox$/i, model: /^AC(4|10|15|30)/i, family: 'vox' },
+  { brand: /^ampeg$/i, model: /./, family: 'ampeg' },
+];
+const rule = FAMILIES.find((f) => f.brand.test(brand) && f.model.test(model));
+const family: Family = illustration === 'multi' || illustration === 'modeling' || illustration === 'mini' || illustration === 'compact' ? 'generic' : rule?.family ?? 'generic';
+const vintage = !!rule?.vintage?.test(model);
+
+const base = { ...BLACK, ...(LOOKS[finish ?? 'black'] ?? {}) };
+const FAMILY_LOOK: Record<Family, Partial<Look>> = {
+  marshall: { panel: finish === 'silver' ? '#d9dcdf' : '#d3b56c', ink: '#2b2210', knob: '#151515', pointer: '#e7cf8f', plate: 'none', plateInk: '#efe6cc', piping: finish === 'silver' ? '#e9ecee' : '#efe6cc', weave: 'salt', grille: ['#3a3733', '#1c1b19'] },
+  fenderBF: { panel: '#1b1b1d', ink: '#efefef', knob: '#121212', rim: '#c9cdd1', pointer: '#efefef' },
+  fenderTop: { panel: '#d6dade', ink: '#1a1a1a', knob: '#141414', rim: '#0a0a0a', pointer: '#f2f2f2' },
+  vox: { panel: '#b8763a', ink: '#2a1708', knob: '#efe6d0', rim: '#7c6a4a', pointer: '#2a1708', weave: 'diamond', grille: ['#4a4640', '#1b1a18'], piping: '#c9a45a', plate: 'none', plateInk: '#e0c27a' },
+  ampeg: { panel: '#c9cdd1', ink: '#16181b', knob: '#141414', rim: '#0a0a0a', pointer: '#f2f2f2', plate: 'none', plateInk: '#e8e8e8', piping: '#9aa0a6' },
+  generic: {},
+};
+const look: Look = { ...base, ...FAMILY_LOOK[family] };
+const id = `aa-${slug}-${size}`.replace(/[^a-z0-9-]/gi, '');
+
+// ---------- geometry (viewBox 320 x 220, ground at 206) ----------
+type Box = { x: number; y: number; w: number; h: number };
+type Spk = { cx: number; cy: number; r: number };
+const shape = illustration === 'compact' || illustration === 'mini' ? 'compact' : (['combo112', 'combo212', 'stack', 'modeling', 'multi'].includes(illustration) ? illustration : 'combo112');
+const topRear = family === 'fenderTop' || family === 'vox';
+let cab: Box, head: Box | null = null, grille: Box | null = null, panel: Box, face: Box | null = null;
+let speakers: Spk[] = [], handle = true, feet = true;
+let lid: Box | null = null; // the top surface seen over the front edge, for top-rear panels
+let plate: { cx?: number; x?: number; y: number; maxW: number; center: boolean };
+const grid = (g: Box, cols: number, rows: number, r: number): Spk[] => Array.from({ length: cols * rows }, (_, i) => ({ cx: g.x + (g.w / cols) * ((i % cols) + 0.5), cy: g.y + (g.h / rows) * (Math.floor(i / cols) + 0.5), r }));
+
+if (shape === 'stack') {
+  const tall = family === 'ampeg'; // SVT on an 8x10
+  head = tall ? { x: 76, y: 8, w: 168, h: 44 } : { x: 60, y: 10, w: 200, h: 62 };
+  cab = tall ? { x: 80, y: 56, w: 160, h: 146 } : { x: 64, y: 76, w: 192, h: 126 };
+  grille = { x: cab.x + 8, y: cab.y + 8, w: cab.w - 16, h: cab.h - 16 };
+  speakers = tall ? grid(grille, 2, 4, 14) : grid(grille, 2, 2, 25);
+  if (family === 'marshall') {
+    face = { x: head.x + 6, y: head.y + 6, w: head.w - 12, h: head.h - 12 };
+    panel = { x: face.x + 4, y: face.y + face.h - 22, w: face.w - 8, h: 20 };
+  } else if (family === 'ampeg') {
+    panel = { x: head.x + 8, y: head.y + 8, w: head.w - 16, h: head.h - 18 };
+  } else {
+    panel = { x: head.x + 8, y: head.y + 8, w: head.w - 16, h: head.h - 16 };
+  }
+  plate = family === 'marshall' ? { cx: 160, y: face!.y + 2, maxW: face!.w * 0.6, center: true } : { cx: 160, y: grille.y + 6, maxW: grille.w - 20, center: family === 'ampeg' };
+  if (!plate.center) plate = { x: grille.x + 8, y: grille.y + 8, maxW: grille.w - 16, center: false };
+} else if (shape === 'multi') {
+  cab = { x: 22, y: 92, w: 276, h: 104 }; panel = { x: 34, y: 100, w: 252, h: 46 }; handle = false; feet = false;
+  plate = { x: panel.x, y: cab.y + cab.h - 32, maxW: cab.w * 0.42, center: false };
+} else if (shape === 'modeling') {
+  cab = { x: 30, y: 84, w: 260, h: 118 }; panel = { x: 38, y: 92, w: 244, h: 52 }; grille = { x: 38, y: 150, w: 244, h: 44 };
+  speakers = [{ cx: 160, cy: 172, r: 30 }];
+  plate = { x: grille.x + 8, y: grille.y + 6, maxW: grille.w - 16, center: false };
+} else if (shape === 'compact') {
+  cab = { x: 98, y: 74, w: 124, h: 128 }; panel = { x: 104, y: 80, w: 112, h: 34 }; grille = { x: 104, y: 120, w: 112, h: 74 };
+  speakers = [{ cx: 160, cy: 157, r: 30 }];
+  plate = { x: grille.x + 6, y: grille.y + 6, maxW: grille.w - 12, center: false };
+} else {
+  const wide = shape === 'combo212';
+  cab = wide ? { x: 22, y: 46, w: 276, h: 156 } : { x: 62, y: 30, w: 196, h: 172 };
+  if (topRear) { cab = { ...cab, y: cab.y + 18, h: cab.h - 18 }; lid = { x: cab.x + 14, y: cab.y - 26, w: cab.w - 28, h: 26 }; }
+  const inner = { x: cab.x + 8, w: cab.w - 16 };
+  if (family === 'marshall') {
+    face = { x: inner.x, y: cab.y + 8, w: inner.w, h: 52 };
+    panel = { x: face.x + 4, y: face.y + face.h - 22, w: face.w - 8, h: 20 };
+    grille = { x: inner.x, y: face.y + face.h + 6, w: inner.w, h: cab.y + cab.h - (face.y + face.h + 6) - 8 };
+    plate = { cx: 160, y: face.y + 3, maxW: face.w * 0.6, center: true };
+  } else if (topRear) {
+    panel = { x: lid!.x + 10, y: lid!.y + 3, w: lid!.w - 20, h: 13 };
+    grille = { x: inner.x, y: cab.y + 8, w: inner.w, h: cab.h - 16 };
+    plate = family === 'vox' ? { cx: 160, y: grille.y + 8, maxW: grille.w * 0.6, center: true } : { x: grille.x + 8, y: grille.y + 8, maxW: grille.w - 16, center: false };
+  } else {
+    panel = { x: inner.x, y: cab.y + 8, w: inner.w, h: 44 };
+    grille = { x: inner.x, y: panel.y + panel.h + (family === 'ampeg' ? 10 : 6), w: inner.w, h: cab.y + cab.h - (panel.y + panel.h + (family === 'ampeg' ? 10 : 6)) - 8 };
+    plate = family === 'ampeg' ? { cx: 160, y: grille.y + 6, maxW: grille.w * 0.7, center: true } : { x: grille.x + 8, y: grille.y + 8, maxW: grille.w - 16, center: false };
+  }
+  const sr = wide ? 38 : 44;
+  speakers = wide ? [{ cx: grille.x + grille.w * 0.27, cy: grille.y + grille.h * 0.55, r: Math.min(sr, grille.h * 0.42) }, { cx: grille.x + grille.w * 0.73, cy: grille.y + grille.h * 0.55, r: Math.min(sr, grille.h * 0.42) }]
+    : [{ cx: 160, cy: grille.y + grille.h * 0.55, r: Math.min(sr, grille.h * 0.42) }];
+}
+
+// ---------- controls: toggles, knobs, inputs in one row ----------
+type KnobStyle = 'chicken' | 'skirt' | 'cap' | 'top';
+const knobStyle: KnobStyle = family === 'marshall' ? 'cap' : family === 'fenderBF' ? 'skirt' : topRear ? 'top' : 'chicken';
+const knobs = allKnobs.slice(0, shape === 'compact' ? 6 : 14);
+const inputs = family === 'marshall' ? (knobs.some((k) => /volume i\b|loudness/i.test(k)) ? 4 : 2) : family === 'fenderBF' ? (shape === 'combo212' ? 4 : 2) : family === 'ampeg' ? 2 : 0;
+const toggles = family === 'marshall' ? 2 : 0;
+const inputsLeft = family === 'fenderBF' || family === 'ampeg';
+const screen = shape === 'multi' || shape === 'modeling' ? { w: shape === 'multi' ? 58 : 46, h: shape === 'multi' ? 26 : 20 } : null;
+const jackW = 9, toggleW = 9;
+const reserveL = (inputsLeft ? inputs * jackW + 4 : 0) + toggles * toggleW + (screen ? screen.w + 10 : 0) + 6;
+const reserveR = (!inputsLeft ? inputs * jackW + 4 : 0) + 10;
+const rowX = panel.x + reserveL, rowW = panel.w - reserveL - reserveR;
+const n = Math.max(1, knobs.length);
+const slot = rowW / n;
+const r = Math.max(2.2, Math.min(panel.h * (knobStyle === 'top' ? 0.32 : 0.24), slot * 0.3));
+const ky = panel.y + panel.h * (knobStyle === 'top' ? 0.42 : 0.4);
+const angle = (i: number) => ((i * 53) % 120) - 60;
+/** Text width in em for the site's bold sans (a per-character table, on the wide side); every label is also given
+ *  textLength = this width, capped to its box, so the rendered text always fits whatever the real font measures. */
+const charW = (c: string) => c === ' ' ? 0.28 : "iIl.,:;!|'".includes(c) ? 0.32 : 'fjrt()[]/-'.includes(c) ? 0.42 : 'mwMW'.includes(c) ? 0.95 : /[A-Z]/.test(c) ? 0.74 : /[0-9]/.test(c) ? 0.62 : /[a-z]/.test(c) ? 0.6 : 0.62;
+const em = (s: string) => [...s].reduce((w, c) => w + charW(c), 0);
+const col = slot * 0.92;
+const lfs = (s: string) => Math.max(1.8, Math.min(r * 0.7, 5.5, col / em(s)));
+const lw = (s: string) => Math.min(col, em(s) * lfs(s));
+const jacks = Array.from({ length: inputs }, (_, i) => ({ cx: inputsLeft ? panel.x + 6 + jackW * (i + 0.5) : panel.x + panel.w - 6 - jackW * (inputs - i - 0.5), cy: ky }));
+const toggleXs = Array.from({ length: toggles }, (_, i) => panel.x + 6 + toggleW * (i + 0.5));
+
+// ---------- nameplate: plain text, sized to fit ----------
+const name = `${brand} ${model}`;
+const maxText = plate.maxW - 12;
+const pfs = Math.max(5, Math.min(shape === 'compact' ? 8 : plate.center ? 12 : 11, maxText / em(name)));
+const textW = Math.min(maxText, em(name) * pfs);
+const plateW = textW + 12;
+const plateX = plate.center ? plate.cx! - plateW / 2 : plate.x!;
+
+const switches = shape === 'multi' ? Array.from({ length: 4 }, (_, i) => ({ cx: cab.x + cab.w * 0.5 + i * ((cab.w * 0.5 - 34) / 3), cy: cab.y + cab.h - 22 })) : [];
+const title = `${name}${tech ? `, ${tech}` : ''}: ${knobs.length ? knobs.join(', ') : 'no knobs listed'}`;
+// Self-contained: fonts are attributes (no page CSS), so the same SVG works inline and as an image file.
+const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+const ROUND = "ui-rounded, 'SF Pro Rounded', Nunito, -apple-system, BlinkMacSystemFont, sans-serif";
+const front = (b: Box, rx = 9) => ({ x: b.x, y: b.y, width: b.w, height: b.h, rx });
+---
+<svg class:list={['amp-art', `aa-${size}`]} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="100%" style="display:block;height:auto;overflow:hidden" role="img" aria-label={title}>
+  <defs>
+    <clipPath id={`${id}-clip`}><rect width="320" height="220" /></clipPath>
+    <pattern id={`${id}-tolex`} width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="4" height="4" fill={look.tolex[0]} /><rect width="2" height="4" fill={look.tolex[1]} />
+    </pattern>
+    {look.weave === 'basket' && (
+      <pattern id={`${id}-grille`} width="6" height="6" patternUnits="userSpaceOnUse">
+        <rect width="6" height="6" fill={look.grille[1]} /><rect width="3" height="3" fill={look.grille[0]} /><rect x="3" y="3" width="3" height="3" fill={look.grille[0]} />
+      </pattern>
+    )}
+    {look.weave === 'diamond' && (
+      <pattern id={`${id}-grille`} width="8" height="8" patternUnits="userSpaceOnUse">
+        <rect width="8" height="8" fill={look.grille[1]} /><path d="M4 0 L8 4 L4 8 L0 4 Z" fill="none" stroke={look.grille[0]} stroke-width="1.2" />
+      </pattern>
+    )}
+    {look.weave === 'salt' && (
+      <pattern id={`${id}-grille`} width="6" height="6" patternUnits="userSpaceOnUse">
+        <rect width="6" height="6" fill={look.grille[1]} /><rect width="3" height="3" fill={look.grille[0]} /><rect x="3" y="3" width="3" height="3" fill={look.grille[0]} />
+        <circle cx="1" cy="4.5" r=".45" fill="#cfc6b2" /><circle cx="4.5" cy="1.2" r=".4" fill="#cfc6b2" />
+      </pattern>
+    )}
+    {look.weave === 'cloth' && (
+      <pattern id={`${id}-grille`} width="3" height="3" patternUnits="userSpaceOnUse">
+        <rect width="3" height="3" fill={look.grille[1]} /><rect width="1.5" height="3" fill={look.grille[0]} />
+      </pattern>
+    )}
+    <radialGradient id={`${id}-cone`}><stop offset="0" stop-color="#000" stop-opacity=".05" /><stop offset=".7" stop-color="#000" stop-opacity=".22" /><stop offset="1" stop-color="#000" stop-opacity=".05" /></radialGradient>
+    <linearGradient id={`${id}-sheen`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18" /><stop offset=".5" stop-color="#fff" stop-opacity="0" /><stop offset="1" stop-color="#000" stop-opacity=".12" /></linearGradient>
+  </defs>
+
+  <g clip-path={`url(#${id}-clip)`}>
+  <ellipse fill="rgb(0 0 0 / .22)" cx="160" cy="208" rx={cab.w * 0.52} ry="7" />
+
+  <!-- cabinet -->
+  {head && <rect {...front(head, 7)} fill={`url(#${id}-tolex)`} />}
+  {lid && <path d={`M${cab.x} ${cab.y + 2} L${lid.x} ${lid.y} H${lid.x + lid.w} L${cab.x + cab.w} ${cab.y + 2} Z`} fill={look.tolex[1]} />}
+  {lid && <path d={`M${cab.x} ${cab.y + 2} L${lid.x} ${lid.y} H${lid.x + lid.w} L${cab.x + cab.w} ${cab.y + 2} Z`} fill="#fff" opacity=".1" />}
+  {shape === 'multi'
+    ? <path d={`M${cab.x + 10} ${cab.y} H${cab.x + cab.w - 10} L${cab.x + cab.w} ${cab.y + cab.h} H${cab.x} Z`} fill={look.tolex[0]} stroke={look.tolex[1]} stroke-width="2" />
+    : <rect {...front(cab)} fill={`url(#${id}-tolex)`} />}
+  {shape === 'multi' ? <path d={`M${cab.x + 10} ${cab.y} H${cab.x + cab.w - 10} L${cab.x + cab.w} ${cab.y + cab.h} H${cab.x} Z`} fill={`url(#${id}-sheen)`} /> : <rect {...front(cab)} fill={`url(#${id}-sheen)`} />}
+  {head && <rect {...front(head, 7)} fill={`url(#${id}-sheen)`} />}
+  {handle && !head && !lid && shape !== 'multi' && <rect x={160 - 24} y={cab.y - 7} width="48" height="9" rx="4.5" fill="#111" />}
+  {lid && <rect x={160 - 22} y={lid.y + lid.h * 0.55} width="44" height="7" rx="3.5" fill="#111" />}
+  {head && <rect x={160 - 22} y={head.y - 6} width="44" height="8" rx="4" fill="#111" />}
+  {shape === 'stack' && [[cab.x, cab.y], [cab.x + cab.w - 12, cab.y], [cab.x, cab.y + cab.h - 12], [cab.x + cab.w - 12, cab.y + cab.h - 12]].map(([x, y]) => <rect x={x} y={y} width="12" height="12" rx="3" fill="#0d0d0d" />)}
+  {feet && <><rect x={cab.x + 14} y={cab.y + cab.h} width="18" height="4" rx="2" fill="#0d0d0d" /><rect x={cab.x + cab.w - 32} y={cab.y + cab.h} width="18" height="4" rx="2" fill="#0d0d0d" /></>}
+  {family === 'vox' && lid && Array.from({ length: 9 }, (_, i) => <rect x={160 - 40 + i * 9} y={lid.y + lid.h - 6} width="5" height="3" rx="1" fill="#c9a45a" opacity=".85" />)}
+
+  <!-- grille cloth, speakers showing through, piping -->
+  {grille && <>
+    <rect {...front(grille, 4)} fill={`url(#${id}-grille)`} />
+    {shape === 'stack' && family === 'marshall' && vintage && <rect x={grille.x} y={grille.y} width={grille.w} height={grille.h / 2} fill="#fff" opacity=".06" />}
+    {shape === 'stack' && family === 'marshall' && vintage && <line x1={grille.x} x2={grille.x + grille.w} y1={grille.y + grille.h / 2} y2={grille.y + grille.h / 2} stroke="#000" stroke-opacity=".35" stroke-width="1" />}
+    {speakers.map((s) => <circle cx={s.cx} cy={s.cy} r={s.r} fill={`url(#${id}-cone)`} />)}
+    <rect {...front(grille, 4)} fill="none" stroke={look.piping} stroke-width={family === 'vox' ? 2.2 : 1.6} opacity=".9" />
+  </>}
+
+  <!-- Marshall-style face: piping around and across, plate high, panel at the bottom edge -->
+  {face && <>
+    <rect {...front(face, 3)} fill="none" stroke={look.piping} stroke-width="1.1" opacity=".85" />
+    <line x1={face.x} x2={face.x + face.w} y1={panel.y - 3} y2={panel.y - 3} stroke={look.piping} stroke-width="1.1" opacity=".85" />
+  </>}
+
+  <!-- control panel -->
+  {topRear && lid
+    ? <path d={`M${panel.x} ${panel.y + panel.h} L${panel.x + 3} ${panel.y} H${panel.x + panel.w - 3} L${panel.x + panel.w} ${panel.y + panel.h} Z`} fill={look.panel} />
+    : <rect x={panel.x} y={panel.y} width={panel.w} height={panel.h} rx="3" fill={look.panel} />}
+  <rect x={panel.x} y={panel.y} width={panel.w} height={panel.h} fill="none" data-panel />
+  <rect x={panel.x} y={panel.y} width={panel.w} height={panel.h} rx="3" fill={`url(#${id}-sheen)`} />
+  {family === 'ampeg' && <rect x={panel.x} y={panel.y + panel.h + 2} width={panel.w} height="3" fill="#2f6fd1" />}
+  {screen && <rect x={panel.x + 8} y={ky - screen.h / 2} width={screen.w} height={screen.h} rx="3" fill="#0d1513" stroke="#000" stroke-width="1" />}
+  {screen && <rect x={panel.x + 12} y={ky - 2} width={screen.w * 0.55} height="3" rx="1.5" fill="#3ee6c4" opacity=".8" />}
+  {toggleXs.map((x) => <g><rect x={x - 2} y={ky - r} width="4" height={r * 2} rx="2" fill="#1a1a1a" /><line x1={x} x2={x} y1={ky} y2={ky - r * 1.4} stroke="#d8d8d8" stroke-width="1.4" stroke-linecap="round" /></g>)}
+  {jacks.map((j) => <g><circle cx={j.cx} cy={j.cy} r={Math.min(3.4, r * 0.8)} fill="#8f949a" /><circle cx={j.cx} cy={j.cy} r={Math.min(1.8, r * 0.45)} fill="#0c0c0c" /></g>)}
+  {knobStyle !== 'top' && <circle cx={panel.x + panel.w - 5} cy={panel.y + 5} r="2" fill="#ff4a3d" />}
+  {knobs.map((k, i) => {
+    const cx = rowX + slot * (i + 0.5);
+    return (
+      <g transform={`translate(${cx} ${ky})`}>
+        {knobStyle === 'chicken' && <>
+          <circle r={r * 1.05} fill={look.rim} />
+          <g transform={`rotate(${angle(i)})`}>
+            <path d={`M0 ${-r * 1.35} L${r * 0.42} ${-r * 0.1} L${r * 0.3} ${r * 0.55} L${-r * 0.3} ${r * 0.55} L${-r * 0.42} ${-r * 0.1} Z`} fill={look.knob} />
+            <circle r={r * 0.62} fill={look.knob} />
+            <line x1="0" y1={-r * 0.2} x2="0" y2={-r * 1.15} stroke={look.pointer} stroke-width={Math.max(0.6, r * 0.16)} stroke-linecap="round" />
+          </g>
+        </>}
+        {knobStyle === 'skirt' && <>
+          <circle r={r * 1.15} fill={look.rim} />
+          <circle r={r * 0.78} fill={look.knob} />
+          <line transform={`rotate(${angle(i)})`} x1="0" y1={-r * 0.3} x2="0" y2={-r * 1.1} stroke={look.pointer} stroke-width={Math.max(0.6, r * 0.14)} stroke-linecap="round" />
+        </>}
+        {knobStyle === 'cap' && <>
+          <circle r={r} fill={look.knob} />
+          <circle r={r * 0.55} fill={look.pointer} />
+          <line transform={`rotate(${angle(i)})`} x1="0" y1={-r * 0.55} x2="0" y2={-r} stroke={look.pointer} stroke-width={Math.max(0.5, r * 0.14)} />
+        </>}
+        {knobStyle === 'top' && <>
+          <ellipse rx={r} ry={r * 0.6} fill={look.rim} />
+          <ellipse rx={r * 0.8} ry={r * 0.48} fill={look.knob} />
+          <line transform={`scale(1 .6) rotate(${angle(i)})`} x1="0" y1="0" x2="0" y2={-r * 0.95} stroke={look.pointer} stroke-width={Math.max(0.5, r * 0.18)} stroke-linecap="round" />
+        </>}
+        <text y={(knobStyle === 'top' ? r * 0.6 : r * 1.25) + lfs(k.toUpperCase()) + 0.5} font-size={lfs(k.toUpperCase())} fill={look.ink} font-family={SANS} font-weight="800" text-anchor="middle" textLength={lw(k.toUpperCase())} lengthAdjust="spacingAndGlyphs" data-col={slot}><title>{k}</title>{k.toUpperCase()}</text>
+      </g>
+    );
+  })}
+  {!knobs.length && <text x={panel.x + panel.w / 2} y={ky + 3} font-size="7" fill={look.ink} font-family={SANS} font-weight="800" text-anchor="middle" textLength={Math.min(panel.w - 20, em('NO KNOBS LISTED') * 7)} lengthAdjust="spacingAndGlyphs">NO KNOBS LISTED</text>}
+
+  {switches.map((s) => <><circle cx={s.cx} cy={s.cy} r="8" fill="#9aa0a6" /><circle cx={s.cx} cy={s.cy} r="5.5" fill="#c9ced3" /></>)}
+
+  <!-- nameplate: text only, where the maker's plate sits -->
+  <rect x={plateX} y={plate.y} width={plateW} height={pfs + 8} rx="3" fill={look.plate === 'none' ? 'none' : look.plate} opacity=".92" data-plate />
+  <text x={plate.center ? plateX + plateW / 2 : plateX + 6} y={plate.y + pfs + 2.5} font-size={pfs} fill={look.plateInk} font-family={ROUND} font-weight="900" text-anchor={plate.center ? 'middle' : 'start'} textLength={textW} lengthAdjust="spacingAndGlyphs" data-in-plate>{name}</text>
+  </g>
+</svg>
+

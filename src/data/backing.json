@@ -1,0 +1,15 @@
+{
+  "source": "ToneHub/Practice/Train/BackingSearch.swift (BackingStyle words, BackingSearch.tempoRange) and BackingFinder.swift (defaults: E minor, blues, any tempo).",
+  "styles": [
+    { "id": "rock", "title": "Rock", "words": ["rock", "hard rock", "classic rock", "grunge", "punk"] },
+    { "id": "blues", "title": "Blues", "words": ["blues", "shuffle", "12 bar"] },
+    { "id": "funk", "title": "Funk", "words": ["funk", "funky"] },
+    { "id": "metal", "title": "Metal", "words": ["metal", "djent", "thrash", "heavy"] },
+    { "id": "ballad", "title": "Ballad", "words": ["ballad", "power ballad", "slow", "emotional"] },
+    { "id": "jazz", "title": "Jazz", "words": ["jazz", "swing", "bossa", "ii v i", "fusion"] },
+    { "id": "pop", "title": "Pop", "words": ["pop"] },
+    { "id": "acoustic", "title": "Acoustic", "words": ["acoustic", "unplugged", "folk"] }
+  ],
+  "tempoRange": [40, 200],
+  "defaults": { "key": { "root": 4, "minor": true }, "style": "blues", "bpm": null }
+}

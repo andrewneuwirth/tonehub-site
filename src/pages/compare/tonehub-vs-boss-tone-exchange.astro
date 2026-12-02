@@ -1,0 +1,58 @@
+---
+// Sources, checked 2026-12-02 (BOSS facts only from BOSS / Roland pages and Roland's App Store / Google Play listings):
+//   https://articles.boss.info/the-definitive-guide-to-boss-tone-exchange/   free; Roland account to sign in, browse, download,
+//                                                                            upload; Livesets made in BOSS Tone Studio; curated
+//                                                                            sets; artist/song search returns user Livesets
+//   https://static.roland.com/manuals/gx-100_bts_mobile_v200/en-US/118700811185771915.html   whole Livesets only, not single memories
+//   https://support.roland.com/hc/en-us/articles/6807483161627-BOSS-TONE-EXCHANGE-Which-models-will-work-with-BOSS-TONE-EXCHANGE
+//                                                                            supported Katana, GT, GX, ME, SY, VG, WAZA-AIR models
+//   https://support.roland.com/hc/en-us/articles/6807411481755-BOSS-TONE-EXCHANGE-Can-I-use-the-same-Liveset-downloaded-from-BOSS-TONE-EXCHANGE-with-other-BOSS-products
+//                                                                            Livesets shared only between certain model pairs
+//   https://apps.apple.com/us/app/bts-for-katana-gen-3/id6477823493           free iOS app; needs Katana Gen 3 (fw 1.06+) + BT-DUAL
+//   https://play.google.com/store/apps/details?id=jp.co.roland.BossKatana3Editor   Android version
+//   https://www.boss.info/us/products/katana_artist_gen_3/downloads/?lang=en-US      BOSS Tone Studio for Windows and macOS
+// Roland support pages blocked direct fetching; read through the search tool on those exact URLs. Not verified: library size.
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+---
+<Compare
+  title="ToneHub vs BOSS Tone Exchange: song tones for your amp · ToneHub"
+  description="BOSS Tone Exchange shares free patches for BOSS Katana, GT, GX and ME units. ToneHub measures amp settings from a song's audio for any amp. When to use each."
+  h1="ToneHub vs BOSS Tone Exchange"
+  answer="BOSS Tone Exchange is BOSS’s free library of patches (Livesets) shared by players and BOSS’s own curators, which you load into a supported BOSS unit such as a Katana amp or a GT, GX or ME multi-effects through BOSS Tone Studio. Searching an artist or song finds patches players made to match it. ToneHub measures amp and cab settings from a clip of the song’s audio and maps them onto the knobs of whichever amp you own, free in the browser. If you have a supported BOSS unit, Tone Exchange gives you a complete patch with effects in one download; ToneHub is for any amp, and for songs nobody has shared a patch for."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'ToneHub compared with BOSS Tone Exchange',
+    head: ['', 'ToneHub', 'BOSS Tone Exchange'],
+    rows: [
+      ['What you get', 'Amp settings measured from the recording; in the app, also guitar, pickup position and suggested pedals', 'Complete patches (Livesets) made by players and BOSS curators'],
+      ['Gear', 'Settings for <a href="/amps">319 amps and modelers</a>, any brand', 'Supported BOSS units: Katana amps, GT, GX, ME, SY, VG and WAZA-AIR models'],
+      ['Song coverage', 'Any song you have a clip of', 'Songs and artists someone has made a Liveset for'],
+      ['Effects', 'Suggested pedals in the app; you set them yourself', 'Included in the patch'],
+      ['Price', 'Free, no ads', 'Free'],
+      ['Account', 'None', 'Roland account'],
+      ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> (iOS 17+); no Android', 'Web, plus BOSS Tone Studio on desktop and mobile (varies by model)'],
+    ],
+  }}
+  sections={[
+    { h: 'How BOSS Tone Exchange works', p: [
+      'Players build patches in BOSS Tone Studio and upload them as Livesets with a genre, tags, a gear list and an optional YouTube demo. Others rate, save and download them, sorted by newest, most popular or most downloaded. BOSS’s tone curators publish sets too.',
+      'Livesets download whole; you can’t pick out one memory. They load into the editor for your model and then onto the unit. Some Livesets only work on the model they were made for, so check the model before you download.',
+    ] },
+    { h: 'How ToneHub works', p: [
+      'On <a href="/match">Match a tone</a> you drop in a clip and ToneHub’s open-source model (<a href="https://github.com/andrewneuwirth/tonematch">ToneMatch</a>) predicts gain, bass, mid, treble, presence and cab settings from the audio, in your browser, with nothing uploaded. ToneHub translates them onto your amp’s knobs, including Katana models.',
+      'Settings shown on song pages were measured from Apple Music’s 30-second previews and are a starting point. The iPhone app suggests pedals and pickups for the song, but ToneHub doesn’t load patches onto your amp; you turn the knobs.',
+    ] },
+  ]}
+  choose={[
+    { h: 'Choose BOSS Tone Exchange if', p: ['You own a supported BOSS unit and someone has shared a patch for the song. You get the amp, effects and routing in one go, often with a demo video.'] },
+    { h: 'Choose ToneHub if', p: ['You play a non-BOSS amp, the song has no shared patch, or you want settings taken from the recording rather than one player’s take on it.'] },
+    { h: 'Use both', p: ['On a Katana, start from ToneHub’s amp settings for the song, then add effects from a Liveset or your own.'] },
+  ]}
+  faq={[
+    { q: 'Is BOSS Tone Exchange free?', a: 'Yes, with a free Roland account.' },
+    { q: 'Do I need BOSS hardware?', a: 'You can browse and download without a unit, but to hear a patch you load it into a supported BOSS amp or multi-effects.' },
+    { q: 'Does ToneHub work with BOSS Katana?', a: 'Yes. Pick your Katana on ToneHub’s <a href="/amps">amp list</a> and settings are shown on its knobs. ToneHub doesn’t send patches to the amp.' },
+    { q: 'Can I find a patch for a specific song on Tone Exchange?', a: 'Searching a song or artist returns Livesets players made to match it. Coverage depends on what has been shared.' },
+  ]}
+/>

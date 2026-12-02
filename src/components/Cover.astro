@@ -1,0 +1,13 @@
+---
+// A Cover Art Archive cover, or a tile with the album name when there is none. Never Apple artwork (that stays next to playback).
+// CAA serves 250, 500 and 1200 px fronts; pick at least 2x the shown size so covers stay sharp on retina screens.
+interface Props { src: string | null; alt?: string; label?: string; px?: number; class?: string; eager?: boolean }
+const { src, alt = '', label = '', px = 160, class: cls = '', eager = false } = Astro.props;
+const want = px * 2 <= 250 ? 250 : px * 2 <= 500 ? 500 : 1200;
+// Served through our own /img/cover route (cached at the edge), not straight from CAA.
+const rg = src?.match(/release-group\/([0-9a-f-]{36})\//)?.[1];
+const url = rg ? `/img/cover/${rg}/${want}` : null;
+---
+{url
+  ? <img class:list={['cover', cls]} src={url} alt={alt} width={px} height={px} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  : <span class:list={['cover-ph', cls]} aria-hidden={alt ? undefined : 'true'}>{label}</span>}

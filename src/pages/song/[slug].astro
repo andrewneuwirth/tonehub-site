@@ -1,0 +1,197 @@
+---
+// A song's home, laid out like a CritPicks game page: hero (cover with playback, title, chips, actions, Match card),
+// then an "On this page" rail beside the sections. Apple artwork stays in the hero, next to the preview and Apple link.
+import Base from '@/layouts/Base.astro';
+import BackLink from '@/components/BackLink.astro';
+import Cover from '@/components/Cover.astro';
+import AppStoreBadge from '@/components/AppStoreBadge.astro';
+import Fretboard from '@/components/Fretboard.svelte';
+import { art, getSong, songPath } from '@/lib/apple';
+import { getBpm, getCredits, keyName, soloScales, tabLinks } from '@/lib/songdata';
+import { listsFor } from '@/lib/lists';
+import { photoOf } from '@/lib/photos';
+import { fretNotes, soloShapes } from '@/lib/theory';
+import OnYourRig from '@/components/rig/OnYourRig.svelte';
+import toneMatches from '@/data/tone-matches.json';
+
+const id = (Astro.params.slug ?? '').split('-')[0];
+let song: Awaited<ReturnType<typeof getSong>> = null;
+try { song = await getSong(id); } catch (e) { console.error('song failed:', (e as Error).message); }
+if (!song) return Astro.rewrite('/404');
+const path = songPath(song);
+if (Astro.url.pathname !== path) return Astro.redirect(path, 301);
+
+const quiet = <T,>(p: Promise<T>, what: string) => p.catch((e: Error) => { console.error(`${what} failed:`, e.message); return null; });
+const [bpm, credits] = await Promise.all([quiet(getBpm(song.name, song.artist), 'getsongbpm'), quiet(getCredits(song.isrc), 'musicbrainz')]);
+const tabs = tabLinks(song.name, song.artist);
+const onLists = listsFor(song.id);
+const list = onLists[0] ?? null;
+const more = list ? list.songs.filter((s) => s.id !== song!.id).slice(0, 8) : [];
+const secs = song.durationMs ? Math.round(song.durationMs / 1000) : 0;
+const mins = secs ? `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}` : null;
+// Visible credit for every photo shown (the licenses require attribution, not just a tooltip).
+const photoCredits = credits ? [...credits.guitar, ...credits.other].flatMap((c) => { const ph = photoOf(c.mbid); return ph ? [{ name: c.name, credit: ph.credit, source: ph.source }] : []; }) : [];
+const hasCredits = !!credits && (credits.guitar.length > 0 || credits.other.length > 0);
+// Listed in Google only with real content beyond Apple's basics: key/tempo or recording credits.
+const indexable = !!bpm || hasCredits;
+const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+const solo = bpm?.key ? soloScales(bpm.key) : [];
+const first = bpm?.key ? soloShapes(bpm.key)[0] : null;
+const meta = [song.album, song.year, song.genres[0], mins].filter(Boolean);
+const match = (toneMatches as Record<string, { gain: number; bass: number; mid: number; treble: number; presence: number; confidence?: string; guitar?: boolean }>)[song.id];
+const onRig = match?.guitar ? match : null;
+const TOC = [
+  ['play', 'Play it'], ...(onRig ? [['rig', 'On your rig']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
+  ...(hasCredits ? [['credits', 'On the recording']] : []), ['tones', 'Tones from players'], ...(more.length ? [['more', 'More songs']] : []),
+];
+---
+<Base title={`${song.name} by ${song.artist}: guitar tone, key and tabs · ToneHub`} description={`${song.name} by ${song.artist}${bpm?.key ? ` is in ${keyName(bpm.key)}` : ''}${bpm?.tempo ? ` at ${bpm.tempo} BPM` : ''}. Tabs, what to solo with, who played guitar, and amp settings for its tone.`} noindex={!indexable}>
+  <section class="song-hero">
+    <div class="wrap">
+      <div class="art">
+        <img src={art(song.artwork, 600)} alt={`${song.album} cover`} width="260" height="260" />
+        {song.preview && <audio controls preload="none" src={song.preview} aria-label="30-second preview"></audio>}
+      </div>
+      <div class="hero-main">
+        <p class="crumbs"><BackLink href={list ? `/songs/${list.slug}` : '/songs'} label={list ? list.title : 'Songs'} /></p>
+        <h1>{song.name}</h1>
+        <p class="by">{song.artist}</p>
+        {meta.length > 0 && <p class="meta">{meta.map((m, i) => <>{i > 0 && <span class="sep" aria-hidden="true">·</span>}{m}</>)}</p>}
+        {bpm && (
+          <div class="chips">
+            {bpm.key && <a class="chip" href="#solo">Key <b>{keyName(bpm.key)}</b></a>}
+            {bpm.tempo && <span class="chip"><b>{bpm.tempo}</b> BPM</span>}
+            {bpm.beatsPerBar && <span class="chip"><b>{bpm.beatsPerBar}/4</b> time</span>}
+          </div>
+        )}
+        <div class="actions">
+          <a class="btn primary" href={`tonehub://song/apple/${song.id}`}>Open in ToneHub</a>
+          <AppStoreBadge height={42} />
+          <a class="btn" href={song.appleUrl} rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Apple Music</a>
+          <a class="btn" href="#tabs">Tabs</a>
+        </div>
+      </div>
+      <aside class="side-card">
+        <h2>Match this tone</h2>
+        <ul class="knob-list" aria-label="Settings it gives"><li>Gain</li><li>Bass</li><li>Mid</li><li>Treble</li><li>Presence</li><li>Cab</li></ul>
+        <a class="btn primary block-btn" href={`/match?song=${song.id}`}>Match from a clip</a>
+        <p class="fine">Runs in your browser. Nothing is uploaded.</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap song-body">
+    <nav class="toc" aria-label="On this page">
+      <div class="mini">
+        <img src={art(song.artwork, 88)} alt="" width="44" height="44" />
+        <div><b>{song.name}</b><span>{song.artist}{song.year ? ` · ${song.year}` : ''}</span></div>
+      </div>
+      <h4>On this page</h4>
+      {TOC.map(([href, label]) => <a href={`#${href}`}>{label}</a>)}
+    </nav>
+
+    <div>
+      <section class="block" id="play">
+        <div class="block-head"><h2>Play it</h2>{bpm && <span>Key and tempo from <a href={bpm.pageUrl ?? 'https://getsongbpm.com'} rel="noopener">GetSongBPM</a></span>}</div>
+        <dl class="facts">
+          <div class="fact"><dt>Key</dt><dd>{bpm?.key ? keyName(bpm.key) : '–'}</dd></div>
+          <div class="fact"><dt>Tempo</dt><dd>{bpm?.tempo ? <>{bpm.tempo}<small> BPM</small></> : '–'}</dd>
+            {bpm?.tempo && <button type="button" class="playbtn fact-play" data-metro={bpm.tempo} data-beats={bpm.beatsPerBar ?? 4} aria-pressed="false" aria-label={`Click at ${bpm.tempo} BPM`} title="Metronome"><svg class="i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg><svg class="i-stop" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>}</div>
+          <div class="fact"><dt>Time</dt><dd>{bpm?.beatsPerBar ? `${bpm.beatsPerBar}/4` : '–'}</dd></div>
+          <div class="fact"><dt>Length</dt><dd>{mins ?? '–'}</dd></div>
+        </dl>
+        {!bpm && <p class="source">No key or tempo listed for this recording yet.</p>}
+      </section>
+
+      {onRig && (
+        <section class="block" id="rig">
+          <div class="block-head"><h2>On your rig</h2><span>Measured from the recording's preview</span></div>
+          <OnYourRig client:visible match={onRig} />
+        </section>
+      )}
+
+      <section class="block" id="tabs">
+        <div class="block-head"><h2>Tabs</h2><span>Search results open on each site</span></div>
+        <div class="links">
+          {tabs.map((t) => (
+            <a class="link-card" href={t.url} rel="noopener nofollow" target="_blank">
+              <img src={t.logo} alt="" width="40" height="40" loading="lazy" />
+              <span><b>{t.name}</b><small>{t.what}</small></span>
+              <svg class="ext" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      {bpm?.key && first && (
+        <section class="block" id="solo">
+          <div class="block-head"><h2>What to solo with</h2><span>In {keyName(bpm.key)}</span></div>
+          <ul class="solo-rows">
+            {solo.map((s) => (
+              <li>
+                <button type="button" class="playbtn" data-seq={s.run.join(',')} aria-pressed="false" aria-label={`Play ${s.name}`}><svg class="i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg><svg class="i-stop" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>
+                <a href={s.href}>
+                  <span class="t"><b>{s.name}</b>{s.same.length > 0 && <small>Same notes as {s.same[0]}</small>}</span>
+                  <span class="notes">{s.notes.map((n) => <i>{n}</i>)}</span>
+                  <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <div class="panel" style="margin-top:16px">
+            <h3>{solo[0].name} <a class="see-all small" href={solo[0].href}>Positions and chords</a></h3>
+            <Fretboard client:visible notes={fretNotes(first.shape, first.root)} title={solo[0].name} />
+          </div>
+        </section>
+      )}
+
+      {hasCredits && (
+        <section class="block" id="credits">
+          <div class="block-head"><h2>On the recording</h2><span>{credits!.firstRelease && <>First released {credits!.firstRelease} · </>}Credits from <a href={credits!.recordingUrl} rel="noopener">MusicBrainz</a></span></div>
+          <div class="panel">
+            {credits!.guitar.length > 0 && (
+              <>
+                <h3>Guitar</h3>
+                <ul class="people">{credits!.guitar.map((c) => { const ph = photoOf(c.mbid); return <li>{ph ? <img class="av" src={ph.src} alt="" width="44" height="44" loading="lazy" title={ph.credit} /> : <span class="av">{initials(c.name)}</span>}<div><b>{c.name}</b><span>{c.role}</span></div></li>; })}</ul>
+              </>
+            )}
+            {credits!.other.length > 0 && (
+              <>
+                <h3 class:list={[credits!.guitar.length && 'mt']}>Everyone else</h3>
+                <ul class="people">{credits!.other.map((c) => { const ph = photoOf(c.mbid); return <li>{ph ? <img class="av" src={ph.src} alt="" width="44" height="44" loading="lazy" title={ph.credit} /> : <span class="av">{initials(c.name)}</span>}<div><b>{c.name}</b><span>{c.role}</span></div></li>; })}</ul>
+              </>
+            )}
+            {photoCredits.length > 0 && (
+              <p class="photo-credits">Photos: {photoCredits.map((p, i) => <>{i > 0 && '; '}{p.name}, <a href={p.source} rel="noopener">{p.credit.replace(/^Photo: /, '')}</a></>)}</p>
+            )}
+          </div>
+        </section>
+      )}
+
+      <section class="block" id="tones">
+        <div class="block-head"><h2>Tones from players</h2></div>
+        <div class="empty">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="12" r="4"/><circle cx="17" cy="12" r="3"/><path d="M8 8v-1M8 16v1M17 9V8M17 15v1"/></svg>
+          <h3>No tones for this song yet</h3>
+          <a class="btn primary sm" href={`tonehub://song/apple/${song.id}`}>Make one in ToneHub</a>
+        </div>
+      </section>
+
+      {more.length > 0 && (
+        <section class="block" id="more">
+          <div class="block-head"><h2>More from {list!.title}</h2><a class="see-all" href={`/songs/${list!.slug}`}>See all</a></div>
+          <div class="shelf">
+            {more.map((s) => (
+              <a class="tile" href={songPath(s)}>
+                <Cover src={s.cover} label={s.album} px={168} />
+                <b>{s.name}</b><span>{s.artist}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  </div>
+</Base>
+
+<script>import '@/lib/sound-buttons';</script>

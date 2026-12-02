@@ -1,0 +1,21 @@
+---
+// The app's tuner (TunerScreen.swift) on the site.
+import Base from '@/layouts/Base.astro';
+import Tuner from '@/components/tools/Tuner.svelte';
+
+// Server-rendered so the middleware can allow the mic here (public/_headers turns it off for static pages).
+export const prerender = false;
+---
+<Base title="Guitar tuner: mic, strobe and alternate tunings · ToneHub" description="Free guitar tuner in the browser. Tune with your mic in standard, drop D, E flat, open G, DADGAD, 7-string, bass or ukulele, with a needle or a strobe." back={{ href: '/tools', label: 'Practice tools' }}>
+  <div class="wrap tool-page">
+    <header class="page-head">
+      <h1>Tuner</h1>
+      <p>Pick a tuning, tap Start, and play one string at a time.</p>
+    </header>
+    <div class="tool-body"><Tuner client:load /></div>
+  </div>
+</Base>
+<style>
+  .tool-page .page-head { padding-top: 16px; }
+  .tool-body { margin-top: 24px; }
+</style>

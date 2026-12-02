@@ -1,0 +1,20 @@
+---
+// Capo: Capo.swift's capoed tuning.
+import Base from '@/layouts/Base.astro';
+import Capo from '@/components/tools/Capo.svelte';
+
+export const prerender = true;
+---
+<Base title="Capo calculator: strings and chord shapes · ToneHub" description="Capo calculator: what each string and open chord shape sounds like with a capo on any fret, in standard and alternate tunings." back={{ href: '/tools', label: 'Practice tools' }}>
+  <div class="wrap tool-page">
+    <header class="page-head">
+      <h1>Capo</h1>
+      <p>The strings and shapes as they sound with the capo on.</p>
+    </header>
+    <div class="tool-body"><Capo client:load /></div>
+  </div>
+</Base>
+<style>
+  .tool-page .page-head { padding-top: 16px; }
+  .tool-body { margin-top: 24px; }
+</style>

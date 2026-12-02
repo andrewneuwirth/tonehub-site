@@ -1,0 +1,62 @@
+---
+// Artists tab (Leitwave's Composers): every guitar artist in the catalog, filtered by genre or name, most releases first.
+import Base from '@/layouts/Base.astro';
+import Art from '@/components/Art.astro';
+import Select from '@/components/ui/Select.svelte';
+import { artistPath, listArtists, listGenres, photoUrl } from '@/lib/catalog';
+import { photoOf } from '@/lib/photos';
+
+const PER = 60;
+const genre = Astro.url.searchParams.get('genre') || null;
+const q = (Astro.url.searchParams.get('q') ?? '').trim().slice(0, 80) || null;
+const page = Math.max(1, Number(Astro.url.searchParams.get('page')) || 1);
+let data: Awaited<ReturnType<typeof listArtists>> = { total: 0, items: [] };
+let genres: Awaited<ReturnType<typeof listGenres>> = [];
+let failed = false;
+try { [data, genres] = await Promise.all([listArtists({ genre, q, limit: PER, offset: (page - 1) * PER }), listGenres(60)]); }
+catch (e) { failed = true; console.error('artists failed:', (e as Error).message); }
+const link = (o: { genre?: string | null; page?: number }) => {
+  const p = new URLSearchParams();
+  const g = o.genre === undefined ? genre : o.genre;
+  if (g) p.set('genre', g);
+  if (q) p.set('q', q);
+  if (o.page && o.page > 1) p.set('page', String(o.page));
+  return `/artists${p.size ? `?${p}` : ''}`;
+};
+const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+const pages = Math.ceil(data.total / PER);
+---
+<Base title={genre ? `${genre[0].toUpperCase() + genre.slice(1)} artists · ToneHub` : 'Artists · ToneHub'} description="Every guitar artist: their albums, songs, keys and tones." noindex={!!q || page > 1}>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Artists</h1>
+      <p data-live-region="count">{failed ? "Artists aren't loading right now. Try again in a minute." : `${data.total.toLocaleString('en-US')} guitar artists${genre ? ` in ${genre}` : ''}. Every studio album, EP and single.`}</p>
+    </header>
+    <form class="filters" method="get" action="/artists" aria-label="Filter artists" data-live>
+      <Select client:idle label="Genre" name="genre" size="sm" showLabel="inline" submit value={genre ?? ''}
+        options={[{ value: '', label: 'All genres' }, ...genres.map((g) => ({ value: g.genre, label: g.genre.replace(/ music$/, '').replace(/^./, (c) => c.toUpperCase()), count: g.artists }))]} />
+      <label class="sr-only" for="aq">Find an artist</label>
+      <input id="aq" class="filter-q" name="q" type="search" value={q ?? ''} placeholder="Find an artist" maxlength="80" autocomplete="off" />
+      <noscript><button class="btn sm" type="submit">Apply</button></noscript>
+      <span data-live-region="clear">{(genre || q) && <a class="clear" href="/artists">Clear filters</a>}</span>
+    </form>
+    <ul class="artist-grid" data-live-region="grid">
+      {data.items.map((a) => {
+        const ph = photoOf(a.mbid);
+        return (
+          <li><a href={artistPath(a)}>
+            {ph ? <Art src={photoUrl(a.mbid, 512)} alt="" label={initials(a.name)} px={180} round /> : <span class="cover-ph round">{initials(a.name)}</span>}
+            <b>{a.name}</b><span>{a.album_count} releases{a.genres[0] ? ` · ${a.genres[0].replace(/ music$/, '')}` : ''}</span>
+          </a></li>
+        );
+      })}
+    </ul>
+    {pages > 1 && (
+      <nav class="pager" aria-label="Pages" data-live-region="pager">
+        {page > 1 && <a class="btn sm" href={link({ page: page - 1 })}>Previous</a>}
+        <span class="muted">Page {page} of {pages.toLocaleString('en-US')}</span>
+        {page < pages && <a class="btn sm" href={link({ page: page + 1 })}>Next</a>}
+      </nav>
+    )}
+  </div>
+</Base>

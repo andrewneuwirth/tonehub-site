@@ -1,0 +1,41 @@
+---
+// An album, EP or single. Track list, keys and tones join when the catalog's recordings are loaded (part 2).
+import Base from '@/layouts/Base.astro';
+import Art from '@/components/Art.astro';
+import { artistPath, getRelease, releasePath } from '@/lib/catalog';
+
+const mbid = (Astro.params.slug ?? '').match(/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/)?.[1];
+let r: Awaited<ReturnType<typeof getRelease>> = null;
+if (mbid) { try { r = await getRelease(mbid); } catch (e) { console.error('album failed:', (e as Error).message); } }
+if (!r) return Astro.rewrite('/404');
+if (Astro.url.pathname !== releasePath(r)) return Astro.redirect(releasePath(r), 301);
+// "Nov 25, 2026" / "Nov 2026" / "2026" from MusicBrainz's YYYY[-MM[-DD]].
+const released = (() => {
+  const d = r.date ?? (r.year ? String(r.year) : null);
+  if (!d) return null;
+  const [y, m, day] = d.split('-').map(Number);
+  if (!m) return String(y);
+  const dt = new Date(Date.UTC(y, m - 1, day || 1));
+  return dt.toLocaleDateString('en-US', { month: 'short', ...(day ? { day: 'numeric' } : {}), year: 'numeric', timeZone: 'UTC' });
+})();
+---
+<Base back={r.artist ? { href: artistPath(r.artist), label: r.artist.name } : { href: '/artists', label: 'Artists' }}
+  title={`${r.title} by ${r.artistCredit}: guitar tones and tabs · ToneHub`} description={`${r.title} (${r.type}${r.year ? `, ${r.year}` : ''}) by ${r.artistCredit}.`} noindex>
+  <div class="wrap">
+      <header class="album-head">
+        <Art rg={r.mbid} alt={`${r.title} cover`} label={r.title} px={260} eager />
+        <div>
+          <h1>{r.title}</h1>
+          <p class="by">{r.artist ? <a href={artistPath(r.artist)}>{r.artistCredit}</a> : r.artistCredit}</p>
+          <p class="meta">
+            <span class="chip">{r.type}</span>
+            {released && <span class="chip">Released <b>{released}</b></span>}
+          </p>
+        </div>
+      </header>
+    <section class="section">
+      <div class="panel empty"><h3>Track list coming soon</h3><p>Songs, keys, tempos and tones for this {r.type.toLowerCase()} are being loaded.</p></div>
+    </section>
+    <p class="source">Release from <a href={`https://musicbrainz.org/release-group/${r.mbid}`} rel="noopener">MusicBrainz</a>. Cover from the <a href="https://coverartarchive.org">Cover Art Archive</a>.</p>
+  </div>
+</Base>

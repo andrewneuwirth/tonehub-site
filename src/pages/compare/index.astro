@@ -1,0 +1,40 @@
+---
+// The Compare hub: one card per comparison page.
+import Base from '@/layouts/Base.astro';
+import AppStoreBadge from '@/components/AppStoreBadge.astro';
+
+export const prerender = true;
+const PAGES = [
+  { href: '/compare/best-apps-for-amp-settings', title: 'Best apps for amp settings for songs (2026)', text: 'Every option side by side: who each one is for, what it needs, and its limits.' },
+  { href: '/compare/tonehub-vs-chatgpt', title: 'ToneHub vs ChatGPT', text: 'Settings measured from the recording, or settings written from what is known about the song.' },
+  { href: '/compare/tonehub-vs-toneadapt', title: 'ToneHub vs ToneAdapt', text: 'Two ways to get a song’s amp settings on your own gear.' },
+  { href: '/compare/tonehub-vs-boss-tone-exchange', title: 'ToneHub vs BOSS Tone Exchange', text: 'Shared patches for BOSS gear, or settings for any amp.' },
+  { href: '/compare/tonehub-vs-fender-tone', title: 'ToneHub vs Fender Tone', text: 'Presets for Fender’s modeling amps, or settings for any amp.' },
+  { href: '/compare/tonehub-vs-spark-tonecloud', title: 'ToneHub vs Spark ToneCloud', text: 'Presets for Positive Grid Spark amps, or settings for any amp.' },
+  { href: '/compare/tonehub-vs-tonex-tonenet', title: 'ToneHub vs TONEX ToneNET', text: 'Tone Models for IK Multimedia TONEX, or settings for any amp.' },
+  { href: '/compare/tonehub-vs-tone3000', title: 'ToneHub and TONE3000', text: 'A capture library ToneHub’s iPhone app works with.' },
+];
+---
+<Base title="Compare ToneHub with other ways to get a song's guitar tone · ToneHub" description="How ToneHub compares with ChatGPT, ToneAdapt, BOSS Tone Exchange, Fender Tone, Spark ToneCloud, TONEX ToneNET and TONE3000 for getting a song's guitar tone.">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Compare</h1>
+      <p>How ToneHub compares with other ways to get a song’s guitar tone: chatbots, preset libraries for modeling amps, and capture libraries. Each page says who the other option suits better.</p>
+      <p>ToneHub is free on the web and on iPhone: song pages for any song on Apple Music, 41K+ guitar artists and 200K+ albums (as of December 2, 2026), a tone matcher and practice tools.</p>
+      <p class="badge"><AppStoreBadge height={44} /></p>
+    </header>
+    <ul class="cmp-cards" data-rows>
+      {PAGES.map((p) => <li><a class="panel" href={p.href}><b>{p.title}</b><small>{p.text}</small></a></li>)}
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .badge { margin-top: 18px !important; }
+  .cmp-cards { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .cmp-cards a { height: 100%; display: grid; align-content: start; gap: 6px; color: var(--text); text-decoration: none; transition: border-color .15s, transform .15s; }
+  .cmp-cards a:hover { border-color: var(--outline); transform: translateY(-2px); }
+  .cmp-cards b { font: 800 19px/1.25 var(--font-round); }
+  .cmp-cards small { color: var(--muted); font-size: 14px; line-height: 1.45; }
+  @media (prefers-reduced-motion: reduce) { .cmp-cards a { transition: none; } .cmp-cards a:hover { transform: none; } }
+</style>

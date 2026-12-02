@@ -1,0 +1,175 @@
+---
+// Home, structured like Leitwave's: the tweed amp hero (search in its display, catalog stats), then popular guitar
+// artists, new releases, genres, practice tools, the picked lists, Match and the app. Everything is read from the
+// catalog (edge-cached); a section whose data fails is left out, never the page.
+import Base from '@/layouts/Base.astro';
+import Cover from '@/components/Cover.astro';
+import Art from '@/components/Art.astro';
+import AmpHero, { type Stat } from '@/components/AmpHero.astro';
+import AppStoreBadge from '@/components/AppStoreBadge.astro';
+import { LISTS } from '@/lib/lists';
+import { songPath } from '@/lib/apple';
+import { artistPath, browseOptions, catalogStats, listArtists, newReleases, photoUrl, releasePath } from '@/lib/catalog';
+import { photoOf } from '@/lib/photos';
+
+const quiet = <T,>(p: Promise<T>, what: string) => p.catch((e: Error) => { console.error(`home ${what} failed:`, e.message); return null; });
+const [stats, artists, fresh, opts] = await Promise.all([
+  quiet(catalogStats(), 'stats'), quiet(listArtists({ limit: 12 }), 'artists'), quiet(newReleases(8), 'new'), quiet(browseOptions(), 'genres'),
+]);
+const k = (n: number) => (n >= 1000 ? `${Math.floor(n / 1000)}K+` : String(n));
+const heroStats: Stat[] = stats
+  ? [
+      { n: k(stats.artists), label: 'Guitar artists', color: '#C2560C' },
+      { n: k(stats.albums), label: 'Albums', color: '#0B6E65' },
+      { n: '84', label: 'Scales', color: '#5146D9' },
+      { n: '100M+', label: 'Songs to search', color: '#C62A6E' },
+    ]
+  : [{ n: '100M+', label: 'Songs to search', color: '#C62A6E' }, { n: '84', label: 'Scales', color: '#5146D9' }];
+const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+const GENRES = (opts?.genres ?? []).filter((g) => g.value !== 'rock music').slice(0, 14);
+const label = (g: string) => g.replace(/ music$/, '').replace(/^./, (c) => c.toUpperCase());
+const when = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+const riffs = LISTS[0];
+// Hero wash: the list songs' covers, served from img.tonehub.app (mirrored).
+const wall = [...new Set(LISTS.flatMap((l) => l.songs).map((s) => s.cover?.match(/release-group\/([0-9a-f-]{36})\//)?.[1]).filter(Boolean))]
+  .map((rg) => `https://img.tonehub.app/covers/${rg}-250.jpg`);
+const TOOLS = [
+  { href: '/tools/tuner', name: 'Tuner', note: 'Mic tuner, every common tuning', icon: 'M12 3v9M5 21a7 7 0 0 1 14 0' },
+  { href: '/tools/metronome', name: 'Metronome', note: 'Tap tempo, accents, speed trainer', icon: 'M8 21 12 3l4 18M6 21h12M12 13l5-5' },
+  { href: '/scales', name: 'Scales', note: '84 scales on the fretboard', icon: 'M4 6h16M4 10h16M4 14h16M4 18h16M8 4v16M14 4v16' },
+  { href: '/tools/chords', name: 'Chords', note: 'Shapes for any chord, playable', icon: 'M6 4v16M10 4v16M14 4v16M18 4v16M4 8h16M4 13h16' },
+  { href: '/tools/backing', name: 'Backing', note: 'Drone and groove in any key', icon: 'M3 12h3l3-8 4 16 3-8h5' },
+  { href: '/tools/capo', name: 'Capo', note: 'What each shape sounds like', icon: 'M4 9h16v6H4zM8 9V5M16 9V5' },
+];
+---
+<Base title="ToneHub: the guitar tone for every song" description="Key, tempo, tabs, who played guitar, and amp settings for any song. Every guitar artist and album, scales, a tuner and a metronome. Free, no ads.">
+  <AmpHero variant="tweed" stats={heroStats} phone="/assets/shots/result-amp@2x.webp" wall={wall} />
+
+  <div class="wrap">
+    {artists && artists.items.length > 0 && (
+      <section class="section">
+        <div class="section-head"><div><h2>Popular guitar artists</h2><p>Every album, EP and single.</p></div><a class="see-all" href="/artists">All artists</a></div>
+        <ul class="artist-row" data-stagger>
+          {artists.items.map((a) => {
+            const ph = photoOf(a.mbid);
+            return (
+              <li><a href={artistPath(a)}>
+                {ph ? <Art src={photoUrl(a.mbid, 512)} alt="" label={initials(a.name)} px={140} round /> : <span class="cover-ph round">{initials(a.name)}</span>}
+                <b>{a.name}</b>
+              </a></li>
+            );
+          })}
+        </ul>
+      </section>
+    )}
+
+    {fresh && fresh.length > 0 && (
+      <section class="section">
+        <div class="section-head"><div><h2>New releases</h2><p>The latest from guitar artists.</p></div><a class="see-all" href="/songs?sort=newest">See more</a></div>
+        <ul class="fresh" data-rows>
+          {fresh.map((r) => (
+            <li><a href={releasePath(r)}>
+              <Art rg={r.mbid} alt="" label={r.title} px={64} />
+              <span class="t"><b>{r.title}</b><span>{r.artist}{r.type !== 'Album' ? ` · ${r.type}` : ''}</span></span>
+              <span class="d">{when(r.date)}</span>
+            </a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {GENRES.length > 0 && (
+      <section class="section">
+        <div class="section-head"><div><h2>Browse by genre</h2></div><a class="see-all" href="/songs">Browse everything</a></div>
+        <nav class="genre-tiles">
+          {GENRES.map((g) => <a href={`/songs?genre=${encodeURIComponent(g.value)}`}><b>{label(g.value)}</b><span>{g.n.toLocaleString('en-US')} releases</span></a>)}
+        </nav>
+      </section>
+    )}
+
+    <section class="section">
+      <div class="section-head"><div><h2>Practice tools</h2><p>Free, in your browser. No sign-up.</p></div><a class="see-all" href="/tools">All tools</a></div>
+      <nav class="tool-grid" data-stagger>
+        {TOOLS.map((t) => (
+          <a href={t.href}>
+            <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={t.icon} /></svg></span>
+            <b>{t.name}</b><span>{t.note}</span>
+          </a>
+        ))}
+      </nav>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><h2>Song lists</h2><p>Where to start, by style.</p></div><a class="see-all" href="/songs?view=lists">All lists</a></div>
+      <div class="lists">
+        {LISTS.map((l) => (
+          <a class="list-card" href={`/songs/${l.slug}`}>
+            <div class="stack">{l.songs.filter((s) => s.cover).slice(0, 3).map((s) => <Cover src={s.cover} />)}</div>
+            <b>{l.title}</b><span>{l.songs.length} songs</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {riffs && (
+      <section class="section">
+        <div class="section-head"><div><h2>{riffs.title}</h2><p>The riffs every guitarist learns first.</p></div><a class="see-all" href={`/songs/${riffs.slug}`}>See all</a></div>
+        <div class="shelf">
+          {riffs.songs.map((s) => (
+            <a class="tile" href={songPath(s)}><Cover src={s.cover} label={s.album} px={168} /><b>{s.name}</b><span>{s.artist}</span></a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="section">
+      <div class="band tint">
+        <div>
+          <h2>Match any tone</h2>
+          <p class="muted">Drop in a clip of a song and get amp settings for its guitar tone in under a second. It runs on your device. Nothing is uploaded.</p>
+          <a class="btn primary" href="/match">Match a tone</a>
+        </div>
+        <div class="dials" aria-hidden="true">
+          {([['Gain', 0.72], ['Bass', 0.55], ['Mid', 0.6], ['Treble', 0.5], ['Presence', 0.42]] as const).map(([n, v]) => <span class="d"><i style={`--v:${v}`}></i><b>{(v * 10).toFixed(1)}</b>{n}</span>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="band dark">
+        <div>
+          <h2>ToneHub for iPhone</h2>
+          <p class="muted">Hear a song, get its tone on your own amp, then learn it with tabs, loops, a tuner and a metronome. Free forever, no ads.</p>
+          <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><AppStoreBadge height={50} /><a class="btn" href="/app">See what's in it</a></div>
+        </div>
+        <img class="shot" src="/assets/shots/result@2x.webp" alt="ToneHub's result for Everlong by Foo Fighters: a close match with gain, bass, mid and treble set" width="300" loading="lazy" />
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  /* Sideways rows: overflow-y hidden, or the scroll-reveal's 14px rise makes them scroll vertically (owner hit it 3x). */
+  .artist-row { list-style: none; padding: 4px 0 8px; margin: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 140px; gap: 22px;
+    overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .artist-row a { display: grid; justify-items: center; gap: 8px; color: var(--text); text-decoration: none; text-align: center; }
+  .artist-row :global(.cover), .artist-row :global(.cover-ph) { width: 140px; }
+  .artist-row :global(.cover-ph) { font-size: 30px; }
+  .artist-row b { font-size: 14px; line-height: 1.25; }
+  .fresh { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+  .fresh li { border-top: 1px solid var(--divider); }
+  .fresh a { display: grid; grid-template-columns: 64px 1fr auto; gap: 14px; align-items: center; padding: 12px 0; color: var(--text); text-decoration: none; }
+  .fresh :global(.cover), .fresh :global(.cover-ph) { width: 64px; font-size: 9px; }
+  .fresh .t { min-width: 0; } .fresh b, .fresh .t span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .fresh .t span, .fresh .d { color: var(--muted); font-size: 14px; }
+  @media (max-width: 760px) { .fresh { grid-template-columns: 1fr; } }
+  .genre-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+  .genre-tiles a { padding: 16px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--divider); color: var(--text); text-decoration: none; transition: border-color .15s, transform .15s; }
+  .genre-tiles a:hover { border-color: var(--primary); transform: translateY(-2px); }
+  .genre-tiles b { display: block; font-size: 16px; } .genre-tiles span { font-size: 13px; color: var(--muted); }
+  .tool-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+  .tool-grid a { display: grid; gap: 4px; padding: 20px; border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); color: var(--text); text-decoration: none; transition: transform .15s; }
+  .tool-grid a:hover { transform: translateY(-2px); }
+  .tool-grid .ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--tint); color: var(--primary); margin-bottom: 8px; }
+  .tool-grid b { font-size: 17px; } .tool-grid span:not(.ic) { font-size: 14px; color: var(--muted); }
+</style>

@@ -1,0 +1,20 @@
+---
+// Backing: BackingSearch.swift's search plus a drone and groove from the synth.
+import Base from '@/layouts/Base.astro';
+import Backing from '@/components/tools/Backing.svelte';
+
+export const prerender = true;
+---
+<Base title="Backing drone and groove in any key · ToneHub" description="Practice over a drone or groove in any key at your tempo, or find a backing track for your key, style and tempo on YouTube." back={{ href: '/tools', label: 'Practice tools' }}>
+  <div class="wrap tool-page">
+    <header class="page-head">
+      <h1>Backing</h1>
+      <p>Pick a key, then play over a drone or find a backing track.</p>
+    </header>
+    <div class="tool-body"><Backing client:load /></div>
+  </div>
+</Base>
+<style>
+  .tool-page .page-head { padding-top: 16px; }
+  .tool-body { margin-top: 24px; }
+</style>

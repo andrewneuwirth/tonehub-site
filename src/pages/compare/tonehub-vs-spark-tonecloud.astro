@@ -1,0 +1,56 @@
+---
+// Sources, checked 2026-12-02 (Positive Grid facts only from Positive Grid's own pages and its store listings):
+//   https://www.positivegrid.com/pages/spark-app                         ToneCloud: user presets, ~100,000+ tones, search by band,
+//                                                                         guitarist or song; Spark AI text-to-tone for Spark amps;
+//                                                                         Auto Chords, Smart Jam
+//   https://apps.apple.com/us/app/spark-chords-backing-tracks/id1457653921  free with in-app purchases; Tone Engine "Requires Spark
+//                                                                         Amp"; sign-in needed to like, preview or download presets;
+//                                                                         Spark AI returns suggestions you can refine ("more gain")
+//   https://play.google.com/store/apps/details?id=com.positivegrid.spark  Android; tone feature requires a Spark amp
+//   https://assets.positivegrid.com/support/files/spark_neo_user_manual_v1_0_0.pdf   Positive Grid account (email, Apple, Facebook)
+//   https://help.positivegrid.com/hc/en-us/articles/8141133570701-Exploring-the-ToneCloud   previewing needs a connected amp
+//                                                                         (help center behind a challenge; read from search snippet)
+// Not verified, left out: whether chords/backing tracks work with no amp, number of Spark AI suggestions per prompt.
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+---
+<Compare
+  title="ToneHub vs Spark ToneCloud: song tones · ToneHub"
+  description="Spark ToneCloud is Positive Grid's library of user presets for Spark amps, searchable by song. ToneHub measures amp settings from a song's audio for any amp."
+  h1="ToneHub vs Spark ToneCloud"
+  answer="ToneCloud is the preset library inside Positive Grid’s free Spark app, where Spark owners share presets you can search by band, guitarist or song; Positive Grid puts it at over 100,000 tones. Using a preset needs a Spark amp and a Positive Grid account. ToneHub measures amp and cab settings from a clip of the song’s audio and shows them on the knobs of any of 319 amps and modelers, free in the browser with no account. If you own a Spark, ToneCloud is the quicker route to a complete preset with effects; ToneHub is for other amps, and for settings taken from the recording."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'ToneHub compared with Spark ToneCloud',
+    head: ['', 'ToneHub', 'Spark ToneCloud'],
+    rows: [
+      ['What you get', 'Amp settings measured from the recording; in the app, also guitar, pickup position and suggested pedals', 'Complete Spark presets shared by players'],
+      ['Gear', 'Settings for <a href="/amps">319 amps and modelers</a>, any brand', 'Positive Grid Spark amps'],
+      ['Song coverage', 'Any song you have a clip of', 'Songs someone has made a preset for (100,000+ tones in total)'],
+      ['Other ways in', 'Upload a clip', 'Spark AI: describe a tone in words and get presets'],
+      ['Price', 'Free, no ads', 'App free, with optional in-app purchases'],
+      ['Account', 'None', 'Positive Grid account to download'],
+      ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> (iOS 17+); no Android', 'iOS and Android'],
+    ],
+  }}
+  sections={[
+    { h: 'How Spark ToneCloud works', p: [
+      'In the Spark app you search ToneCloud by band, guitarist or song, preview a preset through your connected amp, and download it. Presets are made and uploaded by other Spark users, so quality and accuracy vary from one to the next.',
+      'The app also has Spark AI, which turns a written description of a tone into presets you can refine, plus Auto Chords and Smart Jam backing. The tone features need a Spark amp.',
+    ] },
+    { h: 'How ToneHub works', p: [
+      'On <a href="/match">Match a tone</a> you drop in a clip of the song and ToneHub’s open-source model (<a href="https://github.com/andrewneuwirth/tonematch">ToneMatch</a>) measures gain, bass, mid, treble, presence and cab, in your browser, with nothing uploaded. You pick your amp and read the settings on its own knobs.',
+      'The iPhone app suggests pedals and pickups for the song, but ToneHub doesn’t load presets onto a Spark. Settings on song pages come from Apple Music’s 30-second previews and are a starting point. The amp sim is only in the iPhone app, and there’s no Android app.',
+    ] },
+  ]}
+  choose={[
+    { h: 'Choose Spark ToneCloud if', p: ['You own a Spark amp and want a ready preset with effects for a popular song, or you’d rather describe a tone in words.'] },
+    { h: 'Choose ToneHub if', p: ['You play another amp, nobody has shared a preset for your song, or you want settings measured from the recording instead of another player’s version.'] },
+  ]}
+  faq={[
+    { q: 'Do I need a Spark amp to use ToneCloud?', a: 'Positive Grid’s store listings say the tone features require a Spark amp, and previewing a preset needs a connected amp.' },
+    { q: 'Is ToneCloud free?', a: 'The Spark app is free and ToneCloud presets download with a Positive Grid account. The app has optional in-app purchases.' },
+    { q: 'Can ToneHub send settings to a Spark?', a: 'No. ToneHub shows settings you dial in yourself.' },
+    { q: 'Is ToneHub free?', a: 'Yes, with no ads and no account.' },
+  ]}
+/>

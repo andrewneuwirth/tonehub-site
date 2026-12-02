@@ -1,0 +1,86 @@
+---
+// Roundup. Sources per product are in each comparison page's header comment (same checks, 2026-12-02):
+//   ChatGPT        src/pages/compare/tonehub-vs-chatgpt.astro
+//   ToneAdapt      src/pages/compare/tonehub-vs-toneadapt.astro
+//   BOSS           src/pages/compare/tonehub-vs-boss-tone-exchange.astro
+//   Fender Tone    src/pages/compare/tonehub-vs-fender-tone.astro
+//   Spark          src/pages/compare/tonehub-vs-spark-tonecloud.astro
+//   TONEX          src/pages/compare/tonehub-vs-tonex-tonenet.astro
+//   TONE3000       src/pages/compare/tonehub-vs-tone3000.astro
+//   ToneHub app    App Store id6823261222; app gear catalog ~/Developer/tonehub-app/data/catalog/gear.json (304 amps, 208 guitars,
+//                  229 pedals); catalog_stats 2026-12-02: 41,650 guitar artists, 200,409 albums
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+const vs = (slug: string, name: string) => `<a href="/compare/tonehub-vs-${slug}">${name}</a>`;
+---
+<Compare
+  title="Best apps for amp settings for songs (2026) · ToneHub"
+  description="The ways to get a song's guitar tone on your amp in 2026: ToneHub, ToneAdapt, BOSS Tone Exchange, Fender Tone, Spark ToneCloud, TONEX ToneNET, TONE3000 and ChatGPT, with who each suits."
+  h1="Best apps for amp settings for songs (2026)"
+  answer="For any song on any amp, ToneHub is the free option that measures the tone from the recording itself, with its own open-source model, instead of relying on what has been written about the song; its iPhone app adds the guitar, pickup position and suggested pedals, and an amp sim to play the result. ToneAdapt is the choice for Android, bass, or a song’s documented original rig adapted to your gear, with a paid Pro tier. If you own a modeling amp, its own library is the fastest way to a full preset with effects: BOSS Tone Exchange for Katana and GT units, Fender Tone for Mustang amps, ToneCloud for Spark amps, and ToneNET for TONEX. TONE3000 is a free capture library for gear rather than songs, and ChatGPT is useful for the history behind a tone."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'Apps for a song’s amp settings',
+    head: ['Option', 'Best for', 'Needs'],
+    rows: [
+      ['ToneHub', 'Any song on any amp; tone measured from the recording; pickups and pedals in the app; free, no ads', 'A browser, or the free iPhone app'],
+      [vs('toneadapt', 'ToneAdapt'), 'A song’s researched original rig adapted to your gear; Android; bass', 'Account in the app; Pro subscription for unlimited use'],
+      [vs('boss-tone-exchange', 'BOSS Tone Exchange'), 'Ready patches for BOSS Katana, GT, GX and ME units', 'A supported BOSS unit; Roland account'],
+      [vs('fender-tone', 'Fender Tone'), 'Presets for Fender Mustang and Rumble amps, including artist presets', 'A compatible Fender amp'],
+      [vs('spark-tonecloud', 'Spark ToneCloud'), 'User presets for Spark amps, searchable by song; text-to-tone', 'A Spark amp; Positive Grid account'],
+      [vs('tonex-tonenet', 'TONEX ToneNET'), 'Captures of specific amps and pedals for TONEX', 'TONEX software (free CS edition) or hardware; IK account'],
+      [vs('tone3000', 'TONE3000'), 'Free NAM captures and IRs of gear', 'A NAM player such as the TONE3000 Plugin; free account'],
+      [vs('chatgpt', 'ChatGPT'), 'Gear history and talking a tone through', 'Nothing for basic use; audio uploads need a paid plan'],
+    ],
+  }}
+  sections={[
+    { h: 'ToneHub', p: [
+      'ToneHub measures a song’s tone from the audio with its own model (<a href="https://github.com/andrewneuwirth/tonematch">ToneMatch, open source</a>), so it works on any recording, including songs nobody has written up and clips you record yourself. On the website, <a href="/match">Match a tone</a> runs in your browser with nothing uploaded and shows the settings on the knobs of <a href="/amps">319 amps and modelers</a>.',
+      'The free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> adds listening to a song playing nearby, the guitar, pickup position and tone knob, suggested pedals, a side-by-side listen of the song and your tone, and an amp sim with neural amp models and a pedalboard. Every song on Apple Music has a page with key, tempo, tabs and what to solo with (41K+ guitar artists and 200K+ albums as of December 2, 2026), and the free browser tools cover a tuner, metronome, chords, scales, backing, capo, pedal order and a practice room. The app adds a looper, recorder and technique drills. No ads, no account needed.',
+      'Limits: no Android app and no bass. Its gear catalog is smaller than ToneAdapt’s (304 amps, 208 guitars and 229 pedals in the app). Measured settings are a starting point; a clip of the exact part you’re learning gives a closer match. The amp sim needs an audio interface.',
+    ] },
+    { h: 'ToneAdapt', p: [
+      'Pick a song and ToneAdapt shows the original gear and settings, researched from rig rundowns, interviews and other sources, translated to your amp, guitar and pedals. Web, iPhone and Android, with bass support and a large gear catalog.',
+      'Limits: it depends on what’s documented about a song and doesn’t measure the recording; the app needs an account and unlimited use is a subscription.',
+    ] },
+    { h: 'BOSS Tone Exchange', p: [
+      'Free patches (Livesets) from players and BOSS curators, searchable by song or artist, loaded through BOSS Tone Studio.',
+      'Limits: BOSS units only, and some Livesets work only on the model they were made for. Coverage depends on what players have shared.',
+    ] },
+    { h: 'Fender Tone', p: [
+      'Fender’s free app edits presets on supported Mustang and Rumble amps over a wireless connection and downloads Fender, artist and community presets.',
+      'Limits: needs a compatible amp. Tone Master Pro uses a different app, and Mustang LT uses the desktop version.',
+    ] },
+    { h: 'Spark ToneCloud', p: [
+      'Over 100,000 user presets in the free Spark app, searchable by band, guitarist or song, plus Spark AI for describing a tone in words.',
+      'Limits: the tone features need a Spark amp, and preset quality varies by uploader.',
+    ] },
+    { h: 'TONEX ToneNET', p: [
+      'Over 60,000 Tone Models (captures) and presets from players, IK and partners, browsable by song and artist.',
+      'Limits: you need a TONEX player and a way to plug in; a capture is a piece of gear, so you still dial it for the song.',
+    ] },
+    { h: 'TONE3000', p: [
+      'A free community library of NAM captures and IRs with its own free plugin for Mac, Windows and Linux. ToneHub’s iPhone app plays TONE3000 captures.',
+      'Limits: it isn’t organized by song, and you need a NAM player and an interface.',
+    ] },
+    { h: 'ChatGPT', p: [
+      'Good for the story of a tone: what rig was used and how to approximate it with what you own, with follow-up questions.',
+      'Limits: its settings come from what’s been written about a song. OpenAI describes audio uploads as transcription and questions about content, not tone measurement.',
+    ] },
+    { h: 'How to choose', p: [
+      'For any song, with the tone measured from the recording and nothing to pay: ToneHub. Use the website on any device, or the iPhone app for pickups, pedals and an amp sim.',
+      'For Android, bass, or a documented original rig translated onto your exact gear: ToneAdapt.',
+      'If you own a BOSS, Fender Mustang, Spark or TONEX unit, check its own library too: a shared preset includes effects and loads in one step.',
+      'For the history behind a tone, add ChatGPT or a rig rundown.',
+    ] },
+  ]}
+  choose={[]}
+  faq={[
+    { q: 'What is the best free app for amp settings for songs?', a: 'ToneHub is free on the web and on iPhone, with no ads, no in-app purchases and no account needed, and works with any amp. BOSS Tone Exchange, Fender Tone and Spark ToneCloud are free too but need their own brand’s amp.' },
+    { q: 'Can an app listen to a song and give amp settings?', a: 'Yes. ToneHub measures settings from the song’s audio: from a clip on the website, or by listening to a song playing nearby in the iPhone app.' },
+    { q: 'Which app suggests pickups and pedals for a song?', a: 'ToneHub’s iPhone app shows the guitar, pickup position, tone knob and suggested pedals with its amp settings. ToneAdapt adapts the documented original rig, including pedals, to your gear.' },
+    { q: 'Which app works with any amp?', a: 'ToneHub and ToneAdapt both map settings onto many amps’ own knobs. The brand libraries only work with their own hardware.' },
+    { q: 'Is there an app for bass tones?', a: 'ToneAdapt covers bass. ToneHub doesn’t yet.' },
+    { q: 'When was this last checked?', a: 'December 2, 2026, against each product’s own website and app store listing.' },
+  ]}
+/>

@@ -1,0 +1,78 @@
+---
+// Amp settings by amp: every amp and floor modeler in the app's gear catalog, filtered by brand, type or name, each with
+// its front panel drawn from its real knobs and the number of songs with settings for it.
+import Base from '@/layouts/Base.astro';
+import AmpArt from '@/components/amp/AmpArt.astro';
+import Select from '@/components/ui/Select.svelte';
+import { AMPS, TYPE_LABEL, songCount, type AmpType } from '@/lib/amp/gear';
+
+export const prerender = false;
+const brand = Astro.url.searchParams.get('brand') || null;
+const type = (Astro.url.searchParams.get('type') || null) as AmpType | null;
+const q = (Astro.url.searchParams.get('q') ?? '').trim().slice(0, 80) || null;
+const PER = 48;
+const page = Math.max(1, Number(Astro.url.searchParams.get('page')) || 1);
+const words = (q ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').split(/\s+/).filter(Boolean);
+const key = (a: (typeof AMPS)[number]) => `${a.brand} ${a.model} ${a.aka.join(' ')}`.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
+const shown = AMPS.filter((a) => (!brand || a.brand === brand) && (!type || a.type === type) && words.every((w) => key(a).includes(w)));
+
+const brands = [...new Set(AMPS.map((a) => a.brand))].sort((a, b) => a.localeCompare(b));
+const types = (Object.keys(TYPE_LABEL) as AmpType[]).filter((t) => AMPS.some((a) => a.type === t));
+const pages = Math.ceil(shown.length / PER);
+const link = (n: number) => { const p = new URLSearchParams(); if (brand) p.set('brand', brand); if (type) p.set('type', type); if (q) p.set('q', q); if (n > 1) p.set('page', String(n)); return `/amps${p.size ? `?${p}` : ''}`; };
+const withSongs = AMPS.filter((a) => songCount(a.slug) > 0).length;
+---
+<Base title="Amp settings by amp · ToneHub" description={`Knob settings for songs on ${AMPS.length} amps and modelers: Boss, Fender, Marshall, Vox, Orange, Mesa and more, on each amp's own controls.`} noindex={!!(brand || type || q) || page > 1}>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Amp settings by amp</h1>
+      <p data-live-region="count">{shown.length} of {AMPS.length} amps and modelers{withSongs ? ` · ${withSongs} with song settings` : ''}.</p>
+    </header>
+    <form class="filters" method="get" action="/amps" aria-label="Filter amps" data-live>
+      <Select client:idle label="Brand" name="brand" size="sm" showLabel="inline" submit value={brand ?? ''}
+        options={[{ value: '', label: 'All brands' }, ...brands.map((b) => ({ value: b, label: b, count: AMPS.filter((a) => a.brand === b).length }))]} />
+      <Select client:idle label="Type" name="type" size="sm" showLabel="inline" submit value={type ?? ''}
+        options={[{ value: '', label: 'All types' }, ...types.map((t) => ({ value: t, label: TYPE_LABEL[t], count: AMPS.filter((a) => a.type === t).length }))]} />
+      <label class="sr-only" for="aq">Find an amp</label>
+      <input id="aq" class="filter-q" name="q" type="search" value={q ?? ''} placeholder="Find an amp" maxlength="80" autocomplete="off" />
+      <noscript><button class="btn sm" type="submit">Apply</button></noscript>
+      <span data-live-region="clear">{(brand || type || q) && <a class="clear" href="/amps">Clear filters</a>}</span>
+    </form>
+    <ul class="amp-grid" data-live-region="grid">
+      {shown.slice((page - 1) * PER, page * PER).map((a) => {
+        const controls = a.knobs.length;
+        return (
+          <li><a class="amp-card" href={`/amps/${a.slug}`}>
+            <div class="face"><AmpArt slug={a.slug} brand={a.brand} model={a.model} illustration={a.illustration} finish={a.finish} knobs={a.panel} tech={a.tech} /></div>
+            <span class="txt">
+              <small>{a.brand}</small>
+              <b>{a.model}</b>
+              <span class="meta">{[TYPE_LABEL[a.type], a.tech, `${controls} ${controls === 1 ? 'control' : 'controls'}`].filter(Boolean).join(' · ')}</span>
+            </span>
+          </a></li>
+        );
+      })}
+      {!shown.length && <li class="empty-li"><div class="empty"><h3>No amps match</h3><p><a href="/amps">Clear filters</a></p></div></li>}
+    </ul>
+    {pages > 1 && (
+      <nav class="pager" aria-label="Pages" data-live-region="pager">
+        {page > 1 && <a class="btn sm" href={link(page - 1)}>Previous</a>}
+        <span class="muted">Page {page} of {pages}</span>
+        {page < pages && <a class="btn sm" href={link(page + 1)}>Next</a>}
+      </nav>
+    )}
+  </div>
+</Base>
+<style>
+  .amp-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+  .amp-card { height: 100%; display: grid; grid-template-rows: auto 1fr; border-radius: var(--radius); border: 1px solid var(--divider); background: var(--surface);
+    box-shadow: var(--shadow); color: var(--text); text-decoration: none; overflow: hidden; transition: border-color .15s, transform .15s; }
+  .amp-card:hover { border-color: var(--outline); transform: translateY(-2px); }
+  @media (prefers-reduced-motion: reduce) { .amp-card { transition: none; } .amp-card:hover { transform: none; } }
+  .face { padding: 10px 14px 4px; background: var(--surface2); }
+  .txt { display: grid; gap: 2px; padding: 14px 16px 16px; }
+  .txt small { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .txt b { font: 800 17px/1.25 var(--font-round); }
+  .meta { font-size: 13px; color: var(--muted); }
+  .empty-li { grid-column: 1 / -1; }
+</style>

@@ -1,0 +1,15 @@
+---
+// Dev check page: every amp's drawing at card and large size, for the text-fit check (scratchpad check-art.cjs).
+import AmpArt from '@/components/amp/AmpArt.astro';
+import { AMPS } from '@/lib/amp/gear';
+export const prerender = true;
+---
+<html lang="en"><head><meta charset="utf-8"><title>AmpArt all</title><meta name="robots" content="noindex"></head>
+<body style="margin:0;font-family:-apple-system,sans-serif">
+  {AMPS.map((a) => (
+    <section data-amp={a.slug} style="display:flex;gap:20px;align-items:center">
+      <div style="width:260px"><AmpArt slug={a.slug} brand={a.brand} model={a.model} illustration={a.illustration} finish={a.finish} knobs={a.panel} tech={a.tech} /></div>
+      <div style="width:700px"><AmpArt slug={a.slug} brand={a.brand} model={a.model} illustration={a.illustration} finish={a.finish} knobs={a.panel} tech={a.tech} size="hero" /></div>
+    </section>
+  ))}
+</body></html>

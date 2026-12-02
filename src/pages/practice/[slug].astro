@@ -1,0 +1,36 @@
+---
+// Practice a song: the app's PracticeSongView (YouTube with loop and speed, the metronome at the song's tempo, a drone
+// in its key, what to solo with). The song is read like /song/[slug]. The video id comes from ?v= until the database
+// holds one per song.
+import Base from '@/layouts/Base.astro';
+import PracticeRoom from '@/components/practice/PracticeRoom.svelte';
+import { getSong, songPath } from '@/lib/apple';
+import { getBpm } from '@/lib/songdata';
+
+const id = (Astro.params.slug ?? '').split('-')[0];
+let song: Awaited<ReturnType<typeof getSong>> = null;
+try { song = await getSong(id); } catch (e) { console.error('song failed:', (e as Error).message); }
+if (!song) return Astro.rewrite('/404');
+const v = Astro.url.searchParams.get('v');
+const videoId = v && /^[A-Za-z0-9_-]{11}$/.test(v) ? v : null;
+const path = songPath(song).replace(/^\/song\//, '/practice/');
+if (Astro.url.pathname !== path) return Astro.redirect(path + (videoId ? `?v=${videoId}` : ''), 301);
+const bpm = await getBpm(song.name, song.artist).catch((e: Error) => { console.error('getsongbpm failed:', e.message); return null; });
+---
+<Base title={`Practice ${song.name} by ${song.artist} · ToneHub`} description={`Practice ${song.name} by ${song.artist}: loop a part, slow it down, play with a metronome and a drone in its key.`}
+  noindex back={{ href: songPath(song), label: song.name }}>
+  <div class="wrap practice">
+    <header class="page-head">
+      <h1>{song.name}</h1>
+      <p>{song.artist}</p>
+    </header>
+    <div class="body">
+      <PracticeRoom client:load videoId={videoId} key={bpm?.key ?? null} bpm={bpm?.tempo ?? null} beatsPerBar={bpm?.beatsPerBar ?? null} title={song.name} artist={song.artist} />
+    </div>
+    {bpm?.pageUrl && <p class="source">Key and tempo: <a href={bpm.pageUrl} rel="noopener">GetSongBPM</a></p>}
+  </div>
+</Base>
+<style>
+  .practice .page-head { padding-top: 16px; }
+  .body { margin-top: 24px; }
+</style>

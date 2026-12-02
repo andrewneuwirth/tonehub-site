@@ -1,0 +1,13 @@
+---
+// A cover or photo. Covers come from img.tonehub.app (mirrored ahead of time, like img.leitwave.com) at 250 px with a
+// 500 px 2x source; a cover not mirrored yet falls back to the cached /img/cover route, then to a lettered tile.
+interface Props { src?: string; rg?: string; alt: string; label: string; px: number; round?: boolean; eager?: boolean }
+const { src, rg, alt, label, px, round = false, eager = false } = Astro.props;
+const small = px <= 200;
+const url = rg ? `https://img.tonehub.app/covers/${rg}-${small ? 250 : 500}.jpg` : src!;
+const srcset = rg && small ? `https://img.tonehub.app/covers/${rg}-500.jpg 2x` : undefined;
+const fallback = rg ? `/img/cover/${rg}/${small ? 250 : 500}` : '';
+---
+<img class:list={['cover', round && 'round']} src={url} srcset={srcset} alt={alt} width={px} height={px} loading={eager ? 'eager' : 'lazy'} decoding="async"
+  data-label={label} data-fallback={fallback}
+  onerror="if(this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';this.removeAttribute('srcset');this.src=f;return}var s=document.createElement('span');s.className=this.className.replace('cover','cover-ph');s.textContent=this.dataset.label;this.replaceWith(s)" />

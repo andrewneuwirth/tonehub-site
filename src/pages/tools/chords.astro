@@ -1,0 +1,20 @@
+---
+// Chord finder: ChordVoicing.swift's shapes and MusicTheory.swift's keys.
+import Base from '@/layouts/Base.astro';
+import ChordFinder from '@/components/tools/ChordFinder.svelte';
+
+export const prerender = true;
+---
+<Base title="Guitar chord finder: shapes for any chord · ToneHub" description="Guitar chord shapes for every root and chord type, from major and minor to sus, 7ths and add9, and the chords in any key. Tap a shape to hear it." back={{ href: '/tools', label: 'Practice tools' }}>
+  <div class="wrap tool-page">
+    <header class="page-head">
+      <h1>Chords</h1>
+      <p>Shapes in standard tuning, best first.</p>
+    </header>
+    <div class="tool-body"><ChordFinder client:load /></div>
+  </div>
+</Base>
+<style>
+  .tool-page .page-head { padding-top: 16px; }
+  .tool-body { margin-top: 24px; }
+</style>

@@ -1,0 +1,34 @@
+---
+import Base from '@/layouts/Base.astro';
+import BackLink from '@/components/BackLink.astro';
+import Cover from '@/components/Cover.astro';
+import { listBySlug } from '@/lib/lists';
+import { songPath } from '@/lib/apple';
+
+const list = listBySlug(Astro.params.list);
+if (!list) return Astro.rewrite('/404');
+---
+<Base title={`${list.title}: guitar songs · ToneHub`} description={`${list.songs.length} guitar songs: ${list.songs.slice(0, 4).map((s) => s.name).join(', ')} and more, with key, tempo and tabs.`}>
+  <div class="wrap">
+    <header class="page-head" style="display:flex;gap:32px;align-items:flex-end;flex-wrap:wrap">
+      <div class="stack" style="width:200px;margin:0">{list.songs.filter((s) => s.cover).slice(0, 3).map((s) => <Cover src={s.cover} eager />)}</div>
+      <div>
+        <p class="crumbs" style="margin:0 0 8px"><BackLink href="/songs" label="Songs" /></p>
+        <h1>{list.title}</h1>
+        <p>{list.songs.length} songs</p>
+      </div>
+    </header>
+    <ol class="rows" style="margin-top:32px">
+      {list.songs.map((s, i) => (
+        <li>
+          <a class="row" href={songPath(s)}>
+            <span class="rank">{i + 1}</span>
+            <Cover src={s.cover} label={s.album} px={64} />
+            <span style="min-width:0"><span class="t">{s.name}</span><span class="s">{s.artist}</span></span>
+            <span class="end">{s.album}{s.year ? ` · ${s.year}` : ''}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </div>
+</Base>

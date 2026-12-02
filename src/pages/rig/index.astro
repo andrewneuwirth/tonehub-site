@@ -1,0 +1,20 @@
+---
+// Your rig: the visitor's guitar, amp and pedals, saved on this device; song pages show settings on them.
+import Base from '@/layouts/Base.astro';
+import RigPage from '@/components/rig/RigPage.svelte';
+
+export const prerender = true;
+---
+<Base title="Your rig · ToneHub" description="Pick your guitar, amp and pedals once, and every song with measured settings shows them on your own gear. No account." back={{ href: '/amps', label: 'Amp settings by amp' }}>
+  <div class="wrap tool-page">
+    <header class="page-head">
+      <h1>Your rig</h1>
+      <p>Your guitar, amp and pedals. Songs show their settings on this gear.</p>
+    </header>
+    <div class="tool-body"><RigPage client:load /></div>
+  </div>
+</Base>
+<style>
+  .tool-page .page-head { padding-top: 16px; }
+  .tool-body { margin-top: 24px; }
+</style>

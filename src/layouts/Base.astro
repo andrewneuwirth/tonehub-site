@@ -1,0 +1,302 @@
+---
+// Site frame, ported from Leitwave's BaseLayout (which took it from CritPicks) so all three sites behave the same:
+// fixed header (transparent over the home hero until scrolled), sliding tab underline, search-as-you-type under the
+// header box, a progress bar on navigation, sections that fade up as they scroll in, hero parallax, a phone drawer.
+// legacy = the old marketing site's stylesheet (public/assets/site.css), for /app and the legal pages ported from it.
+import '@/styles/app.css';
+import BackLink from '@/components/BackLink.astro';
+import AppStoreBadge from '@/components/AppStoreBadge.astro';
+
+interface Props {
+  title: string; description: string; mainClass?: string; noindex?: boolean; image?: string; legacy?: boolean;
+  /** Header sits transparent over the page's first full-bleed art until scrolled (home). */
+  overlay?: boolean;
+  /** A back link above the page (BackLink): to the page you came from in this tab, else this fallback. */
+  back?: { href: string; label: string };
+}
+const { title, description, mainClass = '', noindex = false, image = 'https://tonehub.app/assets/brand/og.png', legacy = false, overlay = false, back } = Astro.props;
+const canonical = new URL(Astro.url.pathname, 'https://tonehub.app').href;
+const here = Astro.url.pathname;
+const q = here === '/search' ? (Astro.url.searchParams.get('q') ?? '') : '';
+// Four tabs (owner, 2026-12-02: too many): Scales and every practice tool live under Tools; Match a tone is the header's
+// button; the app is in the footer and on the home page.
+const links = [
+  { label: 'Songs', href: '/songs', match: /^\/(songs|song|search)(\/|$)/ },
+  { label: 'Artists', href: '/artists', match: /^\/(artists|artist|album)(\/|$)/ },
+  { label: 'Amps', href: '/amps', match: /^\/amps(\/|$)/ },
+  { label: 'Tools', href: '/tools', match: /^\/(tools|practice|scales|match)(\/|$)/ },
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script is:inline>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<title>{title}</title>
+<script is:inline>try{var k='th-trail',s=JSON.parse(sessionStorage.getItem(k)||'[]'),h=location.pathname+location.search,t=document.title.replace(/\s*[·|–—-]\s*ToneHub$/,'');if(s.length>1&&s[s.length-2].u===h)s.pop();else if(!s.length||s[s.length-1].u!==h)s.push({u:h,t:t});else s[s.length-1].t=t;s=s.slice(-30);sessionStorage.setItem(k,JSON.stringify(s));window.__thPrev=s.length>1?s[s.length-2]:null;addEventListener('DOMContentLoaded',function(){var e=document.querySelector('main h1');if(e&&e.textContent.trim()){s[s.length-1].t=e.textContent.trim().replace(/\s+/g,' ');sessionStorage.setItem(k,JSON.stringify(s))}})}catch(e){}</script>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+{noindex && <meta name="robots" content="noindex">}
+<meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6823261222">
+<meta name="theme-color" content="#F7F7F5">
+<script is:inline>if(document.documentElement.dataset.theme==='dark')document.querySelector('meta[name=theme-color]').content='#121214'</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ToneHub">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={image}>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap">
+{legacy && <link rel="stylesheet" href="/assets/site.css">}
+<slot name="head" />
+</head>
+<body class={legacy ? 'legacy' : ''}>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class:list={['top', overlay && 'over']}>
+  <div class="in">
+    <a class="logo" href="/" aria-label="ToneHub home"><img src="/assets/brand/icon-512.webp" alt="" width="30" height="30"><span>ToneHub</span></a>
+    <nav class="nav" aria-label="Main">
+      {links.map((l) => <a href={l.href} aria-current={l.match.test(here) ? 'page' : undefined}>{l.label}</a>)}
+    </nav>
+    <div class="right">
+      <form class="hs" action="/search" method="get" role="search">
+        <label class="sr-only" for="site-q">Search songs</label>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="site-q" name="q" type="search" value={q} placeholder="Search any song" maxlength="80" autocomplete="off"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list" />
+        <ul id="site-q-list" class="hs-list" role="listbox" aria-label="Suggestions" hidden></ul>
+      </form>
+      <button type="button" class="themebtn" aria-label="Switch to dark mode" title="Light or dark mode">
+        <svg class="i-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="btn primary sm get" href="/match">Match a tone</a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<dialog id="drawer" class="drawer" aria-label="Menu">
+  <div class="dr-head"><span>ToneHub</span>
+    <button class="dr-close" type="button" aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <form class="dr-search" action="/search" method="get" role="search">
+    <label class="sr-only" for="dr-q">Search</label>
+    <input id="dr-q" name="q" type="search" placeholder="Search any song" maxlength="80" />
+  </form>
+  <nav aria-label="Main">{links.map((l) => <a href={l.href} aria-current={l.match.test(here) ? 'page' : undefined}>{l.label}</a>)}<a href="/support">Support</a></nav>
+</dialog>
+
+<main id="main" class:list={[mainClass, !overlay && 'pad']}>{back && <nav class="wrap autoback" aria-label="Back"><BackLink href={back.href} label={back.label} /></nav>}<slot /></main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div>
+      <a class="logo" href="/"><img src="/assets/brand/icon-512.webp" alt="" width="26" height="26" loading="lazy"><span>ToneHub</span></a>
+      <p class="muted">The guitar tone for every song. Free, no ads.</p>
+      <p style="margin-top:16px"><AppStoreBadge height={44} /></p>
+    </div>
+    <nav class="ftr-cols" aria-label="Footer">
+      <div><h4>Explore</h4><a href="/songs">Songs</a><a href="/songs?view=lists">Song lists</a><a href="/artists">Artists</a><a href="/amps">Amps</a></div>
+      <div><h4>Tools</h4><a href="/match">Match a tone</a><a href="/scales">Scales</a><a href="/tools/tuner">Tuner</a><a href="/tools/metronome">Metronome</a><a href="/tools/chords">Chords</a><a href="/tools/pedal-order">Pedal order</a><a href="/tools">All tools</a></div>
+      <div><h4>Compare</h4><a href="/compare">All comparisons</a><a href="/compare/tonehub-vs-chatgpt">ToneHub vs ChatGPT</a><a href="/compare/best-apps-for-amp-settings">Best apps for amp settings</a></div>
+      <div><h4>ToneHub</h4><a href="/app">iPhone app</a><a href="/support">Support</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="mailto:support@tonehub.app">Contact</a></div>
+    </nav>
+  </div>
+  <div class="wrap credits">
+    <p>Song details and artwork from Apple Music. Album covers from the <a href="https://coverartarchive.org">Cover Art Archive</a>. Credits from <a href="https://musicbrainz.org">MusicBrainz</a>. Key and tempo by <a href="https://getsongbpm.com">GetSongBPM</a>.</p>
+    <p>© 2026 ToneHub. Apple, Apple Music and iPhone are trademarks of Apple Inc. YouTube is a trademark of Google LLC.</p>
+  </div>
+</footer>
+<div class="navbar-progress" aria-hidden="true"></div>
+
+<script>
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Navigation feedback: server pages can take a moment, so a same-site link or a GET form shows a progress bar at once.
+  const bar = document.querySelector<HTMLElement>('.navbar-progress');
+  const start = () => { if (bar) { bar.classList.remove('on'); void bar.offsetWidth; bar.classList.add('on'); } };
+  document.addEventListener('click', (e) => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = (e.target as HTMLElement).closest('a');
+    if (!a || a.target || a.hasAttribute('download') || a.origin !== location.origin) return;
+    if (a.pathname === location.pathname && a.search === location.search && a.hash) return;
+    start();
+  });
+  document.addEventListener('submit', (e) => { if (!e.defaultPrevented && (e.target as HTMLFormElement).method !== 'dialog') start(); });
+  addEventListener('pageshow', () => bar?.classList.remove('on'));
+
+  // Header: solid with a hairline once scrolled 8px; the home hero art drifts as it scrolls away.
+  const head = document.querySelector<HTMLElement>('header.top');
+  const art = still || innerWidth <= 640 ? null : document.querySelector<HTMLElement>('[data-parallax]');
+  let ticking = false;
+  const onScroll = () => {
+    ticking = false;
+    const y = scrollY;
+    head?.classList.toggle('scrolled', y > 8);
+    if (art && y < innerHeight * 1.2) art.style.transform = `translate3d(0, ${(y * 0.22).toFixed(1)}px, 0) rotate(-6deg) scale(${(1.1 + y * 0.0001).toFixed(4)})`;
+  };
+  onScroll();
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+
+  // Scroll reveal: sections below the fold fade up once as they enter; cards in a rail follow 40 ms apart.
+  if (!still && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -6% 0px' });
+    const RAIL = ':is(.shelf, .lists, [data-stagger])';
+    const fold = innerHeight;
+    const hide = (el: HTMLElement, i = 0) => {
+      if (el.getBoundingClientRect().top < fold) return;
+      el.style.setProperty('--rv-d', `${Math.min(i, 10) * 40}ms`);
+      el.classList.add('rv'); io.observe(el);
+    };
+    const main = document.querySelector('main');
+    main?.querySelectorAll<HTMLElement>(`${RAIL} > *`).forEach((el) => hide(el, [...el.parentElement!.children].indexOf(el)));
+    main?.querySelectorAll<HTMLElement>('[data-rows] > *').forEach((el) => hide(el));
+    main?.querySelectorAll<HTMLElement>('section').forEach((sec) => {
+      if (sec.parentElement?.closest('section') || sec.closest(RAIL)) return;
+      if (sec.querySelector(RAIL)) sec.querySelectorAll<HTMLElement>(':scope > .section-head').forEach((h) => hide(h));
+      else hide(sec);
+    });
+  }
+
+  // Search as you type: songs (Apple Music) and lists under the header box. Enter still opens the full results page.
+  (() => {
+    const form = document.querySelector<HTMLFormElement>('form.hs');
+    const input = form?.querySelector<HTMLInputElement>('#site-q');
+    const list = form?.querySelector<HTMLUListElement>('#site-q-list');
+    if (!form || !input || !list) return;
+    const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+    let timer = 0, seq = 0, active = -1;
+    const close = () => { list.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; };
+    const items = () => [...list.querySelectorAll<HTMLAnchorElement>('a')];
+    const mark = (i: number) => { const it = items(); active = (i + it.length) % it.length; it.forEach((a, n) => a.setAttribute('aria-selected', String(n === active))); };
+    const run = async () => {
+      const v = input.value.trim();
+      if (v.length < 2) return close();
+      const mine = ++seq;
+      try {
+        const res = await fetch(`/api/search?q=${encodeURIComponent(v)}`);
+        const d = await res.json();
+        if (mine !== seq) return;
+        if (!res.ok) { list.innerHTML = '<li class="hs-msg">Search isn’t available right now.</li>'; }
+        else {
+          type Row = { href: string; title: string; meta: string; img?: string | null; round?: boolean };
+          const all = (d.groups ?? []).flatMap((g: { label: string; items: Row[] }) => [
+            `<li class="hs-g" role="presentation">${esc(g.label)}</li>`,
+            ...g.items.map((x) => {
+              const ini = esc(x.title.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase());
+              const ph = `<span class="hs-ph${x.round ? ' hs-round' : ''}">${x.round ? ini : ''}</span>`;
+              // A cover not mirrored yet (404) quietly becomes the placeholder.
+              const pic = x.img ? `<img class="${x.round ? 'hs-round' : ''}" src="${esc(x.img)}" alt="" width="40" height="40" loading="lazy" onerror="this.outerHTML='${ph.replace(/'/g, '&#39;').replace(/"/g, '&quot;')}'" />` : ph;
+              return `<li><a role="option" href="${esc(x.href)}">${pic}<span class="hs-t"><b>${esc(x.title)}</b><span>${esc(x.meta)}</span></span></a></li>`;
+            })]);
+          list.innerHTML = all.length ? all.join('') + `<li class="hs-all"><a role="option" href="/search?q=${encodeURIComponent(v)}">All results for “${esc(v)}”</a></li>` : '<li class="hs-msg">No songs found.</li>';
+        }
+        list.hidden = false; input.setAttribute('aria-expanded', 'true'); active = -1;
+      } catch { if (mine === seq) { list.innerHTML = '<li class="hs-msg">Search isn’t available right now.</li>'; list.hidden = false; } }
+    };
+    input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(run, 140); });
+    if (document.activeElement === input && input.value.trim().length >= 2) run();
+    input.addEventListener('focus', () => { if (list.children.length && input.value.trim().length >= 2) { list.hidden = false; input.setAttribute('aria-expanded', 'true'); } });
+    input.addEventListener('keydown', (e) => {
+      if (list.hidden) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); mark(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); mark(active - 1); }
+      else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); items()[active]?.click(); }
+      else if (e.key === 'Escape') close();
+    });
+    document.addEventListener('pointerdown', (e) => { if (!form.contains(e.target as Node)) close(); });
+  })();
+
+  // "On this page" rail (CritPicks): the section in view gets the accent bar.
+  const tocLinks = [...document.querySelectorAll<HTMLAnchorElement>('.toc a[href^="#"]')];
+  if (tocLinks.length && 'IntersectionObserver' in window) {
+    const seen = new Map<string, boolean>();
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((e) => seen.set(e.target.id, e.isIntersecting));
+      const on = tocLinks.find((a) => seen.get(a.hash.slice(1)));
+      if (on) tocLinks.forEach((a) => (a === on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    }, { rootMargin: '-80px 0px -55% 0px' });
+    tocLinks.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); if (t) spy.observe(t); });
+  }
+
+  // Light or dark (as Leitwave): remembered in this browser; the head script applies it before paint.
+  const themeBtn = document.querySelector<HTMLButtonElement>('.themebtn');
+  const themeLabel = () => themeBtn?.setAttribute('aria-label', document.documentElement.dataset.theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  themeLabel();
+  themeBtn?.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    document.querySelector<HTMLMetaElement>('meta[name=theme-color]')!.content = next === 'dark' ? '#121214' : '#F7F7F5';
+    try { localStorage.setItem('theme', next); } catch {}
+    themeLabel();
+  });
+
+  // Sideways rows: wrap each in a frame with ‹ › buttons that page it, hidden at either end (scrollbars are hidden).
+  document.querySelectorAll<HTMLElement>('.shelf, .artist-row').forEach((row) => {
+    const wrap = document.createElement('div');
+    wrap.className = 'rail-wrap';
+    row.replaceWith(wrap); wrap.append(row);
+    const mk = (dir: 1 | -1) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = `rail-btn ${dir > 0 ? 'next' : 'prev'}`; b.setAttribute('aria-label', dir > 0 ? 'Scroll right' : 'Scroll left');
+      b.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${dir > 0 ? 'm9 6 6 6-6 6' : 'm15 6-6 6 6 6'}"/></svg>`;
+      b.addEventListener('click', () => row.scrollBy({ left: dir * row.clientWidth * 0.85 }));
+      wrap.append(b); return b;
+    };
+    const prev = mk(-1), next = mk(1);
+    const sync = () => { prev.hidden = row.scrollLeft < 4; next.hidden = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4; };
+    row.addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
+  });
+
+  // Live filters (Artists, Songs › Browse): a form marked data-live updates its page's [data-live-region] parts in
+  // place: typing waits 220 ms, a dropdown applies at once. The URL follows (replaceState), so views stay shareable.
+  document.querySelectorAll<HTMLFormElement>('form[data-live]').forEach((form) => {
+    let timer = 0, seq = 0;
+    const run = async () => {
+      const params = new URLSearchParams([...new FormData(form)].filter(([, v]) => String(v).trim() !== '') as [string, string][]);
+      const url = `${form.action.replace(location.origin, '')}${params.size ? `?${params}` : ''}`;
+      const mine = ++seq;
+      document.body.classList.add('live-loading');
+      try {
+        const html = await (await fetch(url, { headers: { 'X-Live': '1' } })).text();
+        if (mine !== seq) return;
+        const doc = new DOMParser().parseFromString(html, 'text/html');
+        document.querySelectorAll<HTMLElement>('[data-live-region]').forEach((el) => {
+          const next = doc.querySelector(`[data-live-region="${el.dataset.liveRegion}"]`);
+          if (next) el.replaceWith(next); else el.innerHTML = '';
+        });
+        history.replaceState(null, '', url);
+      } finally { if (mine === seq) document.body.classList.remove('live-loading'); }
+    };
+    form.addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(timer); run(); });
+    form.addEventListener('input', (e) => {
+      if (!(e.target instanceof HTMLInputElement) || e.target.type !== 'search') return;
+      clearTimeout(timer); timer = window.setTimeout(run, 220);
+    });
+  });
+
+  // Phone menu: a drawer from the right.
+  const menu = document.querySelector<HTMLDialogElement>('#drawer');
+  const mBtn = document.querySelector<HTMLButtonElement>('.menu-btn');
+  if (menu && mBtn) {
+    mBtn.addEventListener('click', () => { menu.showModal(); mBtn.setAttribute('aria-expanded', 'true'); });
+    menu.addEventListener('close', () => { mBtn.setAttribute('aria-expanded', 'false'); mBtn.focus({ preventScroll: true }); });
+    menu.querySelector('.dr-close')?.addEventListener('click', () => menu.close());
+    menu.addEventListener('click', (e) => { if (e.target === menu || (e.target as HTMLElement).closest('a')) menu.close(); });
+    matchMedia('(min-width: 761px)').addEventListener('change', (e) => { if (e.matches && menu.open) menu.close(); });
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+---
+// Ported from the old static site (legacy/privacy.html). The app links here; keep the URL.
+import Base from '@/layouts/Base.astro';
+---
+<Base legacy title={'Privacy Policy · ToneHub'} description={'How the ToneHub guitar app handles your data, including its use of YouTube API Services.'} mainClass="doc">
+  <div class="wrap">
+    <p class="kicker">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective October 15, 2026. Applies to the ToneHub app for iPhone and this website.</p>
+
+    <p class="intro">ToneHub is a free guitar app: it matches the tone of a song to your own amp and helps you practice the song. This policy explains what information ToneHub uses, where it goes, and the choices you have. ToneHub requires an account, created with Sign in with Apple, Google or your email, so your tones, gear and practice are saved and synced. We don't sell your data, show ads, or use third-party analytics or tracking.</p>
+    <p>By using ToneHub you agree to this policy. If you don't agree, please don't use the app.</p>
+
+    <nav class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#youtube">YouTube API Services</a></li>
+        <li><a href="#microphone">Microphone and audio</a></li>
+        <li><a href="#apple-music">Apple Music and MusicKit</a></li>
+        <li><a href="#speakers">Speakers (Sonos and AirPlay)</a></li>
+        <li><a href="#account">Your account</a></li>
+        <li><a href="#song-details">Song details and amp models</a></li>
+        <li><a href="#abuse">Information our server handles to prevent abuse</a></li>
+        <li><a href="#device">Data stored on your device</a></li>
+        <li><a href="#sharing">Sharing</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#choices">Your choices</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="summary">Summary</h2>
+    <ul>
+      <li><strong>Your microphone and guitar sound stay on your iPhone.</strong> Audio is processed on the device, and song clips are kept in memory only.</li>
+      <li><strong>Video search uses YouTube API Services.</strong> Your search words go to our server and to YouTube. Videos play in YouTube's own embedded player.</li>
+      <li><strong>An account is required.</strong> You sign in with Apple, Google or your email and a password. Your account stores your saved tones, gear, recent songs and practice so they sync and are backed up. You can delete it in the app at any time.</li>
+      <li><strong>Speakers stay on your Wi-Fi.</strong> To play on a Sonos speaker, ToneHub finds and controls it over your local network.</li>
+      <li><strong>Song lookups</strong> send a song's title and artist to music services (Apple Music, MusicBrainz, GetSongBPM) to find details like key and tempo.</li>
+    </ul>
+
+    <div class="callout">
+      <h2 id="youtube">YouTube API Services</h2>
+      <p>ToneHub uses YouTube API Services to let you search for and watch YouTube videos of songs, guitar lessons and backing tracks inside the app. By using these features you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (<a href="http://www.google.com/policies/privacy">www.google.com/policies/privacy</a>).</p>
+      <h3>What we send and receive</h3>
+      <ul>
+        <li><strong>Search words.</strong> When you search for videos, or open a feature that looks up a video for a song (Tabs, Practice, Backing tracks), the search words (usually a song title and artist) are sent to ToneHub's server, which asks the YouTube Data API (<code>search.list</code> and <code>videos.list</code>) for matching public videos.</li>
+        <li><strong>What comes back</strong> is public video information only: video ID, title, channel name, thumbnail link, a short description, whether the video can be embedded, and its length.</li>
+        <li>ToneHub does <strong>not</strong> sign you in to Google or YouTube, does not request access to your Google or YouTube account, and does not access any private YouTube data about you.</li>
+      </ul>
+      <h3>How long we keep it</h3>
+      <ul>
+        <li><strong>On your iPhone</strong>, search results are cached for up to 3 days so the same search doesn't have to be repeated. Video matches for a song are kept for up to 25 days. iOS can clear this cache at any time, and deleting the app removes it.</li>
+        <li><strong>On our server</strong>, results for a search are kept in a shared cache for up to 7 days and are then refreshed. Anything older than 30 days is deleted automatically. The cache stores the search words and the public video information above. It does not store who searched.</li>
+      </ul>
+      <h3>Playing videos</h3>
+      <p>Videos play in YouTube's official embedded player (the IFrame Player API), with YouTube's branding and controls. ToneHub never downloads YouTube videos and never stores them for offline use. The embedded player is provided by YouTube, which may set cookies or similar technology and collect information as described in the Google Privacy Policy.</p>
+      <p>You can review or revoke ToneHub's access to data through Google's security settings at <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>. ToneHub does not ask for access to your Google or YouTube account, so normally nothing is listed there for YouTube.</p>
+    </div>
+
+    <h2 id="microphone">Microphone and audio</h2>
+    <ul>
+      <li>ToneHub uses the microphone or your audio interface to play your guitar through its amp models, to tune, and to listen to a song you want to match.</li>
+      <li>All of this audio is processed <strong>on your iPhone</strong>. Your guitar sound is never recorded to a server.</li>
+      <li>When you match a song, the clip is kept <strong>in memory only</strong>, while its result is open, so you can compare it. It is deleted when you leave that screen and is never saved to a file or uploaded.</li>
+      <li>To recognize a song, ToneHub uses Apple's ShazamKit, which sends Apple an audio signature (not a recording) of the clip. The recognized song is added to your recent songs, which are saved to your account. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+    </ul>
+
+    <h2 id="apple-music">Apple Music and MusicKit</h2>
+    <ul>
+      <li>If you allow it, ToneHub uses Apple's MusicKit to search the Apple Music catalog, check whether you can play full songs, and play songs inside the app. iOS asks for your permission first, and you can change it any time in Settings.</li>
+      <li>These requests go directly from your device to Apple. ToneHub does not receive your Apple ID, your listening history or your library. Apple's handling is covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+      <li>To show a song's mode (for example Dorian instead of minor), the app may download the song's 30-second preview over Wi-Fi and analyze its notes on your device. The preview is deleted right after, and nothing from it is uploaded; only the detected key is kept with your song details.</li>
+    </ul>
+
+    <h2 id="speakers">Speakers (Sonos and AirPlay)</h2>
+    <ul>
+      <li>To find Sonos speakers, ToneHub asks iOS for <strong>Local Network</strong> access and looks for them on your Wi-Fi. You can turn this off at any time in the iOS Settings app (Privacy &amp; Security › Local Network).</li>
+      <li>ToneHub controls the speaker directly over your Wi-Fi: what plays, play and pause, position and volume. Apple Music songs are played by the speaker from the Apple Music account linked to your Sonos system.</li>
+      <li>When you play your own recordings, loops or takes on a speaker, your iPhone serves them to the speaker over your Wi-Fi from a temporary address that only works while you're playing. They don't leave your network and are not uploaded to us.</li>
+      <li>The names, rooms and network addresses of your speakers stay on your iPhone. We don't receive them.</li>
+      <li>AirPlay is handled by iOS. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+    </ul>
+
+    <h2 id="account">Your account</h2>
+    <p>ToneHub requires an account. You create it at the end of setup with Sign in with Apple, Google, or your email and a password. Your account is run on <a href="https://supabase.com/privacy">Supabase</a>, our hosting provider, and only you can read or change the data in it.</p>
+    <ul>
+      <li><strong>What we store:</strong> your sign-in identifier and your email address (the one you sign up with, or the one your sign-in provider shares; Sign in with Apple can share a private relay address), your name if your provider shares it (Google shares your name and profile photo; Apple shares your name only if you allow it), plus what you keep in the app: your saved tones (song, amp settings, pedals and notes like tuning), your gear (guitar, amp, pedals and whether you use an audio interface), your recent songs, the keys you set for songs, and your practice history (time practiced per song or activity per day, drill tempos and your practice plan).</li>
+      <li><strong>Why:</strong> to sync this data between your devices and back it up, so it isn't lost if you change or reset your iPhone. ToneHub keeps a copy on your device and works offline; changes sync when you're back online.</li>
+      <li><strong>Shared tone library:</strong> if you choose a handle and publish tones, we also store the handle and the tones, songs, sections, votes, reports and blocks you create. Others see your handle and the tones you publish as public or unlisted.</li>
+      <li><strong>Feedback:</strong> feedback you send (Settings › Help › Send Feedback), with the app version and device model, is stored with your account, used only to improve ToneHub, and deleted with your account.</li>
+      <li><strong>Email sign-in:</strong> if you use your email, your password is stored only as a secure hash by Supabase; we can't see it. To confirm your email or reset your password we email you a one-time code, sent through <a href="https://resend.com/legal/privacy-policy">Resend</a>, our email delivery provider. We don't send marketing email.</li>
+      <li><strong>Deleting your account:</strong> in the app, go to Settings › Account › Delete Account. This deletes your account and everything stored with it on our server (your tones, gear, recent songs, practice history and profile) and removes it from your device. For Sign in with Apple, ToneHub also revokes its access at Apple. You can also email <a href="mailto:support@tonehub.app">support@tonehub.app</a> to ask us to delete your account.</li>
+      <li><strong>Signing out</strong> removes your data from the device. It stays in your account until you delete it.</li>
+    </ul>
+
+    <h2 id="song-details">Song details and amp models</h2>
+    <ul>
+      <li><strong>MusicBrainz</strong> (<a href="https://musicbrainz.org">musicbrainz.org</a>): song searches send the search words to identify recordings.</li>
+      <li><strong>GetSongBPM</strong> (<a href="https://getsongbpm.com">getsongbpm.com</a>): a song's title and artist are sent to look up its key and tempo.</li>
+      <li><strong>TONE3000</strong> (<a href="https://www.tone3000.com">tone3000.com</a>): if you connect a TONE3000 account under Play › More amps, you sign in on TONE3000's site, and ToneHub uses that sign-in only to list and download amp models you choose. Your TONE3000 password never passes through ToneHub. TONE3000's own privacy policy applies to that account.</li>
+      <li><strong>Original rig research</strong>: when you open a song, ToneHub's server may look up the gear used on its original recording. The app sends the song's title, artist and Apple Music ID to our server with your sign-in token. If the song hasn't been researched yet, our server sends only the title and artist to OpenAI (<a href="https://openai.com/policies/privacy-policy">openai.com/policies/privacy-policy</a>), which searches the web and returns the amp, guitar and sources. The answer is stored on our server and shown to everyone who opens that song. Your account details are never sent to OpenAI; our server counts research requests per account, as a one-way hash, to limit use.</li>
+    </ul>
+    <p>These lookups don't include your name, email or account details.</p>
+
+    <h2 id="abuse">Information our server handles to prevent abuse</h2>
+    <p>To keep the shared YouTube search fair and within YouTube's limits, ToneHub's server counts requests per network address and per installation of the app. The app sends a random installation ID that isn't linked to you or your account. The server stores only a one-way hash of the network address and of that ID, keeps the counts for up to 2 days, and uses them for rate limiting only. Like most web services, our hosting provider may also keep standard request logs for a short time for security.</p>
+
+    <h2 id="device">Data stored on your device</h2>
+    <p>ToneHub keeps your settings and caches (such as search results) on your iPhone, along with a working copy of your saved tones, gear, recent songs and practice so the app works offline. Deleting the app removes the copy on your device; your account keeps the synced data until you delete your account.</p>
+
+    <h2 id="sharing">Sharing</h2>
+    <p>We share information only with the services described above, as needed to provide the feature you use, or when required by law. We do not sell or rent personal information, and we don't allow third parties to serve ads in ToneHub.</p>
+
+    <h2 id="children">Children</h2>
+    <p>ToneHub is not directed to children under 13, and we don't knowingly collect personal information from them.</p>
+
+    <h2 id="choices">Your choices</h2>
+    <ul>
+      <li>Turn off microphone, Apple Music or Local Network access at any time in the iOS Settings app.</li>
+      <li>Delete your account and its data in the app (Settings › Account › Delete Account), or by emailing us.</li>
+      <li>Ask us to delete any data related to you by contacting us at the address below.</li>
+    </ul>
+
+    <h2 id="changes">Changes</h2>
+    <p>If this policy changes, we'll update the effective date above, and for significant changes we'll tell you in the app.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Questions or requests about privacy: <a href="mailto:support@tonehub.app">support@tonehub.app</a></p>
+
+    <p class="meta">See also: <a href="/terms">Terms of Use</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+  </div>
+</Base>

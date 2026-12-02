@@ -1,0 +1,36 @@
+---
+// The back link above a page's heading, ported from Leitwave's BackLink: an arrow and a label, muted until hovered.
+// It goes back to the page you actually came from in this tab ("← Back In Black"), read from the trail Base.astro keeps
+// in sessionStorage; href/label are the fallback for a page opened fresh (a shared link, a new tab).
+interface Props { href: string; label: string }
+const { href, label } = Astro.props;
+---
+<a class="back" href={href} data-back><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="bl">{label}</span></a>
+
+<script>
+  type Step = { u: string; t: string };
+  const prev = (window as unknown as { __thPrev?: Step | null }).__thPrev;
+  if (prev) {
+    for (const a of document.querySelectorAll<HTMLAnchorElement>('a[data-back]')) {
+      a.href = prev.u;
+      a.querySelector('.bl')!.textContent = prev.t;
+      // The browser's own back keeps the scroll position of the page you left, when that page is the one the label names.
+      a.addEventListener('click', (e) => {
+        let from = '';
+        try { const r = new URL(document.referrer); if (r.origin === location.origin) from = r.pathname + r.search; } catch { /* no referrer */ }
+        if (from === prev.u && history.length > 1) { e.preventDefault(); history.back(); }
+      });
+    }
+  }
+</script>
+
+<style>
+  .back { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; font-size: 14px; font-weight: 600; color: var(--muted); text-decoration: none; text-underline-offset: 3px; max-width: 100%; }
+  .bl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .back:hover { color: var(--text); text-decoration: underline; }
+  @media (prefers-reduced-motion: no-preference) {
+    .back svg { transition: transform .15s ease-out; }
+    .back:hover svg { transform: translateX(-2px); }
+  }
+  @media (max-width: 640px) { .back { min-height: 44px; } }
+</style>

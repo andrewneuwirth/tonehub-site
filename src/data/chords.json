@@ -1,0 +1,19 @@
+{
+  "source": "ToneHub/Practice/Train/MusicTheory.swift (ChordQuality: intervals, letterSteps, suffix, title, spellsAsMinor, ordered).",
+  "ordered": ["major", "minor", "diminished", "augmented", "sus2", "sus4", "power", "dominant7", "major7", "minor7", "halfDiminished7", "diminished7", "add9"],
+  "qualities": {
+    "major": { "intervals": [0, 4, 7], "letters": [0, 2, 4], "suffix": "", "title": "Major" },
+    "minor": { "intervals": [0, 3, 7], "letters": [0, 2, 4], "suffix": "m", "title": "Minor", "minorSpelling": true },
+    "dominant7": { "intervals": [0, 4, 7, 10], "letters": [0, 2, 4, 6], "suffix": "7", "title": "7th" },
+    "minor7": { "intervals": [0, 3, 7, 10], "letters": [0, 2, 4, 6], "suffix": "m7", "title": "Minor 7th", "minorSpelling": true },
+    "major7": { "intervals": [0, 4, 7, 11], "letters": [0, 2, 4, 6], "suffix": "maj7", "title": "Major 7th" },
+    "diminished": { "intervals": [0, 3, 6], "letters": [0, 2, 4], "suffix": "dim", "title": "Diminished", "minorSpelling": true },
+    "power": { "intervals": [0, 7], "letters": [0, 4], "suffix": "5", "title": "Power" },
+    "augmented": { "intervals": [0, 4, 8], "letters": [0, 2, 4], "suffix": "aug", "title": "Augmented" },
+    "sus2": { "intervals": [0, 2, 7], "letters": [0, 1, 4], "suffix": "sus2", "title": "Sus2" },
+    "sus4": { "intervals": [0, 5, 7], "letters": [0, 3, 4], "suffix": "sus4", "title": "Sus4" },
+    "halfDiminished7": { "intervals": [0, 3, 6, 10], "letters": [0, 2, 4, 6], "suffix": "m7b5", "title": "Half-dim 7th", "minorSpelling": true },
+    "diminished7": { "intervals": [0, 3, 6, 9], "letters": [0, 2, 4, 6], "suffix": "dim7", "title": "Dim 7th", "minorSpelling": true },
+    "add9": { "intervals": [0, 4, 7, 14], "letters": [0, 2, 4, 1], "suffix": "add9", "title": "Add9" }
+  }
+}

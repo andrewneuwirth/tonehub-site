@@ -1,0 +1,59 @@
+---
+// An amp's front panel as SVG, from gear.json's knob labels: a dark plate, one knob per control with its label under it,
+// the dial's printed range at the ends of the scale (0-10, 1-10, 1-12, a clock dial's 7:00-5:00 arc, a centre-detent
+// knob's - and +). With `values`, each knob points at that setting (rotation 0...1) and shows it.
+interface Knob { label: string; dial: string; group?: string }
+interface Props { knobs: Knob[]; values?: Record<string, { text: string; pos: number }>; size?: 'sm' | 'lg'; title?: string; perRow?: number }
+const { knobs, values, size = 'lg', title, perRow = size === 'sm' ? 12 : 10 } = Astro.props;
+
+const R = size === 'sm' ? 11 : 22, CELL = size === 'sm' ? 36 : 78, ROWH = size === 'sm' ? 46 : (values ? 126 : 112), PAD = size === 'sm' ? 10 : 22;
+const rows: Knob[][] = [];
+for (let i = 0; i < knobs.length; i += perRow) rows.push(knobs.slice(i, i + perRow));
+const cols = Math.max(1, Math.min(perRow, knobs.length));
+const W = PAD * 2 + cols * CELL, H = PAD * 2 + rows.length * ROWH - (size === 'sm' ? 8 : 0);
+const ang = (u: number) => -135 + 270 * u; // a 7:00-5:00 sweep
+const pt = (cx: number, cy: number, r: number, u: number) => { const a = ((ang(u) - 90) * Math.PI) / 180; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+const ends = (dial: string): [string, string] | null => ({ '0-10': ['0', '10'], '1-10': ['1', '10'], '0-12': ['0', '12'], '1-12': ['1', '12'], center: ['−', '+'] } as Record<string, [string, string]>)[dial] ?? null;
+const short = (s: string) => (size === 'sm' && s.length > 7 ? s.slice(0, 6) + '.' : s);
+// A new group label over the first knob of each run (EQ, Reverb, a channel).
+const groupStart = (row: Knob[], i: number, r: number) => { const k = row[i]; const prev = i > 0 ? row[i - 1] : r > 0 ? rows[r - 1][rows[r - 1].length - 1] : null; return k.group && k.group !== prev?.group ? k.group : null; };
+---
+<svg class:list={['amp-panel', size]} viewBox={`0 0 ${W} ${H}`} style={`max-width:${Math.round(W * (size === 'sm' ? 1.9 : 1.6))}px`} role="img" aria-label={title ?? `Front panel: ${knobs.map((k) => k.label).join(', ')}`}>
+  <rect class="plate" x="1" y="1" width={W - 2} height={H - 2} rx={size === 'sm' ? 8 : 16} />
+  {rows.map((row, r) => row.map((k, i) => {
+    const cx = PAD + i * CELL + CELL / 2, cy = PAD + r * ROWH + (size === 'sm' ? R + 2 : R + 22);
+    const v = values?.[k.label];
+    const u = v?.pos ?? 0.5;
+    const [px, py] = pt(cx, cy, R * 0.72, u);
+    const e = ends(k.dial);
+    const g = size === 'lg' ? groupStart(row, i, r) : null;
+    return (
+      <g class:list={['knob', v && 'set']}>
+        {g && <text class="grp" x={cx - CELL / 2 + 4} y={cy - R - 12}>{g}</text>}
+        {size === 'lg' && Array.from({ length: 11 }, (_, t) => { const [x1, y1] = pt(cx, cy, R + 4, t / 10); const [x2, y2] = pt(cx, cy, R + (t % 5 === 0 ? 9 : 7), t / 10); return <line class="tick" x1={x1} y1={y1} x2={x2} y2={y2} />; })}
+        {size === 'lg' && e && (() => { const [lx, ly] = pt(cx, cy, R + 16, 0); const [rx, ry] = pt(cx, cy, R + 16, 1); return <><text class="end" x={lx} y={ly + 3}>{e[0]}</text><text class="end" x={rx} y={ry + 3}>{e[1]}</text></>; })()}
+        <circle class="cap" cx={cx} cy={cy} r={R} />
+        {(v || !values) && <line class="ptr" x1={cx} y1={cy} x2={px} y2={py} />}
+        {size === 'lg' && k.label.length > 11 && k.label.includes(' ')
+          ? <text class="lab" x={cx} y={cy + R + 18}><tspan x={cx}>{k.label.slice(0, k.label.lastIndexOf(' '))}</tspan><tspan x={cx} dy="11">{k.label.slice(k.label.lastIndexOf(' ') + 1)}</tspan></text>
+          : <text class="lab" x={cx} y={cy + R + (size === 'sm' ? 10 : 22)}>{short(k.label)}</text>}
+        {size === 'lg' && v && <text class="val" x={cx} y={cy + R + 46}>{v.text}</text>}
+      </g>
+    );
+  }))}
+</svg>
+
+<style>
+  .amp-panel { display: block; width: 100%; height: auto; margin: 0 auto; }
+  .plate { fill: var(--band-dark); stroke: color-mix(in srgb, var(--band-dark-text) 14%, transparent); }
+  .cap { fill: color-mix(in srgb, var(--band-dark) 60%, black); stroke: color-mix(in srgb, var(--band-dark-text) 35%, transparent); stroke-width: 1.5; }
+  .knob.set .cap { stroke: var(--primary-2); stroke-width: 2.5; }
+  .ptr { stroke: var(--band-dark-text); stroke-width: 2.5; stroke-linecap: round; }
+  .sm .ptr { stroke-width: 1.6; }
+  .tick { stroke: var(--band-dark-muted); stroke-width: 1.2; }
+  .end { font: 700 9px var(--font); fill: var(--band-dark-muted); text-anchor: middle; }
+  .lab { font: 700 10px var(--font); fill: var(--band-dark-text); text-anchor: middle; letter-spacing: .04em; text-transform: uppercase; }
+  .sm .lab { font-size: 6px; }
+  .val { font: 800 15px var(--font-round); fill: var(--primary-2); text-anchor: middle; }
+  .grp { font: 800 9px var(--font); fill: var(--band-dark-muted); letter-spacing: .08em; text-transform: uppercase; }
+</style>

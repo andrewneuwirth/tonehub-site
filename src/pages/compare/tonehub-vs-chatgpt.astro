@@ -1,0 +1,62 @@
+---
+// Sources, checked 2026-12-02 (ChatGPT facts only from OpenAI's own pages):
+//   https://learn.chatgpt.com/docs/pricing.md            Free $0, Go $8/mo (US), Plus $20/mo, Pro from $100/mo
+//   https://chatgpt.com/pricing                          plan list; Go may show ads; file uploads limited on Free
+//   https://chatgpt.com/download                         iOS, Android, desktop, Chrome extension
+//   https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app   desktop on macOS and Windows
+//   https://help.openai.com/en/articles/9237897-chatgpt-search                            web search on all plans, cites sources
+//   https://help.openai.com/en/articles/8555545-file-uploads-faq                          audio: paid plans only, transcription + questions
+//                                                                                         about content, 6 min per recording, transcripts may have errors
+// ToneHub facts: src/pages/match.astro, src/lib/match/match.ts, src/data/tone-matches.json, ~/Developer/tonematch/README.md.
+import Compare from '@/components/Compare.astro';
+export const prerender = true;
+---
+<Compare
+  title="ToneHub vs ChatGPT for a song's amp settings · ToneHub"
+  description="ToneHub measures amp settings from a clip of the recording, in your browser and free. ChatGPT writes settings from what it knows or finds about the song. When to use each."
+  h1="ToneHub vs ChatGPT for amp settings"
+  answer="ToneHub measures amp settings from the song’s audio: you drop in a clip and its open-source model returns gain, bass, mid, treble, presence and cab settings, in your browser, free, with nothing uploaded, and its free iPhone app adds the guitar, pickup position and suggested pedals. ChatGPT writes settings from what it knows or can find on the web about the song and the player’s rig. Use ToneHub when you want numbers taken from the recording itself; use ChatGPT when you want to talk through the gear, the history of a tone, or how to adapt it, and to ask follow-up questions."
+  updated="2026-12-02" checked="2026-12-02"
+  table={{
+    caption: 'ToneHub compared with ChatGPT',
+    head: ['', 'ToneHub', 'ChatGPT'],
+    rows: [
+      ['Where settings come from', 'Measured from a clip of the song by ToneHub’s model', 'Written from its training data and, when it searches, web pages it cites'],
+      ['Audio input', 'MP3, M4A or WAV; the loudest 10 seconds are used', 'Audio uploads on paid plans, described as transcription and questions about the content'],
+      ['Output', 'Gain, bass, mid, treble, presence and cab, mapped to the knobs of <a href="/amps">319 amps and modelers</a>; in the app, also guitar, pickup position, tone knob and suggested pedals', 'Free-form text; can cover pedals, guitars, pickups and playing'],
+      ['Follow-up questions', 'No', 'Yes'],
+      ['Price', 'Free, no ads', 'Free plan; Go $8/mo, Plus $20/mo, Pro from $100/mo (US)'],
+      ['Account', 'None on the site; optional sign-in in the app to sync', 'Optional for basic use; needed for paid plans'],
+      ['Privacy of your audio', 'Runs on your device; nothing is uploaded', 'Files are uploaded to OpenAI'],
+      ['Platforms', 'Any browser; free <a href="https://apps.apple.com/us/app/tonehub-guitar-tones-tools/id6823261222">iPhone app</a> (iOS 17+); no Android', 'Web, iOS, Android, macOS, Windows'],
+    ],
+  }}
+  sections={[
+    { h: 'How ToneHub gets the settings', p: [
+      'On <a href="/match">Match a tone</a> you add a clip of the song. A small model (ToneMatch, <a href="https://github.com/andrewneuwirth/tonematch">open source under Apache-2.0</a>) reads the audio and predicts seven amp settings. It runs in your browser; the file never leaves your device.',
+      'In ToneMatch’s published benchmark (24 real mic’d-amp recordings), the model alone cut the median tone error from 3.68 dB, with every knob at noon, to 1.81 dB on the guitar alone and 1.84 dB inside a full band mix, and beat the noon baseline on all 24 cases.',
+      'Song pages and <a href="/amps">amp pages</a> also show settings measured ahead of time from Apple Music’s 30-second previews for a set of well-known songs. A 30-second preview may not include the part you want, so treat those as a starting point and match your own clip of the section you’re learning.',
+    ] },
+    { h: 'How ChatGPT gets the settings', p: [
+      'ChatGPT answers from what it learned in training and, when it searches the web, from pages it links as sources. For a famous song it will usually name the amp, pedals and guitar the player is known for and suggest knob positions.',
+      'OpenAI’s help center describes audio uploads as transcribing the audio and answering questions about its content. They need a paid plan and are limited to 6 minutes per recording. OpenAI doesn’t describe them as measuring a guitar tone, so settings from ChatGPT are an informed suggestion rather than a measurement of the recording.',
+    ] },
+    { h: 'Limits on ToneHub’s side', p: [
+      'ToneHub gives a result, not a conversation: you can’t ask it follow-up questions. Pickups, pedals and the source gear are in the iPhone app; the website gives the amp settings.',
+      'The match works best on a part where the guitar is loud. Heavy effects, several guitars at once, or a busy mix make the result less reliable.',
+      'Playing through ToneHub’s amp sim, and matching a song from the phone mic, are only in the iPhone app; the amp sim needs an audio interface. There’s no Android app.',
+    ] },
+  ]}
+  choose={[
+    { h: 'Choose ToneHub if', p: ['You want settings taken from the recording you’re listening to, translated onto your amp’s knobs, without an account, a subscription or uploading audio.'] },
+    { h: 'Choose ChatGPT if', p: ['You want the story of a tone: which rig was used, what changed between albums, or how to get close with the pedals you own. It’s also the better tool when you want to ask follow-up questions.'] },
+    { h: 'Use both', p: ['Get the numbers from ToneHub, then ask ChatGPT what gear and pedals were on the record and how to fill the gaps.'] },
+  ]}
+  faq={[
+    { q: 'Can ChatGPT listen to a song and give amp settings?', a: 'On paid plans ChatGPT accepts audio files. OpenAI describes this as transcribing the audio and answering questions about its content; it doesn’t describe measuring a guitar tone. ToneHub’s Match a tone measures settings from the audio itself.' },
+    { q: 'Is ToneHub free?', a: 'Yes. The website is free with no ads and no account. The iPhone app is free too, with no in-app purchases.' },
+    { q: 'Does ToneHub upload my audio?', a: 'No. The model runs in your browser and the file stays on your device.' },
+    { q: 'Which is more accurate?', a: 'They do different things. ToneHub measures the recording and its benchmark is public. ChatGPT’s settings depend on what’s been written about the song, which is often good for famous rigs and thin for less documented ones.' },
+    { q: 'Will ToneHub tell me which pedals were used?', a: 'Yes, in the iPhone app: it suggests pedals with a match and shows the gear a song’s tone is based on, with sources. For the longer story behind a rig, a chatbot or a rig rundown goes further.' },
+  ]}
+/>
