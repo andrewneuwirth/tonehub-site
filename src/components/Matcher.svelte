@@ -224,7 +224,7 @@
     return driver ? { value: values[j] ?? 0, locked: driver.locked.has(j) } : { value: 0, locked: false };
   };
   // ToneReadout's columns and MatchedAmpCard.knobDiameter.
-  const cols = $derived.by(() => { const n = card.knobs.length; return n <= 5 ? Math.max(n, 3) : n % 4 === 0 || n > 9 ? 4 : 3; });
+  const cols = $derived.by(() => { const n = card.knobs.length; return n <= 7 ? Math.max(n, 3) : n % 4 === 0 || n > 9 ? 4 : 3; });
   const dia = $derived(cols >= 5 ? 52 : cols === 4 ? 60 : 72);
   const playX = $derived(win ? win.start + (win.end - win.start) * playAt : 0);
 </script>
@@ -373,8 +373,10 @@
   .ch h2 { margin: 0; font-size: 22px; }
   .ch p { margin: 2px 0 0; font-size: 14px; }
   .chip { justify-self: start; background: var(--surface2); border: 0; color: var(--text2); }
-  .knobs { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 18px; max-width: 560px; width: 100%; justify-self: center; }
+  .knobs { display: flex; flex-wrap: wrap; justify-content: center; row-gap: 18px; max-width: max(560px, calc(var(--cols) * 96px)); width: 100%; justify-self: center; }
   .knobs > :global(*) { flex: 0 0 calc(100% / var(--cols)); }
+  /* Phones: a row of seven is too tight; four per row. */
+  @media (max-width: 560px) { .knobs > :global(*) { flex-basis: 25%; } }
   .dots { display: flex; justify-content: center; gap: 8px; width: 100%; }
   .dots span { width: 8px; height: 8px; border-radius: 50%; background: var(--surface2); box-shadow: inset 0 0 0 1px var(--divider); transition: background .2s; }
   .dots span.on { background: var(--text); box-shadow: none; }

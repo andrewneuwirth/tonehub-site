@@ -26,7 +26,7 @@ describe('result card (MockToneSettings.matchedAmp)', () => {
   it('ToneHub amp: the gain ladder pick and four half-step knobs', () => {
     const c = toneHubCard(K);
     expect(c.title).toBe('ToneHub Roadhouse');
-    expect(c.knobs.map((k) => `${k.label} ${k.text}`)).toEqual(['Gain 5', 'Bass 6', 'Mid 4.5', 'Treble 7']);
+    expect(c.knobs.map((k) => `${k.label} ${k.text}`)).toEqual(['Gain 5', 'Bass 6', 'Mid 4.5', 'Treble 7', 'Presence 5.5', 'Cab tone 5', 'Cab body 4']);
     expect(toneHubCard({ ...K, gain: 8 }).title).toBe('ToneHub Dark Stack');
   });
   it('Katana: translated knobs, a channel, levels left to the player, effects off the card', () => {

@@ -29,12 +29,13 @@ export function toneHubAmp(gain: number) {
     : { title: 'Dark Stack', subtitle: 'Thick, dark rhythm' };
 }
 
-/** The ToneHub amp: Gain, Bass, Mid, Treble (ToneHubAmp.knobs) in half steps. */
+/** The ToneHub amp: all seven measured knobs (the app shows four; the web has room for presence and the cab pair). */
 export function toneHubCard(k: Knobs): AmpCard {
   const amp = toneHubAmp(k.gain);
   return {
     title: `ToneHub ${amp.title}`, subtitle: amp.subtitle, channel: null, fitHint: null, isToneHub: true,
-    knobs: [num('Gain', k.gain), num('Bass', k.bass), num('Mid', k.mid), num('Treble', k.treble)],
+    knobs: [num('Gain', k.gain), num('Bass', k.bass), num('Mid', k.mid), num('Treble', k.treble), num('Presence', k.presence),
+      num('Cab tone', k.cabTone), num('Cab body', k.cabResonance)],
   };
 }
 
