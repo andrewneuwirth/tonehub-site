@@ -34,7 +34,7 @@ const links = [
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script is:inline>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
 <title>{title}</title>
-<script is:inline>try{var k='th-trail',s=JSON.parse(sessionStorage.getItem(k)||'[]'),h=location.pathname+location.search,t=document.title.replace(/\s*[·|–—-]\s*ToneHub$/,'');if(s.length>1&&s[s.length-2].u===h)s.pop();else if(!s.length||s[s.length-1].u!==h)s.push({u:h,t:t});else s[s.length-1].t=t;s=s.slice(-30);sessionStorage.setItem(k,JSON.stringify(s));window.__thPrev=s.length>1?s[s.length-2]:null;addEventListener('DOMContentLoaded',function(){var e=document.querySelector('main h1');if(e&&e.textContent.trim()){s[s.length-1].t=e.textContent.trim().replace(/\s+/g,' ');sessionStorage.setItem(k,JSON.stringify(s))}})}catch(e){}</script>
+<script is:inline>try{var k='th-trail',s=JSON.parse(sessionStorage.getItem(k)||'[]'),h=location.pathname+location.search,t=document.title.replace(/\s*[·|–—-]\s*ToneHub$/,'');if(s.length>1&&s[s.length-2].u===h)s.pop();else if(!s.length||s[s.length-1].u!==h)s.push({u:h,t:t});else s[s.length-1].t=t;s=s.slice(-30);sessionStorage.setItem(k,JSON.stringify(s));window.__thPrev=s.length>1?s[s.length-2]:null;addEventListener('DOMContentLoaded',function(){var e=document.querySelector('main h1');if(e&&e.textContent.trim()){s[s.length-1].t=h==='/'?'Home':(e.innerText||e.textContent).trim().replace(/\s+/g,' ');sessionStorage.setItem(k,JSON.stringify(s))}})}catch(e){}</script>
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
 {noindex && <meta name="robots" content="noindex">}
