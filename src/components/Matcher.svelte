@@ -65,7 +65,7 @@
     let saved = '';
     try { saved = localStorage.getItem(STORE) ?? ''; } catch { /* storage blocked */ }
     if (saved && ampOptions.some((o) => o.value === saved)) { ampSlug = saved; void loadAmps(); }
-    return () => { cancelAnimationFrame(raf); void stop(); };
+    return () => { cancelAnimationFrame(raf); void stop(); resetSolo(); };
   });
 
   async function loadAmps() {
@@ -135,6 +135,8 @@
     cancelAnimationFrame(raf);
     await stop();
     fileName = file.name;
+    clipFile = file;
+    resetSolo();
     status = 'working';
     error = '';
     knobs = null; driver = null; values = []; locked = 0;
@@ -199,6 +201,7 @@
   }
   async function hear() {
     if (playing) return stop();
+    soloPause();
     if (!pcm || !win) return;
     const { playPCM, now } = await import('@/lib/audio/engine');
     const a = Math.round(win.start * pcm.length), b = Math.round(win.end * pcm.length);
@@ -208,6 +211,180 @@
     s.addEventListener('ended', () => { if (src === s) { src = null; playing = false; } });
     const frame = () => { if (src !== s) return; playAt = Math.min((now() - t0) / len, 1); requestAnimationFrame(frame); };
     requestAnimationFrame(frame);
+  }
+
+  // Guitar alone: the clip's first 30 s with the guitar separated from the band on this device (lib/separate), played
+  // A/B against the full mix, and (later) ToneHub's re-enactment of it. HTMLAudioElement keeps pitch at 50/75%.
+  // Off until we have separation weights we may ship: the pretrained Demucs weights are research/personal use only
+  // (tonematch NOTICE). The code path stays so a licensed model can be dropped in.
+  const SOLO_ENABLED = false;
+  type Track = 'mix' | 'guitar' | 'tonehub';
+  const TRACKS: { id: Track; label: string; soon?: boolean }[] = [
+    { id: 'mix', label: 'Full mix' }, { id: 'guitar', label: 'Original guitar' }, { id: 'tonehub', label: 'ToneHub version', soon: true },
+  ];
+  let solo = $state<'idle' | 'working' | 'ready' | 'error'>('idle');
+  let soloLine = $state('');
+  let soloErr = $state('');
+  let soloDur = $state(0);
+  let doneSec = $state(0);
+  let complete = $state(false);
+  let mixPeaks = $state<number[]>([]);
+  let gPeaks = $state<number[]>([]);
+  let track = $state<Track>('guitar');
+  let loop = $state<'match' | 'all'>('match');
+  let speed = $state(1);
+  let soloPlaying = $state(false);
+  let soloAt = $state(0);
+  let stemUrl = $state('');
+  let clipFile: File | null = null;
+  let abort: AbortController | null = null;
+  const els: Partial<Record<Track, HTMLAudioElement>> = {};
+  const urls: Partial<Record<Track, string>> = {};
+  let pending: string | null = null; // a longer guitar WAV, swapped in at the next loop start
+  let blobs: string[] = [];
+  let soloRaf = 0;
+  let backend = $state(''); // 'webgpu' or 'wasm', on the panel for debugging
+
+  const matchLoop = $derived(win && win.seconds < soloDur ? { a: win.seconds, b: Math.min(soloDur, win.seconds + (win.end - win.start) * duration) } : null);
+  const loopA = $derived(loop === 'match' && matchLoop ? matchLoop.a : 0);
+  // While the guitar is still being separated, its loop ends where the finished part does.
+  const loopB = $derived.by(() => {
+    const b = loop === 'match' && matchLoop ? matchLoop.b : soloDur;
+    return track === 'guitar' && !complete ? Math.min(b, doneSec) : b;
+  });
+  const canPlay = $derived(track === 'mix' || (track === 'guitar' && doneSec > loopA + 0.5));
+
+  function mono(ch: Float32Array[]) {
+    const out = new Float32Array(ch[0].length);
+    for (let i = 0; i < out.length; i++) out[i] = (ch[0][i] + ch[1][i]) / 2;
+    return out;
+  }
+
+  function resetSolo() {
+    abort?.abort(); abort = null;
+    soloPause();
+    cancelAnimationFrame(soloRaf);
+    for (const u of blobs) URL.revokeObjectURL(u);
+    for (const k of Object.keys(urls) as Track[]) { delete urls[k]; delete els[k]; }
+    blobs = []; pending = null;
+    solo = 'idle'; soloErr = ''; soloLine = ''; doneSec = 0; complete = false; mixPeaks = []; gPeaks = []; stemUrl = '';
+    soloAt = 0; track = 'guitar'; loop = 'match'; backend = '';
+  }
+
+  const mb = (n: number) => Math.round(n / 1e6);
+  async function separate() {
+    if (!clipFile || solo === 'working') return;
+    resetSolo();
+    solo = 'working';
+    soloLine = 'Reading your clip';
+    const ctl = (abort = new AbortController());
+    try {
+      const s = await import('@/lib/separate/separate');
+      const mix = await s.decodeStereo(clipFile);
+      if (ctl.signal.aborted) return;
+      soloDur = mix[0].length / s.SEPARATE_RATE;
+      if (!(loop === 'match' && matchLoop)) loop = 'all';
+      const m = mono(mix);
+      mixPeaks = peaksOf(m, BARS);
+      urls.mix = URL.createObjectURL(s.wav(mix, s.SEPARATE_RATE));
+      blobs.push(urls.mix);
+      soloLine = 'Downloading the separation model';
+      let segAt = 0, segMs = 0, segs = 0, done = 0;
+      // Between segments the percentage creeps on the measured time per segment, so it never sits still.
+      const tick = setInterval(() => {
+        if (!segs || done >= segs) return;
+        const part = segMs ? Math.min(0.95, (performance.now() - segAt) / segMs) : 0;
+        soloLine = `Separating the guitar · ${Math.floor(((done + part) / segs) * 100)}%`;
+      }, 250);
+      ctl.signal.addEventListener('abort', () => clearInterval(tick));
+      await s.separateGuitar(mix, (p) => {
+        if (p.phase === 'download') {
+          soloLine = p.loaded < p.total ? `Downloading the separation model · ${mb(p.loaded)} MB of ${mb(p.total)}` : 'Getting the model ready';
+          return;
+        }
+        if (p.done > done && segAt) segMs = performance.now() - segAt;
+        segAt = performance.now(); segs = p.segments; done = p.done; backend = p.backend;
+        soloLine = `Separating the guitar · ${Math.floor((done / segs) * 100)}%`;
+      }, (g) => {
+        doneSec = g[0].length / s.SEPARATE_RATE;
+        const peaks = peaksOf(mono(g).subarray(0, g[0].length), Math.max(1, Math.round((BARS * g[0].length) / mix[0].length)));
+        gPeaks = peaks;
+        const url = URL.createObjectURL(s.wav(g, s.SEPARATE_RATE));
+        blobs.push(url); stemUrl = url;
+        if (!urls.guitar) urls.guitar = url; else pending = url;
+      }, ctl.signal);
+      clearInterval(tick);
+      complete = true;
+      solo = 'ready';
+    } catch (err) {
+      if ((err as Error).name === 'AbortError' || ctl.signal.aborted) return;
+      const reason = (err as { reason?: string }).reason;
+      soloErr = reason === 'device' ? "This device can't run the separation (not enough memory or graphics). The ToneHub iPhone app can."
+        : reason === 'network' ? "The separation model didn't download. Check your connection and try again."
+        : 'The separation stopped. Try again.';
+      solo = 'error';
+    }
+  }
+
+  function el(t: Track) {
+    if (!els[t]) {
+      const a = new Audio();
+      a.preservesPitch = true;
+      a.addEventListener('ended', () => { if (soloPlaying) { a.currentTime = loopA; void a.play(); } });
+      els[t] = a;
+    }
+    const a = els[t]!;
+    if (t === 'guitar' && pending && a.paused) { urls.guitar = pending; pending = null; a.src = urls.guitar; }
+    else if (!a.src && urls[t]) a.src = urls[t]!;
+    a.playbackRate = speed;
+    return a;
+  }
+
+  async function soloPlay(at = soloAt) {
+    if (!canPlay) return;
+    await stop(); // the matched-part player above
+    const a = el(track);
+    a.currentTime = at >= loopA && at < loopB - 0.05 ? at : loopA;
+    soloPlaying = true;
+    try { await a.play(); } catch { soloPlaying = false; return; }
+    cancelAnimationFrame(soloRaf);
+    const frame = () => {
+      if (!soloPlaying) return;
+      const cur = els[track];
+      if (cur) {
+        if (cur.currentTime >= loopB - 0.02) {
+          // Loop back; a longer guitar part, if one landed, comes in here.
+          if (track === 'guitar' && pending) { cur.pause(); const b = el('guitar'); b.currentTime = loopA; void b.play(); }
+          else cur.currentTime = loopA;
+        }
+        soloAt = cur.currentTime;
+      }
+      soloRaf = requestAnimationFrame(frame);
+    };
+    soloRaf = requestAnimationFrame(frame);
+  }
+  function soloPause() {
+    soloPlaying = false;
+    for (const a of Object.values(els)) a?.pause();
+  }
+  function toggleSolo() { if (soloPlaying) soloPause(); else void soloPlay(); }
+
+  /** A/B: the other track picks up at the same moment. */
+  function pickTrack(t: Track) {
+    if (t === track) return;
+    const was = soloPlaying, at = soloAt;
+    soloPause();
+    track = t;
+    if (was) void soloPlay(at);
+  }
+  function setSpeed(v: number) { speed = v; for (const a of Object.values(els)) if (a) a.playbackRate = v; }
+  function setLoop(v: 'match' | 'all') { loop = v; if (soloAt < loopA || soloAt > loopB) { soloAt = loopA; if (soloPlaying) void soloPlay(loopA); } }
+  function seek(e: MouseEvent) {
+    const r = (e.currentTarget as HTMLElement).getBoundingClientRect();
+    const t = ((e.clientX - r.left) / r.width) * soloDur;
+    soloAt = Math.min(Math.max(t, loopA), loopB - 0.05);
+    const a = els[track];
+    if (a && soloPlaying) a.currentTime = soloAt;
   }
 
   async function copy() {
@@ -311,6 +488,61 @@
             {/if}
           </div>
         </section>
+
+        {#if status === 'done' && SOLO_ENABLED}
+          <section class="panel solo" aria-label="Guitar alone" data-backend={backend}>
+            <div class="sh">
+              <h3>Guitar alone</h3>
+              <p class="muted small">{solo === 'idle' ? 'The guitar separated from the band, on this device. It downloads an 89 MB model the first time.' : `The first ${Math.round(soloDur || 30)} s of your clip.`}</p>
+            </div>
+            {#if solo === 'idle' || solo === 'error'}
+              <div class="sgo">
+                <button class="btn primary sm" type="button" onclick={separate}>{solo === 'error' ? 'Try again' : 'Hear the guitar alone'}</button>
+                {#if solo === 'error'}<p class="err" role="alert">{soloErr}</p>{:else}<span class="muted small">Works on the first 30 s.</span>{/if}
+              </div>
+            {:else}
+              <div class="ab" role="radiogroup" aria-label="Track">
+                {#each TRACKS as t (t.id)}
+                  <button type="button" role="radio" aria-checked={track === t.id} disabled={t.soon || (t.id === 'guitar' && !doneSec)}
+                    onclick={() => pickTrack(t.id)}>{t.label}{#if t.soon}<span class="soon">Soon</span>{/if}</button>
+                {/each}
+              </div>
+              <!-- svelte-ignore a11y_click_events_have_key_events -->
+              <svg class="sw" viewBox={`0 0 ${BARS} 40`} preserveAspectRatio="none" role="presentation" onclick={seek}>
+                {#if soloDur}<rect class="winbg" x={(loopA / soloDur) * BARS} y="0" width={((loop === 'match' && matchLoop ? matchLoop.b : soloDur) - loopA) / soloDur * BARS} height="40" rx="1" />{/if}
+                {#each mixPeaks as p, i}
+                  {@const g = track === 'guitar' ? gPeaks[i] : p}
+                  {@const v = g ?? p}
+                  {@const at = ((i + 0.5) / BARS) * soloDur}
+                  <rect class="bar" class:in={at >= loopA && at <= (loop === 'match' && matchLoop ? matchLoop.b : soloDur)} class:todo={track === 'guitar' && i >= gPeaks.length}
+                    x={i + 0.2} y={20 - Math.max(v, 0.03) * 18} width="0.6" height={Math.max(v, 0.03) * 36} rx="0.3" />
+                {/each}
+                {#if soloDur && (soloPlaying || soloAt > 0)}<line class="scan" x1={(soloAt / soloDur) * BARS} x2={(soloAt / soloDur) * BARS} y1="0" y2="40" />{/if}
+              </svg>
+              <div class="sc">
+                <button class="hear" type="button" onclick={toggleSolo} disabled={!canPlay} aria-label={soloPlaying ? 'Pause' : 'Play'}>
+                  {#if soloPlaying}<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                  {:else}<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>{/if}
+                </button>
+                <span class="tm">{time(soloAt)} / {time(soloDur)}</span>
+                {#if solo === 'working'}
+                  <p class="live" aria-live="polite"><span class="dot"></span>{soloLine}</p>
+                {:else if stemUrl}
+                  <a class="dl small" href={stemUrl} download={`${title || 'clip'} - guitar.wav`}>Download</a>
+                {/if}
+              </div>
+              <div class="opts">
+                <span class="og"><span class="muted small">Loop</span>
+                  <span class="pills">
+                    <button type="button" aria-pressed={loop === 'match'} disabled={!matchLoop} onclick={() => setLoop('match')}>Matched part</button>
+                    <button type="button" aria-pressed={loop === 'all'} onclick={() => setLoop('all')}>Whole clip</button>
+                  </span></span>
+                <span class="og"><span class="muted small">Speed</span>
+                  <span class="pills">{#each [0.5, 0.75, 1] as v}<button type="button" aria-pressed={speed === v} onclick={() => setSpeed(v)}>{v * 100}%</button>{/each}</span></span>
+              </div>
+            {/if}
+          </section>
+        {/if}
       </div>
 
       <aside class="side">
@@ -384,6 +616,30 @@
   .foot { display: flex; align-items: center; min-height: 33px; font-size: 13px; color: var(--text3); border-top: 1px solid var(--divider); padding-top: 12px; }
   .ready { display: flex; width: 100%; justify-content: center; align-items: center; gap: 6px; font: 800 15px var(--font-round); color: var(--text); }
 
+  .solo { padding: 18px; display: grid; gap: 14px; }
+  .sh h3 { margin: 0; font-size: 17px; }
+  .sh p { margin: 2px 0 0; }
+  .sgo { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .sgo .err { margin: 0; flex-basis: 100%; }
+  .ab { display: flex; padding: 4px; gap: 4px; border-radius: 999px; background: var(--surface2); justify-self: start; max-width: 100%; }
+  .ab button { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 36px; padding: 0 14px; border: 0; border-radius: 999px; background: none; color: var(--text2); font: 700 14px var(--font); cursor: pointer; white-space: nowrap; }
+  .ab button[aria-checked='true'] { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+  .ab button:disabled { cursor: default; opacity: .5; }
+  .soon { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--text3); }
+  .sw { display: block; width: 100%; height: 72px; cursor: pointer; }
+  .bar.todo { fill: var(--outline); opacity: .2; }
+  .sc { display: flex; align-items: center; gap: 12px; min-height: 36px; font-size: 14px; }
+  .sc .live { min-width: 0; }
+  .hear:disabled { opacity: .5; cursor: default; }
+  .tm { font-variant-numeric: tabular-nums; color: var(--text2); font-weight: 600; flex: none; }
+  .dl { margin-left: auto; font-weight: 700; color: var(--primary); }
+  .opts { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+  .og { display: flex; align-items: center; gap: 8px; }
+  .pills { display: inline-flex; gap: 4px; }
+  .pills button { min-height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--divider); background: var(--surface); color: var(--text2); font: 700 13px var(--font); cursor: pointer; }
+  .pills button[aria-pressed='true'] { background: var(--tint); border-color: transparent; color: var(--primary); }
+  .pills button:disabled { opacity: .5; cursor: default; }
+
   .rig { padding: 18px; display: grid; gap: 10px; }
   .rig h3 { margin: 0; font-size: 17px; }
   .rig p { margin: 0; }
@@ -396,6 +652,10 @@
     .side .acts { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 480px) {
+    .solo { padding: 14px 12px; }
+    .ab { width: 100%; }
+    .ab button { flex: 1 1 0; min-width: 0; flex-direction: column; gap: 0; padding: 6px 6px; white-space: normal; line-height: 1.15; font-size: 13px; text-align: center; }
+    .soon { font-size: 10px; }
     .zone { padding: 40px 16px; }
     .card { padding: 18px 12px 14px; }
     .names b { font-size: 19px; }

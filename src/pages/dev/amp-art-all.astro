@@ -2,7 +2,9 @@
 // Dev check page: every amp's drawing at card and large size, for the text-fit check (scratchpad check-art.cjs).
 import AmpArt from '@/components/amp/AmpArt.astro';
 import { AMPS } from '@/lib/amp/gear';
-export const prerender = true;
+export const prerender = false;
+// Dev only: not served in production builds.
+if (import.meta.env.PROD) return new Response(null, { status: 404 });
 ---
 <html lang="en"><head><meta charset="utf-8"><title>AmpArt all</title><meta name="robots" content="noindex"></head>
 <body style="margin:0;font-family:-apple-system,sans-serif">

@@ -1,6 +1,7 @@
 ---
-// One amp: its control panel from gear.json, then each list song's settings on this amp's own knobs (the app's
-// AmpTranslator, precomputed into src/data/amp-settings.json by scripts/build-amps.mjs).
+// One amp: its control panel from gear.json, then each song's settings on this amp's own knobs (the app's
+// AmpTranslator, precomputed by scripts/build-amps.mjs for measured tones and scripts/build-research.mjs for the
+// estimated main part of every other song; see lib/amp/settings.ts).
 import Base from '@/layouts/Base.astro';
 import AmpPanel from '@/components/AmpPanel.astro';
 import AmpArt from '@/components/amp/AmpArt.astro';
@@ -19,7 +20,7 @@ const channels = rows.some((r) => r.channel);
 const DIALS: Record<string, string> = { '0-10': '0–10', '1-10': '1–10', '0-12': '0–12', '1-12': '1–12', clock: '7:00–5:00', center: 'centre detent', selector: 'selector' };
 const dials = [...new Set(amp.knobs.map((k) => k.dial).filter((d) => DIALS[d]))].map((d) => DIALS[d]);
 const translated = amp.panel.filter((l) => roleForPanelKnob(l) !== null);
-// Sections by the song's ToneMatch gain (0-10 on the reference amp).
+// Sections by the song's gain on the reference amp (0-10): measured, or the estimated main part's.
 const GROUPS = [
   { id: 'clean', title: 'Clean', range: 'gain 0–3.5', test: (g: number) => g < 3.5 },
   { id: 'crunch', title: 'Crunch', range: 'gain 3.5–6.5', test: (g: number) => g >= 3.5 && g < 6.5 },
@@ -64,7 +65,7 @@ const GROUPS = [
               <tbody>
               {g.rows.map((r) => (
                   <tr data-q={`${r.name} ${r.artist}`.toLowerCase()}>
-                    <td><a href={`/song/${r.songSlug}`}><b>{r.name}</b></a><span class="artist">{r.artist}{r.confidence === 'low' && <span class="mixed">Mixed parts in the preview</span>}</span></td>
+                    <td><a href={`/song/${r.songSlug}`}><b>{r.name}</b></a><span class="artist">{r.artist}{!r.estimated && <span class="mixed">Measured</span>}{!r.estimated && r.confidence === 'low' && <span class="mixed">Mixed parts in the preview</span>}</span></td>
                     {channels && <td class="ch" data-label="Channel">{r.channel ?? ''}</td>}
                     {cols.map((c) => <td class="num" data-label={c}><span class="dial" style={`--a:${-135 + 270 * (r.knobs[c]?.pos ?? 0.5)}deg`} aria-hidden="true"></span>{r.knobs[c]?.text ?? '–'}</td>)}
                     <td class="note">{r.note ?? ''}</td>
@@ -76,7 +77,7 @@ const GROUPS = [
         </details>
       ))}
       <p class="none-found small muted" hidden data-none>No songs match.</p>
-      {rows.length > 0 && <p class="measured">Measured from the recording's preview. <a href="/match">Fine-tune with Match a tone</a></p>}
+      {rows.length > 0 && <p class="measured">{rows.some((r) => !r.estimated) ? 'Songs marked Measured come from the recording’s preview; the rest are estimated settings for the main part.' : 'Estimated settings for each song’s main part.'} Every part is on the song’s page. <a href="/match">Fine-tune with Match a tone</a></p>}
       {amp.tone && <p class="source">Tone model: {amp.tone.basis}. {amp.tone.confidence === 'from-schematic' ? 'Values from a published schematic.' : 'Values typical of its circuit family.'} Gain ranges are estimates.</p>}
     </section>
   </div>

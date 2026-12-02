@@ -5,7 +5,7 @@
 -- One transaction: all or nothing. Replaces every part-2 row (TRUNCATE), so a rerun with the same files gives the same tables.
 \set ON_ERROR_STOP 1
 set statement_timeout = 0;
-set maintenance_work_mem = '1GB';
+set maintenance_work_mem = '256MB';  -- Guitars has ~1 GB RAM; 1GB here could starve it
 begin;
 truncate catalog.credits, catalog.recording_isrcs, catalog.recording_release_groups, catalog.recordings, catalog.release_credits;
 

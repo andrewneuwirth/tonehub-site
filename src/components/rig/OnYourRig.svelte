@@ -1,24 +1,32 @@
 <script lang="ts">
-  // "On your rig": the song's measured settings on the visitor's own amp, guitar and pedals (the app's result card:
-  // lib/amp/rig.ts ports ToneMatchModel / ToneAdjustments / ResultExtras). Runs in the browser from the saved rig.
+  // "Amp settings": a song's settings per part (Riff / Solo / Clean tabs) on ToneHub's reference amp, or on the
+  // visitor's own amp, guitar and pedals once a rig is saved (the app's result card: lib/amp/rig.ts ports
+  // ToneMatchModel / ToneAdjustments / ResultExtras). Parts come from the estimates (lib/amp/estimates.ts); a song with
+  // only a measured tone gets one "Recording" part. Runs in the browser from the saved rig.
   import { onDestroy, onMount } from 'svelte';
   import { dialValue, guitarLine, hint, isOpen, matchedAmp, matchedPedals, pedalSummary, valueText, type KnobSetting, type ToneSettings } from '@/lib/amp/rig';
   import { hasRig, loadRig, type Rig } from '@/lib/amp/rigstore';
-  import type { ToneBlock } from '@/lib/amp/translator';
+  import { effectsList, mainPart, partTabs, pickupText, songEffects, type PartSettings } from '@/lib/amp/estimates';
+  import type { ToneBlock, ToneMatch } from '@/lib/amp/translator';
 
-  let { match }: { match: { gain: number; bass: number; mid: number; treble: number; presence: number; confidence?: string } } = $props();
+  let { parts, estimated, measured = null }: { parts: PartSettings[]; estimated: boolean; measured?: (ToneMatch & { confidence?: string }) | null } = $props();
 
   type Gear = { guitars: { id: string; brand: string; model: string; short: string; type: string; knobs: string[] }[]; pedals: { id: string; brand: string; short: string; category: string; knobs: { name: string; role: string }[] }[] };
   let rig = $state<Rig | null>(null);
   let amp = $state<{ slug: string; brand: string; model: string; panel: string[]; tone: ToneBlock | null } | null>(null);
   let gear = $state<Gear | null>(null);
+  let loading = $state(false);
   let failed = $state(false);
 
-  const s: ToneSettings = { gain: match.gain, bass: match.bass, mid: match.mid, treble: match.treble, presence: match.presence, boost: false };
+  const tabs = $derived(partTabs(parts));
+  let picked = $state<string | null>(null);
+  const part = $derived(tabs.find((t) => t.part === picked) ?? tabs[0]);
+  const s = $derived<ToneSettings>({ gain: part.gain, bass: part.bass, mid: part.mid, treble: part.treble, presence: part.presence, boost: false, rig: estimated ? songEffects(part) : null });
 
   async function refresh() {
     rig = loadRig();
-    if (!hasRig(rig)) return;
+    if (!hasRig(rig)) { amp = null; gear = null; return; }
+    loading = true; failed = false;
     try {
       const [a, g] = await Promise.all([
         rig.amp ? fetch(`/amps/data/${rig.amp}.json`).then((r) => (r.ok ? r.json() : null)) : null,
@@ -26,19 +34,36 @@
       ]);
       amp = a; gear = g;
     } catch { failed = true; }
+    loading = false;
   }
   const onChange = () => void refresh();
   onMount(() => { void refresh(); addEventListener('rig-change', onChange); addEventListener('storage', onChange); });
   onDestroy(() => { if (typeof window !== 'undefined') { removeEventListener('rig-change', onChange); removeEventListener('storage', onChange); } });
 
+  const n = (name: string, v: number): KnobSetting => ({ name, number: Math.round(v * 2) / 2 });
+  /** ToneHub's reference amp: the seven 0-10 dials the settings are written in. */
+  const refKnobs = (t: { gain: number; bass: number; mid: number; treble: number; presence: number; cabTone?: number; cabResonance?: number }) => [
+    n('Gain', t.gain), n('Bass', t.bass), n('Mid', t.mid), n('Treble', t.treble), n('Presence', t.presence),
+    ...(t.cabTone !== undefined ? [n('Cab tone', t.cabTone)] : []), ...(t.cabResonance !== undefined ? [n('Cab res', t.cabResonance)] : []),
+  ];
   const guitar = $derived(gear && rig?.guitar ? gear.guitars.find((g) => g.id === rig!.guitar) ?? null : null);
   const pedalItems = $derived(gear && rig ? rig.pedals.map((id) => gear!.pedals.find((p) => p.id === id)).filter((p) => !!p) : []);
   const result = $derived(amp ? matchedAmp(s, amp, pedalItems) : null);
-  const line = $derived(guitar ? guitarLine(s, guitar) : null);
+  const line = $derived(guitar ? guitarLine(s, guitar, part.pickup) : null);
+  const pickup = $derived(pickupText(part));
   const pedals = $derived(pedalItems.length ? matchedPedals(s, pedalItems) : []);
-  const tone = $derived(result ? result.knobs.filter((k) => !result!.suggested.includes(k.name)) : []);
+  const tone = $derived(result ? result.knobs.filter((k) => !result!.suggested.includes(k.name)) : refKnobs(part));
   const fx = $derived(result ? result.knobs.filter((k) => result!.suggested.includes(k.name)) : []);
+  const effects = $derived(estimated ? effectsList(part) : []);
+  // The measured tone on the same amp, as one line, to compare with the estimate.
+  const measuredLine = $derived.by(() => {
+    if (!estimated || !measured || part !== mainPart(tabs)) return null; // the preview is the song's main part
+    const m: ToneSettings = { gain: measured.gain, bass: measured.bass, mid: measured.mid, treble: measured.treble, presence: measured.presence, boost: false };
+    const ks = amp ? matchedAmp(m, amp, []).knobs.filter((k) => !result?.suggested.includes(k.name) && !isOpen(k)) : refKnobs(measured).slice(0, 5);
+    return ks.map((k) => `${k.name} ${valueText(k)}`).join(' · ');
+  });
   const angle = (k: KnobSetting) => -135 + 27 * dialValue(k);
+  const rigName = $derived(rig ? [amp ? amp.model : null, guitar?.short, pedalItems.length ? `${pedalItems.length} ${pedalItems.length === 1 ? 'pedal' : 'pedals'}` : null].filter(Boolean).join(' · ') : '');
 </script>
 
 {#snippet knob(k: KnobSetting, muted = false)}
@@ -51,65 +76,88 @@
 {/snippet}
 
 <div class="oyr">
-  {#if !rig}
-    <p class="small muted">Loading…</p>
-  {:else if !hasRig(rig)}
-    <div class="cta">
-      <div><h3>See this song on your gear</h3><p>Pick your amp, guitar and pedals once. They stay on this device.</p></div>
-      <a class="btn primary" href="/rig">Set up your rig</a>
+  {#if tabs.length > 1}
+    <div class="tabs" role="tablist" aria-label="Song parts">
+      {#each tabs as t (t.part)}
+        <button type="button" role="tab" aria-selected={t.part === part.part} class:on={t.part === part.part} onclick={() => (picked = t.part)}>
+          {t.part}{#if t.start}<small>{t.start}</small>{/if}
+        </button>
+      {/each}
     </div>
-  {:else}
-    <div class="chip-row">
-      <span class="chip">Your rig: <b>{[amp ? amp.model : null, guitar?.short, pedalItems.length ? `${pedalItems.length} ${pedalItems.length === 1 ? 'pedal' : 'pedals'}` : null].filter(Boolean).join(' · ')}</b></span>
-      <a class="change" href="/rig">Change</a>
-    </div>
-    {#if failed}<p class="small muted">Couldn't load your gear. Try again in a minute.</p>{/if}
-    {#if amp && result}
-      <div class="ampcard">
-        <img class="art" src={`/amps/art/${amp.slug}.svg`} alt="" width="320" height="220" />
-        <div class="body">
-          <h3>{amp.brand} {amp.model}{#if result.channel}<span class="ch">{result.channel}</span>{/if}</h3>
-          <ul class="knobs">{#each tone as k (k.name)}{@render knob(k)}{/each}</ul>
-          {#if result.fitHint}<p class="fit">{result.fitHint}</p>{/if}
-          {#if fx.length}
-            <p class="sub">Effects · Suggested</p>
-            <ul class="knobs fx">{#each fx as k (k.name)}{@render knob(k, true)}{/each}</ul>
-          {/if}
-          {#if line}<p class="gl"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4l6 6M17 7l-8 8M9 15c-2-2-6-1-6 2s3 4 5 2 1-3 1-4z"/></svg>{line}</p>{/if}
-        </div>
-      </div>
-    {:else if line}
-      <p class="gl solo">{line}</p>
-    {/if}
-    {#if pedals.length}
-      <div class="pedals">
-        <p class="sub">Suggested pedals · {pedalSummary(pedals)}</p>
-        <div class="pscroll">
-          {#each pedals as p (p.id)}
-            <div class="pedal" class:on={p.isOn}>
-              <p class="pn"><b>{p.name}</b><span>{p.isOn ? 'On' : 'Off'}</span></p>
-              <ul class="knobs small">{#each p.settings as k (k.name)}{@render knob(k, !p.isOn)}{/each}</ul>
-            </div>
-          {/each}
-        </div>
-      </div>
-    {/if}
-    <p class="src">Measured from the recording's preview{match.confidence === 'low' ? ' · mixed parts in the preview' : ''}. <a href="/match">Fine-tune with Match a tone</a></p>
   {/if}
+
+  <div class="ampcard" role={tabs.length > 1 ? 'tabpanel' : undefined}>
+    {#if amp && result}
+      <img class="art" src={`/amps/art/${amp.slug}.svg`} alt="" width="320" height="220" />
+    {/if}
+    <div class="body">
+      <div class="head">
+        <h3>
+          {#if amp && result}{amp.brand} {amp.model}{#if result.channel}<span class="ch">{result.channel}</span>{/if}{:else}ToneHub reference amp{/if}
+        </h3>
+        {#if rig && hasRig(rig)}
+          <span class="yours">Your rig: <b>{rigName}</b> <a href="/rig">Change</a></span>
+        {:else if rig}
+          <a class="yours" href="/rig">Show on your amp</a>
+        {/if}
+      </div>
+      {#if loading}<p class="wait"><span class="hs-dot" aria-hidden="true"></span>Loading your {rig?.amp ? 'amp' : 'gear'}…</p>{/if}
+      {#if failed}<p class="small muted">Couldn't load your gear. Try again in a minute.</p>{/if}
+      <ul class="knobs">{#each tone as k (k.name)}{@render knob(k)}{/each}</ul>
+      {#if result?.fitHint}<p class="fit">{result.fitHint}</p>{/if}
+      {#if fx.length}
+        <p class="sub">Amp effects · Suggested</p>
+        <ul class="knobs fx">{#each fx as k (k.name)}{@render knob(k, true)}{/each}</ul>
+      {/if}
+      {#if line}
+        <p class="kv"><span>Guitar</span><b>{line}</b></p>
+      {:else if pickup}
+        <p class="kv"><span>Pickup</span><b>{pickup}</b></p>
+      {/if}
+      {#if estimated}
+        <p class="kv"><span>Effects</span><b>{effects.length ? effects.join(', ') : 'None, dry'}</b></p>
+      {/if}
+    </div>
+  </div>
+
+  {#if pedals.length}
+    <div class="pedals">
+      <p class="sub">Suggested pedals · {pedalSummary(pedals)}</p>
+      <div class="pscroll">
+        {#each pedals as p (p.id)}
+          <div class="pedal" class:on={p.isOn}>
+            <p class="pn"><b>{p.name}</b><span>{p.isOn ? 'On' : 'Off'}</span></p>
+            <ul class="knobs small">{#each p.settings as k (k.name)}{@render knob(k, !p.isOn)}{/each}</ul>
+          </div>
+        {/each}
+      </div>
+    </div>
+  {/if}
+
+  {#if measuredLine}
+    <p class="measured"><b>Measured from the recording's preview</b>{measuredLine}</p>
+  {/if}
+  <p class="src">
+    {#if estimated}Estimated settings{part.confidence ? ` · ${part.confidence} confidence` : ''}.{:else}Measured from the recording's preview{measured?.confidence === 'low' ? ' · mixed parts in the preview' : ''}.{/if}
+    <a href="/match">Fine-tune with Match a tone</a>
+  </p>
 </div>
 
 <style>
   .oyr { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
-  .cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 20px 22px; border-radius: var(--radius); background: var(--tint); }
-  .cta h3 { margin: 0; font-size: 18px; }
-  .cta p { margin: 4px 0 0; color: var(--text2); }
-  .chip-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .change { font-weight: 700; font-size: 14px; }
+  .tabs { display: flex; gap: 22px; border-bottom: 1px solid var(--divider); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  .tabs button { flex: none; display: inline-flex; align-items: baseline; gap: 6px; padding: 8px 0 10px; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: none; color: var(--muted); font: 800 16px var(--font); cursor: pointer; }
+  .tabs button.on { color: var(--text); border-bottom-color: var(--primary); }
+  .tabs small { font-size: 12px; font-weight: 700; color: var(--muted); }
   .ampcard { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; min-width: 0; padding: 20px; border-radius: var(--radius); border: 1px solid var(--divider); background: var(--surface); box-shadow: var(--shadow); }
-  @media (min-width: 760px) { .ampcard { grid-template-columns: 220px minmax(0, 1fr); align-items: start; } }
+  @media (min-width: 760px) { .ampcard:has(.art) { grid-template-columns: 220px minmax(0, 1fr); align-items: start; } }
   .art { width: 100%; max-width: 260px; height: auto; display: block; }
   .body { min-width: 0; }
-  .body h3 { margin: 0 0 12px; font-size: 19px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 14px; flex-wrap: wrap; margin: 0 0 14px; }
+  .head h3 { margin: 0; font-size: 19px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .yours { font-size: 14px; color: var(--muted); }
+  a.yours, .yours a { font-weight: 700; }
+  .wait { display: flex; align-items: center; gap: 8px; margin: -4px 0 12px; font-size: 13px; color: var(--muted); }
   .ch { font: 700 12px var(--font); text-transform: uppercase; letter-spacing: .05em; padding: 3px 8px; border-radius: 999px; background: var(--surface2); color: var(--muted); }
   .knobs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 12px 8px; }
   .knobs li { display: grid; justify-items: center; gap: 2px; text-align: center; min-width: 0; }
@@ -127,13 +175,16 @@
   .muted .dial { opacity: .55; }
   .fit { margin: 12px 0 0; font-size: 13px; font-weight: 700; color: var(--muted); }
   .sub { margin: 16px 0 10px; font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
-  .gl { display: flex; align-items: center; gap: 8px; margin: 16px 0 0; font-weight: 700; }
-  .gl.solo { margin: 0; }
+  .kv { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 10px; align-items: baseline; margin: 10px 0 0; }
+  .knobs + .kv, .fit + .kv { margin-top: 18px; }
+  .kv span { font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
   .pscroll { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 260px); gap: 10px; overflow-x: auto; overflow-y: hidden; padding-bottom: 6px; scrollbar-width: thin; }
   .pedal { padding: 12px 14px; border-radius: 16px; border: 1px solid var(--divider); background: var(--surface); }
   .pedal.on { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary) inset; }
   .pn { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 10px; }
   .pn span { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; }
   .pedal.on .pn span { color: var(--primary); }
+  .measured { margin: 0; font-size: 14px; display: grid; gap: 2px; }
+  .measured b { font-size: 13px; color: var(--muted); }
   .src { margin: 0; font-size: 13px; color: var(--muted); }
 </style>

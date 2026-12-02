@@ -1,1 +1,6 @@
 .cache/
+# ChatGPT working files (downloads, search logs) stay local; only results and notes are kept in git.
+out/**
+!out/*/
+!out/*/*.jsonl
+!out/*/NOTES.md

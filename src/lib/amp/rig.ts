@@ -12,6 +12,7 @@
  */
 import { DRIVE } from '../practice/pedals.ts';
 import { dialNumber, panelRoles, profileFromTone, roleForPanelKnob, translate, fitHint, type ToneBlock } from './translator.ts';
+import type { SongEffects } from './estimates.ts';
 
 /** KnobSetting: a 0-10 number, a text ("On", "Your call"), or a position on the amp's own dial. */
 export type KnobSetting = { name: string; number?: number; text?: string; dial?: { value: number; text: string } };
@@ -34,8 +35,9 @@ export function hint(k: KnobSetting): string | null {
 export const dialValue = (k: KnobSetting) => k.number ?? k.dial?.value ?? (k.text === 'On' ? 10 : 0);
 export const isOpen = (k: KnobSetting) => k.text === YOUR_CALL;
 
-/** MockToneSettings: ToneHub's 0-10 dials. `boost`: a drive pedal in front as a boost (not measured: false). */
-export interface ToneSettings { gain: number; bass: number; mid: number; treble: number; presence: number; boost: boolean }
+/** MockToneSettings: ToneHub's 0-10 dials. `boost`: a drive pedal in front as a boost (not measured: false).
+ *  `rig`: the song's researched effects (withRig(_:)); null uses the gain rule. */
+export interface ToneSettings { gain: number; bass: number; mid: number; treble: number; presence: number; boost: boolean; rig?: SongEffects | null }
 const num = (name: string, v: number): KnobSetting => ({ name, number: Math.round(Math.min(Math.max(v, 0), 10) * 2) / 2 });
 
 /** MockToneSettings.setting(forAmpKnob:gainIsVolume:): the rule for amps without tone-stack data. */
@@ -61,14 +63,17 @@ export const settingForGuitarKnob = (s: ToneSettings, knob: string): KnobSetting
   knob.toLowerCase().includes('tone') ? { name: knob, number: Math.min(10, Math.round((s.treble + 2.5) * 2) / 2) } : { name: knob, number: 10 };
 
 export interface Guitar { id: string; brand: string; model: string; short: string; type: string; knobs: string[] }
-/** guitarLine(for:) (MOCK in the app): "Strat · Bridge pickup · Tone 8". Null when there is nothing to say. */
-export function guitarLine(s: ToneSettings, g: Guitar): string | null {
+/** guitarLine(for:) (MOCK in the app): "Strat · Bridge pickup · Tone 8". Null when there is nothing to say.
+ *  `pickup`: the part's estimated pickup (lib/amp/estimates.ts), which replaces the gain rule when known. */
+export function guitarLine(s: ToneSettings, g: Guitar, pickup: string | null = null): string | null {
   const parts = [g.short];
   const type = g.type.toLowerCase();
   const onePickup = type.includes('· 1 ');
   const three = type.includes('3 ') || type.includes('hss') || type.includes('hsh');
   if (!onePickup) {
-    if (s.gain >= 6.5) parts.push('Bridge pickup');
+    if (pickup === 'bridge' || pickup === 'neck') parts.push(pickup === 'bridge' ? 'Bridge pickup' : 'Neck pickup');
+    else if (pickup) parts.push(three && pickup !== 'both' ? (pickup === 'middle' ? 'Middle pickup' : pickup === 'bridge+middle' ? 'Bridge and middle' : 'Neck and middle') : three ? 'Middle pickup' : 'Both pickups');
+    else if (s.gain >= 6.5) parts.push('Bridge pickup');
     else if (s.treble <= 5.5 && s.gain < 5) parts.push('Neck pickup');
     else parts.push(three ? 'Middle pickup' : 'Both pickups');
   }
@@ -79,10 +84,15 @@ export function guitarLine(s: ToneSettings, g: Guitar): string | null {
 
 // ---------- effects (ToneAdjustments.swift) ----------
 export interface SuggestedEffects { drive: boolean; driveAsBoost: boolean; compressor: boolean; gate: boolean; delay: boolean; reverb: boolean; mod: boolean; tremolo: boolean; delayLevel: number; reverbLevel: number; modLevel: number }
-/** suggestedEffects without a researched rig: the gain rule. */
+/** suggestedEffects: the researched rig's effects when there is one, else the gain rule. */
 export function suggestedEffects(s: ToneSettings): SuggestedEffects {
-  return { drive: s.boost || s.gain >= 7, driveAsBoost: s.boost && s.gain < 8, compressor: s.gain < 4.5, gate: s.gain >= 8, delay: s.gain >= 6.5, reverb: true,
-    mod: false, tremolo: false, delayLevel: 3, reverbLevel: s.gain >= 7 ? 1.5 : 2.5, modLevel: 3 };
+  const baseReverb = s.gain >= 7 ? 1.5 : 2.5;
+  const rig = s.rig;
+  if (!rig) return { drive: s.boost || s.gain >= 7, driveAsBoost: s.boost && s.gain < 8, compressor: s.gain < 4.5, gate: s.gain >= 8, delay: s.gain >= 6.5, reverb: true,
+    mod: false, tremolo: false, delayLevel: 3, reverbLevel: baseReverb, modLevel: 3 };
+  const step = (base: number, amount: number) => Math.min(Math.max(base + amount, 1), 6);
+  return { drive: rig.drive, driveAsBoost: rig.drive && rig.driveIsBoost && s.gain >= 5, compressor: rig.compressor, gate: s.gain >= 8, delay: rig.delay, reverb: true,
+    mod: rig.mod, tremolo: rig.tremolo, delayLevel: step(3, rig.delayAmount), reverbLevel: rig.reverb ? step(3.5, rig.reverbAmount) : baseReverb, modLevel: step(3, rig.modAmount) };
 }
 export const MODULATION = new Set(['chorus', 'flanger', 'phaser', 'tremolo', 'vibrato', 'modulation', 'rotary', 'uni-vibe']);
 export const TREMOLO = new Set(['tremolo', 'vibrato']);

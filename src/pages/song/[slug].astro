@@ -13,6 +13,10 @@ import { photoOf } from '@/lib/photos';
 import { fretNotes, soloShapes } from '@/lib/theory';
 import OnYourRig from '@/components/rig/OnYourRig.svelte';
 import toneMatches from '@/data/tone-matches.json';
+// shortcut: whole research files in the worker (~300 KB); move to the database when they grow past a few thousand songs.
+import estimates from '@/data/estimates.json';
+import songTunings from '@/data/song-tunings.json';
+import type { PartSettings } from '@/lib/amp/estimates';
 
 const id = (Astro.params.slug ?? '').split('-')[0];
 let song: Awaited<ReturnType<typeof getSong>> = null;
@@ -38,10 +42,16 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
 const solo = bpm?.key ? soloScales(bpm.key) : [];
 const first = bpm?.key ? soloShapes(bpm.key)[0] : null;
 const meta = [song.album, song.year, song.genres[0], mins].filter(Boolean);
-const match = (toneMatches as Record<string, { gain: number; bass: number; mid: number; treble: number; presence: number; confidence?: string; guitar?: boolean }>)[song.id];
+const match = (toneMatches as Record<string, { gain: number; bass: number; mid: number; treble: number; presence: number; cabTone?: number; cabResonance?: number; confidence?: string; guitar?: boolean }>)[song.id];
 const onRig = match?.guitar ? match : null;
+// Amp settings: the estimated parts (Riff / Solo / Clean); a song with only a measured tone shows that as one part.
+const est = (estimates as Record<string, { parts: PartSettings[] }>)[song.id]?.parts ?? null;
+const ampParts: PartSettings[] | null = est ?? (onRig ? [{ part: 'Recording', start: null, confidence: onRig.confidence ?? null, pickup: null, guitar: null, gain: onRig.gain, bass: onRig.bass, mid: onRig.mid,
+  treble: onRig.treble, presence: onRig.presence, cabTone: onRig.cabTone ?? 5, cabResonance: onRig.cabResonance ?? 5, reverb: 0, delay: 0, delayMs: null, chorus: 0, wah: 0 }] : null);
+const tuning = (songTunings as Record<string, { name: string; notes: string | null; url: string; capo: number | null; capoUrl: string | null }>)[song.id] ?? null;
+const flat = (t: string) => t.replace(/\b([A-G])b\b/g, '$1♭');
 const TOC = [
-  ['play', 'Play it'], ...(onRig ? [['rig', 'On your rig']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
+  ['play', 'Play it'], ...(ampParts ? [['rig', 'Amp settings']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
   ...(hasCredits ? [['credits', 'On the recording']] : []), ['tones', 'Tones from players'], ...(more.length ? [['more', 'More songs']] : []),
 ];
 ---
@@ -100,13 +110,17 @@ const TOC = [
           <div class="fact"><dt>Time</dt><dd>{bpm?.beatsPerBar ? `${bpm.beatsPerBar}/4` : '–'}</dd></div>
           <div class="fact"><dt>Length</dt><dd>{mins ?? '–'}</dd></div>
         </dl>
+        {tuning && (
+          <p class="tuning"><span>Tuning</span><b>{flat(tuning.name)}{tuning.name === 'Other' && tuning.notes ? ` (${flat(tuning.notes)})` : ''}{tuning.capo ? ` · Capo ${tuning.capo}` : ''}</b>
+            <a href={tuning.url} rel="noopener nofollow" target="_blank">Source</a>{tuning.capoUrl && tuning.capoUrl !== tuning.url && <a href={tuning.capoUrl} rel="noopener nofollow" target="_blank">Capo source</a>}</p>
+        )}
         {!bpm && <p class="source">No key or tempo listed for this recording yet.</p>}
       </section>
 
-      {onRig && (
+      {ampParts && (
         <section class="block" id="rig">
-          <div class="block-head"><h2>On your rig</h2><span>Measured from the recording's preview</span></div>
-          <OnYourRig client:visible match={onRig} />
+          <div class="block-head"><h2>Amp settings</h2><span>{est ? (est.length > 1 ? 'Per part of the song' : 'For the main part') : 'Measured from the recording’s preview'}</span></div>
+          <OnYourRig client:visible parts={ampParts} estimated={!!est} measured={est ? onRig : null} />
         </section>
       )}
 
@@ -195,3 +209,9 @@ const TOC = [
 </Base>
 
 <script>import '@/lib/sound-buttons';</script>
+<style>
+  .tuning { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin: 16px 0 0; }
+  .tuning span { font-size: 13px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .tuning b { font: 800 17px var(--font-round); }
+  .tuning a { font-size: 13px; color: var(--muted); }
+</style>

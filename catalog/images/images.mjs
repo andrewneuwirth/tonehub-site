@@ -7,6 +7,7 @@
 //                               people and release groups (out/seed.json). The priority slice; ~6 min at 1 req/s.
 //   node images.mjs run         photos + covers for seed, then ../data/out/{artists,credits,release_groups}.tsv (the
 //                               catalog import); waits for those files while the import runs, exits when all are done.
+//   node images.mjs research    photos for the artists in research/verified/photos.jsonl (Commons files picked by hand)
 //   node images.mjs --self-test
 //
 // Resumable: every finished item is in out/*.tsv or out/*.ndjson and is skipped next time; just run `run` again.
@@ -112,6 +113,11 @@ export function signPut({ host, kid, secret }, key, body, type, now = new Date()
 const r2 = gate(+(process.env.UPLOAD_CONCURRENCY ?? 24));
 let bytesUp = 0, puts = 0;
 async function put(key, body, type) {
+  if (!S3) { // 1Password locked: wrangler's own OAuth login, one CLI call per object (slow, for small runs)
+    const f = join(tmpdir(), `r2-${process.pid}-${puts}`); writeFileSync(f, body);
+    execFileSync('npx', ['wrangler', 'r2', 'object', 'put', `${BUCKET}/${key}`, '--file', f, '--content-type', type, '--cache-control', 'public, max-age=31536000, immutable', '--remote'], { cwd: join(HERE, '../..'), stdio: 'ignore' });
+    rmSync(f); bytesUp += body.length; puts++; return;
+  }
   for (let attempt = 0; ; attempt++) {
     const { status, text, ra } = await r2(async () => {
       try {
@@ -216,8 +222,6 @@ async function photos(all) {
   const fileOf = (m) => wd.get(m).file ?? lead.get(m)?.file ?? null;
   const todo = all.filter((m) => !done.has(m));
   log(`photos: ${all.length} people, ${todo.length} to do`);
-  const tmp = join(tmpdir(), 'tonehub-photos'); mkdirSync(tmp, { recursive: true });
-  const skip = (mbid, why) => appendFileSync(join(OUT, 'photo-skips.tsv'), `${mbid}\t${why}\n`);
   let n = 0;
   for (const batch of chunks(todo, 300)) {
     const need = batch.filter((m) => !wd.has(m));
@@ -246,50 +250,76 @@ async function photos(all) {
       appendFileSync(join(OUT, 'enwiki.ndjson'), lines.map((l) => JSON.stringify(l)).join('\n') + '\n');
       for (const l of lines) lead.set(l.mbid, l);
     }
-    const files = [...new Set(batch.map(fileOf).filter((f) => f && !meta.has(f)))];
-    for (const fb of chunks(files, 50)) {
-      const j = await get('https://commons.wikimedia.org/w/api.php?' + new URLSearchParams({
-        action: 'query', format: 'json', formatversion: '2', prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: '960',
-        iiextmetadatafilter: 'Artist|LicenseShortName|LicenseUrl|NonFree', titles: fb.map((f) => 'File:' + f).join('|'),
-      }), { lane: commons });
-      const back = new Map(fb.map((f) => ['File:' + f, f]));
-      for (const x of j?.query?.normalized ?? []) back.set(x.to, back.get(x.from));
-      const lines = (j?.query?.pages ?? []).map((pg) => {
-        const ii = pg.imageinfo?.[0], m = ii?.extmetadata ?? {};
-        return { file: back.get(pg.title) ?? pg.title.replace(/^File:/, ''), ok: !!(ii && freeLicence(m)), missing: !ii,
-          license: (ii && freeLicence(m)) ?? plain(m.LicenseShortName?.value), author: plain(m.Artist?.value),
-          license_url: m.LicenseUrl?.value?.replace(/^http:/, 'https:') || null, page: ii?.descriptionurl?.replace(/^http:/, 'https:') ?? null,
-          thumb: ii?.thumburl ?? ii?.url ?? null, w: ii?.thumbwidth ?? ii?.width, h: ii?.thumbheight ?? ii?.height };
-      });
-      appendFileSync(join(OUT, 'commons.ndjson'), lines.map((l) => JSON.stringify(l)).join('\n') + (lines.length ? '\n' : ''));
-      for (const l of lines) meta.set(l.file, l);
-    }
+    await commonsInfo(batch.map(fileOf), meta);
     await Promise.all(batch.map(async (mbid) => {
-      const w = wd.get(mbid), file = fileOf(mbid), m = file && meta.get(file);
+      const w = wd.get(mbid);
       if (!w.qid) return skip(mbid, 'no wikidata item');
-      if (!file) return skip(mbid, 'no P18 or enwiki lead image');
-      if (!m || m.missing) return skip(mbid, 'commons file missing');
-      if (!m.ok) return skip(mbid, `not free: ${m.license}`);
-      try {
-        const bytes = await get(m.thumb, { as: 'bytes', lane: commons });
-        if (!bytes) return skip(mbid, 'thumb 404');
-        const src = join(tmp, `${mbid}.src`); writeFileSync(src, bytes);
-        // real pixel size of the file (the API's thumb size can be off by one or be the smaller original)
-        const [pw, ph] = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', src], { encoding: 'utf8' }).match(/\d+$/gm).map(Number);
-        const { sx, sy, side } = square(pw, ph);
-        for (const size of [512, 160]) {
-          const dst = join(tmp, `${mbid}-${size}.webp`);
-          execFileSync('cwebp', ['-quiet', '-q', size > 300 ? '80' : '82', '-crop', sx, sy, side, side, '-resize', size, size, src, '-o', dst].map(String));
-          await put(`people/${mbid}-${size}.webp`, readFileSync(dst), 'image/webp'); rmSync(dst);
-        }
-        rmSync(src);
-        appendFileSync(join(OUT, 'photos.tsv'), [mbid, `people/${mbid}-512.webp`, 512, 512, m.license, m.author, m.page, creditText(m.author, m.license), w.qid, file, m.license_url].map(cell).join('\t') + '\n');
-        n++;
-      } catch (e) { skip(mbid, `error: ${e.message.slice(0, 160)}`); }
+      if (await mirror(mbid, w.qid, fileOf(mbid), meta)) n++;
     }));
     writePhotosJson();
     log(`  photos: ${n} uploaded this run; ${puts} puts, ${(bytesUp / 1e6).toFixed(1)} MB up, ${(puts / ((Date.now() - T0) / 1000)).toFixed(1)} puts/s`);
   }
+}
+
+/** Commons file info (licence, author, thumb) for files not yet in `meta`; cached in out/commons.ndjson. */
+async function commonsInfo(names, meta) {
+  const files = [...new Set(names.filter((f) => f && !meta.has(f)))];
+  for (const fb of chunks(files, 50)) {
+    const j = await get('https://commons.wikimedia.org/w/api.php?' + new URLSearchParams({
+      action: 'query', format: 'json', formatversion: '2', prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: '960',
+      iiextmetadatafilter: 'Artist|LicenseShortName|LicenseUrl|NonFree', titles: fb.map((f) => 'File:' + f).join('|'),
+    }), { lane: commons });
+    const back = new Map(fb.map((f) => ['File:' + f, f]));
+    for (const x of j?.query?.normalized ?? []) back.set(x.to, back.get(x.from));
+    const lines = (j?.query?.pages ?? []).map((pg) => {
+      const ii = pg.imageinfo?.[0], m = ii?.extmetadata ?? {};
+      return { file: back.get(pg.title) ?? pg.title.replace(/^File:/, ''), ok: !!(ii && freeLicence(m)), missing: !ii,
+        license: (ii && freeLicence(m)) ?? plain(m.LicenseShortName?.value), author: plain(m.Artist?.value),
+        license_url: m.LicenseUrl?.value?.replace(/^http:/, 'https:') || null, page: ii?.descriptionurl?.replace(/^http:/, 'https:') ?? null,
+        thumb: ii?.thumburl ?? ii?.url ?? null, w: ii?.thumbwidth ?? ii?.width, h: ii?.thumbheight ?? ii?.height };
+    });
+    appendFileSync(join(OUT, 'commons.ndjson'), lines.map((l) => JSON.stringify(l)).join('\n') + (lines.length ? '\n' : ''));
+    for (const l of lines) meta.set(l.file, l);
+  }
+}
+const skip = (mbid, why) => appendFileSync(join(OUT, 'photo-skips.tsv'), `${mbid}\t${why}\n`);
+/** One person's photo: square crops at 512 and 160 to R2, a row in out/photos.tsv. True when uploaded. */
+async function mirror(mbid, qid, file, meta) {
+  const m = file && meta.get(file);
+  if (!file) return skip(mbid, 'no P18 or enwiki lead image'), false;
+  if (!m || m.missing) return skip(mbid, 'commons file missing'), false;
+  if (!m.ok) return skip(mbid, `not free: ${m.license}`), false;
+  const tmp = join(tmpdir(), 'tonehub-photos'); mkdirSync(tmp, { recursive: true });
+  try {
+    const bytes = await get(m.thumb, { as: 'bytes', lane: commons });
+    if (!bytes) return skip(mbid, 'thumb 404'), false;
+    const src = join(tmp, `${mbid}.src`); writeFileSync(src, bytes);
+    // real pixel size of the file (the API's thumb size can be off by one or be the smaller original)
+    const [pw, ph] = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', src], { encoding: 'utf8' }).match(/\d+$/gm).map(Number);
+    const { sx, sy, side } = square(pw, ph);
+    for (const size of [512, 160]) {
+      const dst = join(tmp, `${mbid}-${size}.webp`);
+      execFileSync('cwebp', ['-quiet', '-q', size > 300 ? '80' : '82', '-crop', sx, sy, side, side, '-resize', size, size, src, '-o', dst].map(String));
+      await put(`people/${mbid}-${size}.webp`, readFileSync(dst), 'image/webp'); rmSync(dst);
+    }
+    rmSync(src);
+    appendFileSync(join(OUT, 'photos.tsv'), [mbid, `people/${mbid}-512.webp`, 512, 512, m.license, m.author, m.page, creditText(m.author, m.license), qid, file, m.license_url].map(cell).join('\t') + '\n');
+    return true;
+  } catch (e) { skip(mbid, `error: ${e.message.slice(0, 160)}`); return false; }
+}
+
+/** research/verified/photos.jsonl: Commons files the research agent picked per artist mbid (checked: exists, free
+ *  licence). Same mirroring and credit as the Wikidata photos; licence and author are re-read from Commons here. */
+async function researchPhotos() {
+  const rows = readFileSync(join(HERE, '../../research/verified/photos.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)).filter((r) => r.found && r.commons_file);
+  const done = new Set(readTsv(join(OUT, 'photos.tsv')).map((r) => r[0]));
+  const todo = [...new Map(rows.filter((r) => !done.has(r.mbid)).map((r) => [r.mbid, r])).values()];
+  const meta = new Map(readNd('commons.ndjson').map((x) => [x.file, x]));
+  log(`research photos: ${rows.length} rows, ${todo.length} to do`);
+  await commonsInfo(todo.map((r) => r.commons_file), meta);
+  let n = 0;
+  for (const batch of chunks(todo, 25)) { n += (await Promise.all(batch.map((r) => mirror(r.mbid, null, r.commons_file, meta)))).filter(Boolean).length; writePhotosJson(); }
+  log(`research photos: ${n} uploaded, ${todo.length - n} skipped (out/photo-skips.tsv)`);
 }
 
 /** src/data/photos.json, which the site reads until the database is loaded. */
@@ -368,6 +398,10 @@ const cmd = process.argv[2];
 mkdirSync(OUT, { recursive: true });
 if (cmd === '--self-test') selfTest();
 else if (cmd === 'seed') await seed();
+else if (cmd === 'research') { // small run: falls back to wrangler uploads when 1Password can't be unlocked
+  try { await s3Creds(); } catch { log('1Password locked: uploading through wrangler instead'); }
+  await researchPhotos();
+}
 else if (cmd === 'probe') { // re-puts one existing object through the S3 API, to check the credentials and signer
   // and times re-putting every mirrored cover (same bytes, so harmless) to measure throughput
   await s3Creds();
