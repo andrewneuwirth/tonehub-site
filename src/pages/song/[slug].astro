@@ -60,7 +60,7 @@ const firstRelease = credits?.firstRelease && (!song.year || credits.firstReleas
 const rig = rigFor(song)?.parts ?? null;
 const RIG_ROWS = [['player', 'Player'], ['guitar', 'Guitar'], ['pickup', 'Pickup'], ['amp', 'Amp'], ['cab', 'Cab'], ['studio', 'Studio']] as const;
 const TOC = [
-  ['play', 'Play it'], ...(ampParts ? [['rig', 'Amp settings']] : []), ...(rig ? [['original-rig', 'Original rig']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
+  ['play', 'Play it'], ['rig', 'Amp settings'], ...(rig ? [['original-rig', 'Original rig']] : []), ['tabs', 'Tabs'], ...(bpm?.key ? [['solo', 'What to solo with']] : []),
   ...(hasCredits ? [['credits', 'On the recording']] : []), ['tones', 'Tones from players'], ...(more.length ? [['more', 'More songs']] : []),
 ];
 ---
@@ -122,6 +122,12 @@ const TOC = [
         <section class="block" id="rig">
           <div class="block-head"><h2>Amp settings</h2><span>{est ? (est.length > 1 ? 'Per part of the song' : 'For the main part') : 'Measured from the recording’s preview'}</span></div>
           <OnYourRig client:visible parts={ampParts} estimated={!!est} measured={est ? onRig : null} />
+        </section>
+      )}
+      {!ampParts && (
+        <section class="block" id="rig">
+          <div class="block-head"><h2>Amp settings</h2></div>
+          <p class="source">We haven't worked out the settings for this song yet. <a href="/match">Match from a clip</a> to get them now.</p>
         </section>
       )}
 

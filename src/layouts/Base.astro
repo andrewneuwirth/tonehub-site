@@ -200,7 +200,11 @@ const links = [
       let cat: Group[] | null | undefined, apple: Group[] | null | undefined;
       const draw = () => {
         if (mine !== seq) return;
-        const groups = [...(cat ?? []).filter((g) => g.label !== 'Lists'), ...(apple ?? []), ...(cat ?? []).filter((g) => g.label === 'Lists')];
+        // Songs first, then albums; artists lead only when the query is an artist's name ("metallica").
+        const all0 = [...(cat ?? []), ...(apple ?? [])];
+        const isArtist = all0.some((g) => g.label === 'Artists' && g.items[0]?.title.toLowerCase() === v.toLowerCase());
+        const rank = (g: Group) => ({ Artists: isArtist ? 0 : 3, Songs: 1, 'More songs': 1, Albums: 2, Lists: 4 } as Record<string, number>)[g.label] ?? 5;
+        const groups = all0.map((g, i) => [g, i] as const).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([g]) => g);
         const pending = apple === undefined || cat === undefined;
         if (!groups.length && pending) {
           // Our catalog found nothing: say Apple is still being searched instead of showing a blank box.

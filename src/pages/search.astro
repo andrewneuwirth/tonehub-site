@@ -36,10 +36,10 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
   <div class="wrap">
     <header class="page-head">
       <h1>{q ? `“${q}”` : 'Search'}</h1>
-      <p>{failed ? "Search isn't working right now. Try again in a minute." : none ? 'Nothing found. Try the artist’s name too.' : q ? [artists.length && plural(artists.length, 'artist', CAP), albums.length && plural(albums.length, 'album', CAP), (ours.length + (songs?.length ?? 0)) > 0 && plural(ours.length + (songs?.length ?? 0), 'song', ours.length >= CAP || (appleAll?.length ?? 0) >= APPLE_CAP ? 0 : Infinity)].filter(Boolean).join(' · ') : 'Every guitar artist and album, and every song on Apple Music.'}</p>
+      <p>{failed ? "Search isn't working right now. Try again in a minute." : none ? 'Nothing found. Try the artist’s name too.' : q ? [(ours.length + (songs?.length ?? 0)) > 0 && plural(ours.length + (songs?.length ?? 0), 'song', ours.length >= CAP || (appleAll?.length ?? 0) >= APPLE_CAP ? 0 : Infinity), albums.length && plural(albums.length, 'album', CAP), artists.length && plural(artists.length, 'artist', CAP)].filter(Boolean).join(' · ') : 'Every guitar artist and album, and every song on Apple Music.'}</p>
     </header>
 
-    {artists.length > 0 && (
+    {exact && artists.length > 0 && (
       <section class="section" style="margin-top:36px">
         <div class="section-head"><h2>Artists</h2></div>
         <ul class="artist-grid">
@@ -52,20 +52,6 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
               </a></li>
             );
           })}
-        </ul>
-      </section>
-    )}
-
-    {albums.length > 0 && (
-      <section class="section">
-        <div class="section-head"><h2>Albums</h2></div>
-        <ul class="release-grid">
-          {albums.map((r) => (
-            <li><a href={releasePath(r)}>
-              <Art rg={r.mbid} alt="" label={r.title} px={200} />
-              <b>{r.title}</b><span>{r.artist}{r.year ? ` · ${r.year}` : ''}{r.type !== 'Album' ? ` · ${r.type}` : ''}</span>
-            </a></li>
-          ))}
         </ul>
       </section>
     )}
@@ -101,5 +87,38 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
         </ul>
       </section>
     ))}
+
+    {albums.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Albums</h2></div>
+        <ul class="release-grid">
+          {albums.map((r) => (
+            <li><a href={releasePath(r)}>
+              <Art rg={r.mbid} alt="" label={r.title} px={200} />
+              <b>{r.title}</b><span>{r.artist}{r.year ? ` · ${r.year}` : ''}{r.type !== 'Album' ? ` · ${r.type}` : ''}</span>
+            </a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {!exact && artists.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Artists</h2></div>
+        <ul class="artist-grid">
+          {artists.map((a) => {
+            const ph = photoOf(a.mbid);
+            return (
+              <li><a href={artistPath(a)}>
+                {ph ? <Art src={photoUrl(a.mbid, 512)} alt="" label={initials(a.name)} px={160} round /> : <span class="cover-ph round">{initials(a.name)}</span>}
+                <b>{a.name}</b><span>{a.album_count} releases</span>
+              </a></li>
+            );
+          })}
+        </ul>
+      </section>
+    )}
+
+
   </div>
 </Base>
