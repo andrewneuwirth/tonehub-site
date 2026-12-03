@@ -183,7 +183,7 @@ export function pedalSummary(pedals: MatchedPedal[]): string {
 // ---------- the amp card ----------
 export interface AmpIn { slug: string; panel: string[]; tone: ToneBlock | null }
 export interface MatchedAmp { knobs: KnobSetting[]; fitHint: string | null; channel: string | null; suggested: string[] }
-const isGainKnob = (k: string) => { const l = k.toLowerCase(); return !l.startsWith('post') && (l.includes('gain') || l.includes('drive') || l === 'pre' || l.includes('pre-amp')); };
+export const isGainKnob = (k: string) => { const l = k.toLowerCase(); return !l.startsWith('post') && (l.includes('gain') || l.includes('drive') || l === 'pre' || l.includes('pre-amp')); };
 
 /** matchedAmp(_:guitar:pedals:): the visitor's amp's own knobs at these settings. */
 export function matchedAmp(s: ToneSettings, amp: AmpIn, pedals: PedalIn[]): MatchedAmp {

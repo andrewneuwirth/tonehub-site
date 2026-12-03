@@ -4,7 +4,7 @@
   // ToneMatchModel / ToneAdjustments / ResultExtras). Parts come from the estimates (lib/amp/estimates.ts); a song with
   // only a measured tone gets one "Recording" part. Runs in the browser from the saved rig.
   import { onDestroy, onMount } from 'svelte';
-  import { dialValue, guitarLine, hint, isOpen, matchedAmp, matchedPedals, pedalSummary, valueText, type KnobSetting, type ToneSettings } from '@/lib/amp/rig';
+  import { coverage, dialValue, guitarLine, hint, isGainKnob, isOpen, matchedAmp, matchedPedals, pedalSummary, valueText, type KnobSetting, type ToneSettings } from '@/lib/amp/rig';
   import { hasRig, loadRig, saveRig, type Rig } from '@/lib/amp/rigstore';
   import Select from '@/components/ui/Select.svelte';
   import { effectsList, mainPart, partTabs, pickupText, songEffects, type PartSettings } from '@/lib/amp/estimates';
@@ -73,6 +73,12 @@
     const m: ToneSettings = { gain: measured.gain, bass: measured.bass, mid: measured.mid, treble: measured.treble, presence: measured.presence, boost: false };
     const ks = amp ? matchedAmp(m, amp, []).knobs.filter((k) => !result?.suggested.includes(k.name) && !isOpen(k)) : refKnobs(measured).slice(0, 5);
     return ks.map((k) => `${k.name} ${valueText(k)}`).join(' · ');
+  });
+  // An amp with no gain knob (a '65 Deluxe) can't get a driven part's gain by itself: say which pedal gives it, unless
+  // the saved rig already has a drive pedal (then it shows under Suggested pedals).
+  const gainPedal = $derived.by(() => {
+    if (!amp || amp.panel.some(isGainKnob) || part.gain < 6 || coverage(pedalItems.map((p) => p.category)).drive) return null;
+    return { name: part.gain >= 8 ? 'Distortion or fuzz' : 'Overdrive', knobs: [n('Drive', part.gain - 2), n('Tone', part.treble), n('Level', 6)] };
   });
   const angle = (k: KnobSetting) => -135 + 27 * dialValue(k);
   const rigName = $derived(rig ? [amp ? amp.model : null, guitar?.short, pedalItems.length ? `${pedalItems.length} ${pedalItems.length === 1 ? 'pedal' : 'pedals'}` : null].filter(Boolean).join(' · ') : '');
@@ -154,6 +160,22 @@
         {/each}
       </div>
     </div>
+  {/if}
+
+  {#if gainPedal}
+    <div class="pedals">
+      <p class="sub">This amp has no gain knob · add a pedal for the drive</p>
+      <div class="pscroll">
+        <div class="pedal on">
+          <p class="pn"><b>{gainPedal.name}</b><span>On</span></p>
+          <ul class="knobs small">{#each gainPedal.knobs as k (k.name)}{@render knob(k)}{/each}</ul>
+        </div>
+      </div>
+    </div>
+  {/if}
+
+  {#if amp && result}
+    <p class="measured"><b>On ToneHub's reference amp</b>{refKnobs(part).map((k) => `${k.name} ${valueText(k)}`).join(' · ')}</p>
   {/if}
 
   {#if measuredLine}
