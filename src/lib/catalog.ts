@@ -25,7 +25,7 @@ async function call(fn: string, args: Record<string, unknown>): Promise<unknown>
 
 /** A catalog function's answer, edge-cached: fresh for ttl seconds, then refreshed on the next request (stale on error). */
 /** Bump when a catalog function's results change shape or order (migration), so cached answers are not reused. */
-const RPC_V = 4;
+const RPC_V = 5;
 async function rpc<T>(fn: string, args: Record<string, unknown>, ttl = 3600): Promise<T> {
   const cache = edge();
   const key = `https://catalog.internal/v${RPC_V}/${fn}?${new URLSearchParams(Object.entries(args).filter(([, v]) => v != null).map(([k, v]) => [k, typeof v === 'object' ? JSON.stringify(v) : String(v)]))}`;

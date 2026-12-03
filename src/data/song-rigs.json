@@ -83,7 +83,7 @@
      "url": "https://www.guitarplayer.com/players/nancy-wilson-on-hearts-barracuda"
     },
     "guitar": {
-     "name": "Guild acoustic (model unspecified)",
+     "name": "Guild acoustic",
      "url": "https://www.guitarplayer.com/players/nancy-wilson-on-hearts-barracuda"
     },
     "pickup": null,
@@ -440,7 +440,7 @@
     },
     "pickup": null,
     "amp": {
-     "name": "Solid-state Randall (model unspecified)",
+     "name": "Solid-state Randall",
      "url": "https://www.premierguitar.com/artists/secrets-of-the-masters-walk-by-pantera"
     },
     "cab": null,
@@ -494,7 +494,7 @@
     },
     "pickup": null,
     "amp": {
-     "name": "Marshall (model unspecified)",
+     "name": "Marshall",
      "url": "https://www.guitarplayer.com/music/rudolf-schenker-on-scorpions-rock-you-like-a-hurricane"
     },
     "cab": null,
@@ -511,7 +511,7 @@
     "part": "James and Kirk recorded guitars",
     "player": null,
     "guitar": {
-     "name": "ESP guitars (models unspecified)",
+     "name": "ESP guitars",
      "url": "https://www.soundonsound.com/techniques/classic-tracks-metallica-one"
     },
     "pickup": null,
@@ -533,7 +533,7 @@
      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
     },
     "guitar": {
-     "name": "Six-string acoustic (model unspecified)",
+     "name": "Six-string acoustic",
      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
     },
     "pickup": null,
@@ -549,7 +549,7 @@
      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
     },
     "guitar": {
-     "name": "Twelve-string guitar (model unspecified)",
+     "name": "Twelve-string guitar",
      "url": "https://www.soundonsound.com/techniques/classic-tracks-jimi-hendrix-experience-all-along-watchtower"
     },
     "pickup": null,
@@ -681,7 +681,7 @@
   ]
  },
  "1489665757": {
-  "name": "Sunshine of Your Love (Mono version)",
+  "name": "Sunshine of Your Love",
   "artist": "Cream",
   "parts": [
    {
@@ -703,14 +703,14 @@
   ]
  },
  "1500642840": {
-  "name": "Gimme Shelter (Remastered 2019)",
+  "name": "Gimme Shelter",
   "artist": "The Rolling Stones",
   "parts": [
    {
     "part": "Guitar",
     "player": null,
     "guitar": {
-     "name": "Maton (model unspecified)",
+     "name": "Maton",
      "url": "https://www.guitarworld.com/features/keith-richards-10-riffs"
     },
     "pickup": null,
@@ -734,7 +734,7 @@
     },
     "pickup": null,
     "amp": {
-     "name": "Laney amp (model unspecified)",
+     "name": "Laney amp",
      "url": "https://www.soundonsound.com/techniques/classic-tracks-dire-straits-money-nothing"
     },
     "cab": null,
@@ -797,7 +797,7 @@
     "part": "Solo",
     "player": null,
     "guitar": {
-     "name": "ESP electric guitar (model unspecified)",
+     "name": "ESP electric guitar",
      "url": "https://www.guitarworld.com/magazine/prime-cuts-metallicas-james-hetfield-and-kirk-hammett-critique-key-songs-band-s-harsh-noble-history"
     },
     "pickup": null,
@@ -808,7 +808,7 @@
     "cab": null,
     "effects": [
      {
-      "name": "Wah pedal (model unspecified)",
+      "name": "Wah pedal",
       "url": "https://www.guitarworld.com/magazine/prime-cuts-metallicas-james-hetfield-and-kirk-hammett-critique-key-songs-band-s-harsh-noble-history"
      }
     ],
@@ -817,7 +817,7 @@
   ]
  },
  "1595172446": {
-  "name": "Born To Be Wild (Single Version)",
+  "name": "Born To Be Wild",
   "artist": "Steppenwolf",
   "parts": [
    {
@@ -839,7 +839,7 @@
   ]
  },
  "1713861908": {
-  "name": "The Trooper (2015 Remaster)",
+  "name": "The Trooper",
   "artist": "Iron Maiden",
   "parts": [
    {
