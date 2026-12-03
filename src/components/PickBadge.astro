@@ -1,0 +1,16 @@
+---
+// "ToneHub pick": the mark on hand-picked lists (Leitwave's PickBadge, in ToneHub's colours). Always a dark tag with
+// the ToneHub icon, in light and dark mode. size sm on cards, md beside a list title.
+interface Props { size?: 'sm' | 'md'; label?: string }
+const { size = 'sm', label = 'ToneHub pick' } = Astro.props;
+const px = size === 'md' ? 16 : 13;
+---
+<span class:list={['thp', size]}><img src="/assets/brand/favicon-32.png" alt="" width={px} height={px} />{label}</span>
+
+<style>
+  .thp { display: inline-flex; align-items: center; gap: 6px; width: fit-content; background: #0E1A19; color: #F4F4F5;
+    border: 1px solid color-mix(in srgb, #2DD4BF 45%, transparent); font-weight: 650; white-space: nowrap; line-height: 1.2; }
+  .thp img { display: block; border-radius: 3px; flex: none; }
+  .sm { font-size: 12px; border-radius: 6px; padding: 3px 9px 3px 6px; }
+  .md { font-size: 13px; border-radius: 8px; padding: 5px 11px 5px 8px; gap: 7px; }
+</style>

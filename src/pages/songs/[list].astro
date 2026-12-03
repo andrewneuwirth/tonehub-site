@@ -2,6 +2,7 @@
 import Base from '@/layouts/Base.astro';
 import BackLink from '@/components/BackLink.astro';
 import Cover from '@/components/Cover.astro';
+import PickBadge from '@/components/PickBadge.astro';
 import { listBySlug } from '@/lib/lists';
 import { songPath } from '@/lib/apple';
 
@@ -14,8 +15,9 @@ if (!list) return Astro.rewrite('/404');
       <div class="stack" style="width:200px;margin:0">{list.songs.filter((s) => s.cover).slice(0, 3).map((s) => <Cover src={s.cover} eager />)}</div>
       <div>
         <p class="crumbs" style="margin:0 0 8px"><BackLink href="/songs" label="Songs" /></p>
+        {list.kind === 'pick' && <PickBadge size="md" />}
         <h1>{list.title}</h1>
-        <p>{list.songs.length} songs</p>
+        <p>{list.songs.length} songs{list.kind === 'tone' && list.blurb ? `. ${list.blurb} From our researched settings; open a song for its sources.` : ''}</p>
       </div>
     </header>
     <ol class="rows" style="margin-top:32px">
@@ -25,9 +27,14 @@ if (!list) return Astro.rewrite('/404');
             <span class="rank">{i + 1}</span>
             <Cover src={s.cover} label={s.album} px={64} />
             <span style="min-width:0"><span class="t">{s.name}</span><span class="s">{s.artist} · {s.album}{s.year ? ` · ${s.year}` : ''}</span></span>
+            {s.note && <span class="end note">{s.note}</span>}
           </a>
         </li>
       ))}
     </ol>
   </div>
 </Base>
+
+<style>
+  .note { font-weight: 650; color: var(--text2); background: var(--surface2); padding: 3px 8px; border-radius: 6px; font-size: 12px; }
+</style>

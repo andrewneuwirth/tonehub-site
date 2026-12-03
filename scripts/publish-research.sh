@@ -10,6 +10,7 @@ log "check research results"
 (cd research && for j in estimates photos tunings; do node verify.mjs "$j" | tail -1; done)
 log "rebuild site data"
 node scripts/build-research.mjs | tail -3
+node scripts/build-tone-lists.mjs | tail -10
 log "upload new artist photos"
 node catalog/images/images.mjs research 2>&1 | grep -viE "token|secret|key" | tail -2
 log "typecheck and tests"

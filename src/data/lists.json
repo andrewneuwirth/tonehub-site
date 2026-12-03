@@ -11,7 +11,7 @@
     "album": "Machine Head",
     "year": 1972,
     "isrc": "USRH11602140",
-    "cover": null,
+    "cover": "https://coverartarchive.org/release-group/d00243c5-adcf-3018-9aa7-1957d7a5a774/front",
     "orig": true
    },
    {
@@ -774,10 +774,10 @@
     "id": "1434902377",
     "name": "Statesboro Blues",
     "artist": "The Allman Brothers Band",
-    "album": "Dreams",
-    "year": 1989,
+    "album": "At Fillmore East",
+    "year": 1971,
     "isrc": "USUR10300511",
-    "cover": null,
+    "cover": "https://coverartarchive.org/release-group/d757b87e-4a3b-38ec-9246-548baeff5ceb/front",
     "orig": true
    },
    {
@@ -818,10 +818,10 @@
     "id": "1444532837",
     "name": "Mannish Boy",
     "artist": "Muddy Waters",
-    "album": "Hoochie Coochie Man: The Complete Chess Masters, Vol. 2 (1952-1958)",
-    "year": 1955,
+    "album": "Hard Again",
+    "year": 1977,
     "isrc": "USMC15546488",
-    "cover": null,
+    "cover": "https://coverartarchive.org/release-group/a77c72ce-c6d9-3ebd-a4c1-ced5d4ec0b4b/front",
     "orig": true
    },
    {
@@ -851,10 +851,10 @@
     "id": "1442939684",
     "name": "Further On Up the Road (Live)",
     "artist": "Eric Clapton",
-    "album": "E.C. Was Here (Live)",
+    "album": "E.C. Was Here",
     "year": 1975,
     "isrc": "NLF057590048",
-    "cover": null,
+    "cover": "https://coverartarchive.org/release-group/0efc3c69-e0b7-30e0-ba9d-fdcea7362d48/front",
     "orig": true
    },
    {
@@ -895,10 +895,10 @@
     "id": "1415195538",
     "name": "Jessica",
     "artist": "The Allman Brothers Band",
-    "album": "A Decade of Hits 1969-1979",
+    "album": "Brothers and Sisters",
     "year": 1973,
     "isrc": "USA027625120",
-    "cover": null,
+    "cover": "https://coverartarchive.org/release-group/e939fa86-d7bc-38a7-b6f9-d12fc3f9f22e/front",
     "orig": true
    }
   ]
@@ -1347,10 +1347,10 @@
     "id": "551039992",
     "name": "The Sound of Silence",
     "artist": "Simon & Garfunkel",
-    "album": "The Singer",
-    "year": 1920,
+    "album": "Wednesday Morning, 3 A.M.",
+    "year": 1964,
     "isrc": "USSM16401137",
-    "cover": null,
+    "cover": "https://coverartarchive.org/release-group/6c21abaf-2962-3037-836f-842431587949/front",
     "orig": true
    }
   ]

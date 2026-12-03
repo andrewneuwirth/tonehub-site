@@ -1,0 +1,2072 @@
+[
+ {
+  "slug": "high-gain-riffs",
+  "title": "High-gain riffs",
+  "blurb": "Riffs with the gain at 8 or more on ToneHub’s reference amp.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1441133279",
+    "name": "Revolution",
+    "artist": "The Beatles",
+    "album": "Hey Jude / Revolution",
+    "year": 1968,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4d507176-894b-34eb-b3c5-1079550831fc/front",
+    "note": "Gain 8.5"
+   },
+   {
+    "id": "1572051818",
+    "name": "Enter Sandman",
+    "artist": "Metallica",
+    "album": "Metallica",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "1440783638",
+    "name": "Breed",
+    "artist": "Nirvana",
+    "album": "Nevermind",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "190661138",
+    "name": "Miracle Man",
+    "artist": "Ozzy Osbourne",
+    "album": "No Rest for the Wicked",
+    "year": 1988,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/8ef86240-a23a-38b2-80b8-c72914a9613c/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "298099658",
+    "name": "Neon Knights",
+    "artist": "Black Sabbath",
+    "album": "Heaven and Hell",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/43ac82b5-eceb-3909-a153-3c00ea9c7b9a/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "1097863038",
+    "name": "My Iron Lung",
+    "artist": "Radiohead",
+    "album": "The Bends",
+    "year": 1994,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/b8048f24-c026-3398-b23a-b5e50716cbc7/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "207178166",
+    "name": "Painkiller",
+    "artist": "Judas Priest",
+    "album": "Painkiller",
+    "year": 1990,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/384f9bb3-6437-386f-8f1e-ff7c1b772455/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "317961372",
+    "name": "Hysteria",
+    "artist": "Muse",
+    "album": "Absolution",
+    "year": 2003,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/6f151223-f3a3-3e57-810f-598f7897006c/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "724243592",
+    "name": "In My Darkest Hour",
+    "artist": "Megadeth",
+    "album": "So Far, So Good… So What!",
+    "year": 1988,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/0e4f3e50-73c5-3a57-871a-5264bc210989/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "1733769810",
+    "name": "Raining Blood",
+    "artist": "Slayer",
+    "album": "Reign in Blood",
+    "year": 1986,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24/front",
+    "note": "Gain 8.5"
+   },
+   {
+    "id": "1163813971",
+    "name": "Cowboys from Hell",
+    "artist": "Pantera",
+    "album": "Cowboys From Hell",
+    "year": 1990,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/a0398241-a842-3593-83b4-a1aa1df23328/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "1533513365",
+    "name": "Fell In Love With a Girl",
+    "artist": "The White Stripes",
+    "album": "White Blood Cells",
+    "year": 2001,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/c5a0411f-374e-360d-9364-3ddec3007162/front",
+    "note": "Gain 8.5"
+   },
+   {
+    "id": "528437411",
+    "name": "One Step Closer",
+    "artist": "LINKIN PARK",
+    "album": "Hybrid Theory",
+    "year": 2000,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/b5b4bb4b-8ba5-3acf-88cb-4cae2699d8da/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "1460471373",
+    "name": "Wish I Had an Angel",
+    "artist": "Nightwish",
+    "album": "Once",
+    "year": 2004,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/84d8f181-8307-360f-bd50-8b6ce1309751/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "1440771250",
+    "name": "Sonne",
+    "artist": "Rammstein",
+    "album": "Mutter",
+    "year": 2001,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/833a9e1a-62c0-32f6-ab47-7797c4d83b07/front",
+    "note": "Gain 8.5"
+   },
+   {
+    "id": "1149642246",
+    "name": "Why",
+    "artist": "Yoko Ono",
+    "album": "Yoko Ono/Plastic Ono Band",
+    "year": 1970,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/39fecfe6-ad51-3fad-bd61-2b11e8e1f954/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "273714713",
+    "name": "Toxicity",
+    "artist": "System Of A Down",
+    "album": "Toxicity",
+    "year": 2001,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f50fbcb4-bfcd-3784-b4c9-44f4793e66b2/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "1440666111",
+    "name": "Bring Me to Life",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "year": 2003,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2187d248-1a3b-35d0-a4ec-bead586ff547/front",
+    "note": "Gain 8.5"
+   },
+   {
+    "id": "1831584743",
+    "name": "Freak On a Leash",
+    "artist": "Korn",
+    "album": "Follow the Leader",
+    "year": 1998,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e47ad139-89f6-39e8-aa84-fe84c45aeb7d/front",
+    "note": "Gain 8"
+   },
+   {
+    "id": "926187884",
+    "name": "Duality",
+    "artist": "Slipknot",
+    "album": "Vol. 3: (The Subliminal Verses)",
+    "year": 2004,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/aa38e6f0-e748-35c8-a8d4-04ff660e9354/front",
+    "note": "Gain 8.5"
+   }
+  ]
+ },
+ {
+  "slug": "crunch-rhythm",
+  "title": "Crunch rhythm",
+  "blurb": "Classic crunch: riffs with the gain between 4 and 6.5.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1440833899",
+    "name": "Paperback Writer",
+    "artist": "The Beatles",
+    "album": "Paperback Writer / Rain",
+    "year": 1966,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/941b35ab-313c-361d-90db-128eb13bd831/front",
+    "note": "Gain 5"
+   },
+   {
+    "id": "1527495026",
+    "name": "Roadhouse Blues",
+    "artist": "The Doors",
+    "album": "Morrison Hotel",
+    "year": 1970,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/deee6f92-2662-3095-8aea-6892b10b8265/front",
+    "note": "Gain 4"
+   },
+   {
+    "id": "6781024437",
+    "name": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night at the Opera",
+    "year": 1975,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd/front",
+    "note": "Gain 6"
+   },
+   {
+    "id": "1440812665",
+    "name": "Brown Sugar",
+    "artist": "The Rolling Stones",
+    "album": "Sticky Fingers",
+    "year": 1971,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4a4213d0-f224-3d51-bcca-476f61162681/front",
+    "note": "Gain 4.5"
+   },
+   {
+    "id": "1572046444",
+    "name": "Nothing Else Matters",
+    "artist": "Metallica",
+    "album": "Metallica",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front",
+    "note": "Gain 6.5"
+   },
+   {
+    "id": "344803225",
+    "name": "Izabella",
+    "artist": "Jimi Hendrix",
+    "album": "War Heroes",
+    "year": 1972,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2c987541-2e0b-355c-ab2e-a2420d9bf46b/front",
+    "note": "Gain 6"
+   },
+   {
+    "id": "1065973706",
+    "name": "Time",
+    "artist": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "year": 1973,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a/front",
+    "note": "Gain 4"
+   },
+   {
+    "id": "580708471",
+    "name": "Whole Lotta Love",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin II",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/33b4653d-006e-3cc1-8afb-386b15a6cd6e/front",
+    "note": "Gain 5.5"
+   },
+   {
+    "id": "669728225",
+    "name": "About a Girl",
+    "artist": "Nirvana",
+    "album": "Bleach",
+    "year": 1989,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f1afec0b-26dd-3db5-9aa1-c91229a74a24/front",
+    "note": "Gain 4"
+   },
+   {
+    "id": "1713861908",
+    "name": "The Trooper",
+    "artist": "Iron Maiden",
+    "album": "Piece of Mind",
+    "year": 1983,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/169361b5-af6f-34ca-b8f2-13605a7f9691/front",
+    "note": "Gain 6.5"
+   },
+   {
+    "id": "208036515",
+    "name": "Dani California",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Stadium Arcadium",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/19181d75-deda-366e-ace5-622293be9ef0/front",
+    "note": "Gain 5.5"
+   },
+   {
+    "id": "574050602",
+    "name": "Back In Black",
+    "artist": "AC/DC",
+    "album": "Back in Black",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front",
+    "note": "Gain 5"
+   },
+   {
+    "id": "209695192",
+    "name": "Mama, I'm Coming Home",
+    "artist": "Ozzy Osbourne",
+    "album": "No More Tears",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1df6ebdf-8d54-31a6-9bf8-13737493f386/front",
+    "note": "Gain 6.5"
+   },
+   {
+    "id": "1425230914",
+    "name": "Maybellene",
+    "artist": "Chuck Berry",
+    "album": "Chuck Berry Is on Top",
+    "year": 1959,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/15a8abc8-5b8d-3152-83b0-f5d791fbfd79/front",
+    "note": "Gain 4"
+   },
+   {
+    "id": "1198293356",
+    "name": "War Pigs",
+    "artist": "Black Sabbath",
+    "album": "Paranoid",
+    "year": 1970,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cc053745-c447-3566-8f27-bed5438c9133/front",
+    "note": "Gain 6.5"
+   },
+   {
+    "id": "1673055723",
+    "name": "Basket Case",
+    "artist": "Green Day",
+    "album": "Dookie",
+    "year": 1994,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/314cffd4-daa5-3337-85e5-e54165a96113/front",
+    "note": "Gain 6.5"
+   },
+   {
+    "id": "1377826892",
+    "name": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "album": "Appetite for Destruction",
+    "year": 1987,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a/front",
+    "note": "Gain 5.5"
+   },
+   {
+    "id": "1443238754",
+    "name": "My Generation",
+    "artist": "The Who",
+    "album": "My Generation",
+    "year": 1965,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/00c3da9f-309b-3f78-ba23-6a753fd6313d/front",
+    "note": "Gain 4.5"
+   },
+   {
+    "id": "1440782710",
+    "name": "Cocaine",
+    "artist": "Eric Clapton",
+    "album": "Slowhand",
+    "year": 1977,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/02c2b0c7-065d-38b4-8ac0-3391839f2418/front",
+    "note": "Gain 5"
+   },
+   {
+    "id": "1099335223",
+    "name": "Smoke On the Water",
+    "artist": "Deep Purple",
+    "album": "Machine Head",
+    "year": 1972,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d00243c5-adcf-3018-9aa7-1957d7a5a774/front",
+    "note": "Gain 5"
+   }
+  ]
+ },
+ {
+  "slug": "clean-tones",
+  "title": "Clean tones",
+  "blurb": "Clean parts with the gain at 2 or less.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1441133834",
+    "name": "Blackbird",
+    "artist": "The Beatles",
+    "album": "The Beatles",
+    "year": 1968,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3/front",
+    "note": "Gain 0.5"
+   },
+   {
+    "id": "1192962303",
+    "name": "Light My Fire",
+    "artist": "The Doors",
+    "album": "The Doors",
+    "year": 1967,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/8ebffd15-06c3-3b88-a761-ec18c5513287/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "6781076397",
+    "name": "Another One Bites The Dust",
+    "artist": "Queen",
+    "album": "The Game",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/75702ddf-a46c-3cac-bace-0a466eb3c37c/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "1440745782",
+    "name": "Paint It, Black",
+    "artist": "The Rolling Stones",
+    "album": "The Second Rolling Stones EP",
+    "year": 1964,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/935da710-6c8f-4f58-baf9-7e9f533ad18a/front",
+    "note": "Gain 0.5"
+   },
+   {
+    "id": "1572051818",
+    "name": "Enter Sandman",
+    "artist": "Metallica",
+    "album": "Metallica",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front",
+    "note": "Gain 1.5"
+   },
+   {
+    "id": "910601391",
+    "name": "Drifting",
+    "artist": "Jimi Hendrix",
+    "album": "The Cry of Love",
+    "year": 1971,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/7ab9cb52-d9d1-3dd1-b678-45e0d6f98cc6/front",
+    "note": "Gain 1.5"
+   },
+   {
+    "id": "1065976170",
+    "name": "Comfortably Numb",
+    "artist": "Pink Floyd",
+    "album": "The Wall",
+    "year": 1979,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef/front",
+    "note": "Gain 1.5"
+   },
+   {
+    "id": "580708180",
+    "name": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "album": "[Led Zeppelin IV]",
+    "year": 1971,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2e61da88-39e9-3473-81d2-c964cb394952/front",
+    "note": "Gain 1"
+   },
+   {
+    "id": "1440783625",
+    "name": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "album": "Nevermind",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1b022e01-4da6-387b-8658-8678046e4cef/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "1713862910",
+    "name": "Hallowed Be Thy Name",
+    "artist": "Iron Maiden",
+    "album": "The Number of the Beast",
+    "year": 1982,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4ebfe175-e7ed-34cd-8e91-67c7e4a53579/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "948460560",
+    "name": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Blood Sugar Sex Magik",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/68bee70d-b425-3813-aca7-dd7b912c3d11/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "209695192",
+    "name": "Mama, I'm Coming Home",
+    "artist": "Ozzy Osbourne",
+    "album": "No More Tears",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1df6ebdf-8d54-31a6-9bf8-13737493f386/front",
+    "note": "Gain 0.5"
+   },
+   {
+    "id": "1468986490",
+    "name": "You Never Can Tell",
+    "artist": "Chuck Berry",
+    "album": "St. Louis to Liverpool",
+    "year": 1964,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/12fe4954-04d0-3b95-b961-b0dbd3518ac6/front",
+    "note": "Gain 1.5"
+   },
+   {
+    "id": "785231829",
+    "name": "Sabbath Bloody Sabbath",
+    "artist": "Black Sabbath",
+    "album": "Sabbath Bloody Sabbath",
+    "year": 1973,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/dd9bd473-0232-3a12-b51e-742de1aca5ca/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "1160991171",
+    "name": "Good Riddance (Time of Your Life)",
+    "artist": "Green Day",
+    "album": "nimrod.",
+    "year": 1997,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4f1d08f2-d4bd-3ef2-ba72-eb348ae4c332/front",
+    "note": "Gain 0.5"
+   },
+   {
+    "id": "1440896173",
+    "name": "Don't Cry",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion I",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/642b183a-3e59-3cb9-9187-aeeefa0d8818/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "1434874397",
+    "name": "The Thrill Is Gone",
+    "artist": "B.B. King",
+    "album": "Completely Well",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/30cb3e58-162e-3939-bea1-fa01e2f18efb/front",
+    "note": "Gain 2"
+   },
+   {
+    "id": "1461214591",
+    "name": "Pinball Wizard",
+    "artist": "The Who",
+    "album": "Tommy",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/0e587339-406a-3d21-8678-73e46e250379/front",
+    "note": "Gain 1"
+   },
+   {
+    "id": "1648144423",
+    "name": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "album": "Rush",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1007b4bb-513c-3e25-b7ce-70a68a296ad0/front",
+    "note": "Gain 0.5"
+   },
+   {
+    "id": "73246689",
+    "name": "Woman from Tokyo",
+    "artist": "Deep Purple",
+    "album": "Who Do We Think We Are",
+    "year": 1973,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/edba2b6f-8f50-3bc9-b2ac-1df8bdb51daa/front",
+    "note": "Gain 2"
+   }
+  ]
+ },
+ {
+  "slug": "wah-solos",
+  "title": "Wah solos",
+  "blurb": "Solos played through a wah pedal.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1572051818",
+    "name": "Enter Sandman",
+    "artist": "Metallica",
+    "album": "Metallica",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front",
+    "note": "Wah 6"
+   },
+   {
+    "id": "948354747",
+    "name": "Suck My Kiss",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Blood Sugar Sex Magik",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/68bee70d-b425-3813-aca7-dd7b912c3d11/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "1198293401",
+    "name": "N.I.B.",
+    "artist": "Black Sabbath",
+    "album": "Black Sabbath",
+    "year": 1970,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/826c9743-a3f0-3479-bf06-8df2e140ef1d/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "1377826892",
+    "name": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "album": "Appetite for Destruction",
+    "year": 1987,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a/front",
+    "note": "Wah 5"
+   },
+   {
+    "id": "992221997",
+    "name": "Supermassive Black Hole",
+    "artist": "Muse",
+    "album": "Black Holes and Revelations",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/af2e8e23-e9c3-4e67-8ad8-66387c5898fd/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "425465319",
+    "name": "Alive",
+    "artist": "Pearl Jam",
+    "album": "Ten",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "518549047",
+    "name": "Mouth for War",
+    "artist": "Pantera",
+    "album": "Vulgar Display of Power",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/814e0b20-6884-31c5-9d99-d215f048cfd6/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "157317003",
+    "name": "Rooster",
+    "artist": "Alice In Chains",
+    "album": "Dirt",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/92d8f0c4-8c64-3bee-bee1-812a70e77efa/front",
+    "note": "Wah 5"
+   },
+   {
+    "id": "214411105",
+    "name": "Inner Self",
+    "artist": "Sepultura",
+    "album": "Beneath the Remains",
+    "year": 1989,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/6d9c2a90-603d-34b5-b855-dd20e61971b7/front",
+    "note": "Wah 5"
+   },
+   {
+    "id": "1090440359",
+    "name": "Elephant Talk",
+    "artist": "King Crimson",
+    "album": "Discipline",
+    "year": 1981,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d498c31d-3b72-3748-a142-df0bf774a920/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "405602056",
+    "name": "Surfing with the Alien",
+    "artist": "Joe Satriani",
+    "album": "Surfing With the Alien",
+    "year": 1987,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/309938f0-e46c-3f8c-bded-07a60a198dd2/front",
+    "note": "Wah 5"
+   },
+   {
+    "id": "1440921642",
+    "name": "White Room",
+    "artist": "Cream",
+    "album": "Wheels of Fire",
+    "year": 1968,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d4cd45f8-9a77-3449-a23c-0167e181fb5e/front",
+    "note": "Wah 8"
+   },
+   {
+    "id": "396134113",
+    "name": "Original Fire",
+    "artist": "Audioslave",
+    "album": "Revelations",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4490bc26-ffa0-481f-acd0-27951d530191/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "1440718451",
+    "name": "My Sacrifice",
+    "artist": "Creed",
+    "album": "Weathered",
+    "year": 2001,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/c25a923a-04a9-3ca2-a551-ed0578907999/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "325540038",
+    "name": "I Am the Resurrection",
+    "artist": "The Stone Roses",
+    "album": "The Stone Roses",
+    "year": 1989,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/88b86fe0-26f5-3949-817a-8082145e704d/front",
+    "note": "Wah 6"
+   },
+   {
+    "id": "1440642084",
+    "name": "Whatever",
+    "artist": "Godsmack",
+    "album": "Godsmack",
+    "year": 1998,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/7cf9b76e-5295-3402-9417-60aa24e8640f/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "1727313194",
+    "name": "Monkey Business",
+    "artist": "Skid Row",
+    "album": "Slave to the Grind",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/dbf64d90-6f91-3470-aab6-fa51e5e463b4/front",
+    "note": "Wah 4"
+   },
+   {
+    "id": "1435652290",
+    "name": "All Along the Watchtower",
+    "artist": "The Jimi Hendrix Experience",
+    "album": "Electric Ladyland",
+    "year": 1968,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/47ba2d59-5544-34a4-b108-dc08c0956298/front",
+    "note": "Wah 5"
+   },
+   {
+    "id": "1456969093",
+    "name": "War Is My Shepherd",
+    "artist": "Exodus",
+    "album": "Tempo of the Damned",
+    "year": 2004,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/09fb5a8a-db64-3137-9905-709dc0bc3a00/front",
+    "note": "Wah 6"
+   },
+   {
+    "id": "1629116606",
+    "name": "Rock Bottom",
+    "artist": "UFO",
+    "album": "Phenomenon",
+    "year": 1974,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4c7412bc-cf90-33f9-a1ae-911bdcf2bc6f/front",
+    "note": "Wah 4"
+   }
+  ]
+ },
+ {
+  "slug": "neck-pickup-solos",
+  "title": "Neck-pickup solos",
+  "blurb": "Solos on the neck pickup: warm and round.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1441133644",
+    "name": "While My Guitar Gently Weeps",
+    "artist": "The Beatles",
+    "album": "The Beatles",
+    "year": 1968,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1572046444",
+    "name": "Nothing Else Matters",
+    "artist": "Metallica",
+    "album": "Metallica",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "947701037",
+    "name": "Soul to Squeeze",
+    "artist": "Red Hot Chili Peppers",
+    "album": "Give It Away EP",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e348f3eb-c36d-4105-b5e5-4e72e8fcaed5/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "787645012",
+    "name": "Black Sabbath",
+    "artist": "Black Sabbath",
+    "album": "Black Sabbath",
+    "year": 1970,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/826c9743-a3f0-3479-bf06-8df2e140ef1d/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1440896173",
+    "name": "Don't Cry",
+    "artist": "Guns N' Roses",
+    "album": "Use Your Illusion I",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/642b183a-3e59-3cb9-9187-aeeefa0d8818/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1434874397",
+    "name": "The Thrill Is Gone",
+    "artist": "B.B. King",
+    "album": "Completely Well",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/30cb3e58-162e-3939-bea1-fa01e2f18efb/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1646560871",
+    "name": "Old Love",
+    "artist": "Eric Clapton",
+    "album": "Journeyman",
+    "year": 1989,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/700072d4-ea59-36fc-bc62-e90b7282aa0c/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1278372465",
+    "name": "Mistreated",
+    "artist": "Deep Purple",
+    "album": "Burn",
+    "year": 1974,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8459360-b0d1-331e-a1e7-9717c962d29f/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1440854212",
+    "name": "Detroit Rock City",
+    "artist": "Kiss",
+    "album": "Destroyer",
+    "year": 1976,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/541eb339-d0c6-3740-b665-8ad6c09da331/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "299545332",
+    "name": "Brothers In Arms",
+    "artist": "Dire Straits",
+    "album": "Brothers in Arms",
+    "year": 1985,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/b02f651e-32a1-30ae-bc23-070b59170278/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1440913824",
+    "name": "Crazy",
+    "artist": "Aerosmith",
+    "album": "Get a Grip",
+    "year": 1993,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/73c6a7b0-1dc2-3ddc-a720-c29505271711/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "635830022",
+    "name": "One of These Nights",
+    "artist": "Eagles",
+    "album": "One of These Nights",
+    "year": 1975,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/7f9ea3a4-5c4b-3082-a233-3462540e57e3/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "425465351",
+    "name": "Black",
+    "artist": "Pearl Jam",
+    "album": "Ten",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1413948383",
+    "name": "Gimme Three Steps",
+    "artist": "Lynyrd Skynyrd",
+    "album": "(pronounced ’lĕh-’nérd ’skin-’nérd)",
+    "year": 1973,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/33446893-8c9f-30b6-aa73-d719df371430/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "871134137",
+    "name": "Evil Ways",
+    "artist": "Santana",
+    "album": "Santana",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cbe55545-7a3e-3f8c-8c5f-33984a818e91/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1050204631",
+    "name": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "album": "×",
+    "year": 2014,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/c24e5416-cd2e-4cff-851b-5faa78db98a2/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1689239593",
+    "name": "I’m Just Ken",
+    "artist": "Ryan Gosling",
+    "album": "Ken: The EP",
+    "year": 2023,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/3dc1da5c-6f10-4ed7-a830-3b5af1b04542/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1443652460",
+    "name": "Watermelon In Easter Hay",
+    "artist": "Frank Zappa",
+    "album": "Joe’s Garage: Acts II & III",
+    "year": 1979,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/45ef148d-d8da-3312-8f5e-1386347c85a9/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "1425262571",
+    "name": "Still Loving You",
+    "artist": "Scorpions",
+    "album": "Love at First Sting",
+    "year": 1984,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f74b6e75-f11c-3230-a5f1-0305d623a0a6/front",
+    "note": "Neck pickup"
+   },
+   {
+    "id": "209389069",
+    "name": "Famous Last Words",
+    "artist": "My Chemical Romance",
+    "album": "The Black Parade",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/bcba43e7-2f72-3b60-b234-577e77fd2d9e/front",
+    "note": "Neck pickup"
+   }
+  ]
+ },
+ {
+  "slug": "delay-and-echo",
+  "title": "Delay and echo",
+  "blurb": "Parts with a lot of delay.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "6781078348",
+    "name": "Brighton Rock",
+    "artist": "Queen",
+    "album": "Sheer Heart Attack",
+    "year": 1974,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/002ed683-3327-3df0-88c8-318746089925/front",
+    "note": "Delay 7 · 800 ms"
+   },
+   {
+    "id": "1065976173",
+    "name": "Run Like Hell",
+    "artist": "Pink Floyd",
+    "album": "The Wall",
+    "year": 1979,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef/front",
+    "note": "Delay 6"
+   },
+   {
+    "id": "1097861836",
+    "name": "Karma Police",
+    "artist": "Radiohead",
+    "album": "OK Computer",
+    "year": 1997,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/b1392450-e666-3926-a536-22c65f834433/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "1440656029",
+    "name": "Limelight",
+    "artist": "Rush",
+    "album": "Moving Pictures",
+    "year": 1981,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/40e30dc1-55ac-33e1-85d3-1f1508140bfc/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "1443184298",
+    "name": "Pride (In the Name of Love)",
+    "artist": "U2",
+    "album": "The Unforgettable Fire",
+    "year": 1984,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/c84d00f4-afd3-3184-be62-6ae5f135aa38/front",
+    "note": "Delay 6"
+   },
+   {
+    "id": "1122776153",
+    "name": "In My Place",
+    "artist": "Coldplay",
+    "album": "A Rush of Blood to the Head",
+    "year": 2002,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/120c786d-a3b2-3c19-b4ff-2b7b3b4435bf/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "1438813160",
+    "name": "Send Me an Angel",
+    "artist": "Scorpions",
+    "album": "Crazy World",
+    "year": 1990,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d8a27312-3b03-36a0-a184-49b032528c1d/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "159841582",
+    "name": "On An Island",
+    "artist": "David Gilmour",
+    "album": "On an Island",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/ba6fabec-b71a-3eec-93e5-acf4db197f50/front",
+    "note": "Delay 6"
+   },
+   {
+    "id": "254163493",
+    "name": "Big Log",
+    "artist": "Robert Plant",
+    "album": "The Principle of Moments",
+    "year": 1983,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/3344ffb8-2808-3563-96e4-4dd268c7fc33/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "1440891182",
+    "name": "Read My Mind",
+    "artist": "The Killers",
+    "album": "Sam’s Town",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e5ae2682-f6cb-327d-9e5e-8e055fb5b094/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "282703606",
+    "name": "Another Day",
+    "artist": "Dream Theater",
+    "album": "Images and Words",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/ee30c026-b4f4-3e2a-94cf-7e586f1ccae0/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "1882090715",
+    "name": "Stop And Stare",
+    "artist": "OneRepublic",
+    "album": "Dreaming Out Loud",
+    "year": 2007,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/8d0ce921-986c-3d11-9abf-177fa947f4cd/front",
+    "note": "Delay 5 · 375 ms"
+   },
+   {
+    "id": "196480545",
+    "name": "Carrie",
+    "artist": "Europe",
+    "album": "The Final Countdown",
+    "year": 1986,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/da4f2d37-3eb9-3d62-800d-88d345551ec9/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "1447442935",
+    "name": "Svefn-G-Englar",
+    "artist": "Sigur Rós",
+    "album": "Ágætis byrjun",
+    "year": 1999,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/62b427b8-1c52-34e7-b250-da2aa3e44860/front",
+    "note": "Delay 7"
+   },
+   {
+    "id": "1440759164",
+    "name": "Open Your Eyes",
+    "artist": "Snow Patrol",
+    "album": "Eyes Open",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2d53108e-17c3-37cd-864a-319440ce6a21/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "290303003",
+    "name": "Sex On Fire",
+    "artist": "Kings of Leon",
+    "album": "Only by the Night",
+    "year": 2008,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/7a23bc7e-d7bd-3a22-a38d-7d1f793bae1c/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "213374170",
+    "name": "Flying Whales",
+    "artist": "GOJIRA",
+    "album": "From Mars to Sirius",
+    "year": 2005,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/c64e38e7-ea8d-3cda-ba62-1f4b9f899419/front",
+    "note": "Delay 6"
+   },
+   {
+    "id": "1580770370",
+    "name": "Walk with Me In Hell",
+    "artist": "Lamb of God",
+    "album": "Sacrament",
+    "year": 2006,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e167e229-0a07-3550-abb9-4ee0ae84db19/front",
+    "note": "Delay 5"
+   },
+   {
+    "id": "1760852796",
+    "name": "Holiday in Cambodia",
+    "artist": "Dead Kennedys",
+    "album": "Fresh Fruit for Rotting Vegetables",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/3495fca0-ce60-3342-93f2-23fd525d8069/front",
+    "note": "Delay 6"
+   },
+   {
+    "id": "50232374",
+    "name": "So Here We Are",
+    "artist": "Bloc Party",
+    "album": "Silent Alarm",
+    "year": 2004,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f3f82b80-b2c5-3151-be53-5cb5803860e0/front",
+    "note": "Delay 6"
+   }
+  ]
+ },
+ {
+  "slug": "half-step-down",
+  "title": "Half step down",
+  "blurb": "Songs tuned down a half step (E♭ A♭ D♭ G♭ B♭ e♭), with a source.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "209695192",
+    "name": "Mama, I'm Coming Home",
+    "artist": "Ozzy Osbourne",
+    "album": "No More Tears",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1df6ebdf-8d54-31a6-9bf8-13737493f386/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "298099932",
+    "name": "Heaven and Hell",
+    "artist": "Black Sabbath",
+    "album": "Heaven and Hell",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/43ac82b5-eceb-3909-a153-3c00ea9c7b9a/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1377826892",
+    "name": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "album": "Appetite for Destruction",
+    "year": 1987,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1673055723",
+    "name": "Basket Case",
+    "artist": "Green Day",
+    "album": "Dookie",
+    "year": 1994,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/314cffd4-daa5-3337-85e5-e54165a96113/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "723943371",
+    "name": "À Tout le Monde",
+    "artist": "Megadeth",
+    "album": "Youthanasia",
+    "year": 1994,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cd20894a-10eb-3f69-8550-a9b93446c2a8/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1733769810",
+    "name": "Raining Blood",
+    "artist": "Slayer",
+    "album": "Reign in Blood",
+    "year": 1986,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/dbf1b3c0-1efb-4e5f-9fe1-4c42b144aa24/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "390538384",
+    "name": "Bulls On Parade",
+    "artist": "Rage Against the Machine",
+    "album": "Evil Empire",
+    "year": 1996,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1b469da1-e542-346b-84e6-4d7fe45be181/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "976820538",
+    "name": "Ain't Talkin' 'Bout Love",
+    "artist": "Van Halen",
+    "album": "Van Halen",
+    "year": 1978,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1442217683",
+    "name": "Ace of Spades",
+    "artist": "Motörhead",
+    "album": "Ace of Spades",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/51d51de2-0312-4798-8529-bed2ae2581c6/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1440894523",
+    "name": "Sunday Bloody Sunday",
+    "artist": "U2",
+    "album": "War",
+    "year": 1983,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/c6b36664-7e60-3b3e-a24d-d096c67a11e9/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1438813160",
+    "name": "Send Me an Angel",
+    "artist": "Scorpions",
+    "album": "Crazy World",
+    "year": 1990,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d8a27312-3b03-36a0-a184-49b032528c1d/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1440891171",
+    "name": "Mr. Brightside",
+    "artist": "The Killers",
+    "album": "Hot Fuss",
+    "year": 2004,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8c09b4e-33ae-368b-8f70-24b4e14fb9ad/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "157317003",
+    "name": "Rooster",
+    "artist": "Alice In Chains",
+    "album": "Dirt",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/92d8f0c4-8c64-3bee-bee1-812a70e77efa/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1530302202",
+    "name": "(You Gotta ) Fight For Your Right (To Party)",
+    "artist": "Beastie Boys",
+    "album": "Licensed to Ill",
+    "year": 1986,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/57f5e7c8-2a6e-34a0-b4cd-0e77695bc36f/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1479227464",
+    "name": "The End of the Game",
+    "artist": "Weezer",
+    "album": "Van Weezer",
+    "year": 2021,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/3f5c8b54-1851-434a-87ac-fab198fda979/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1435652290",
+    "name": "All Along the Watchtower",
+    "artist": "The Jimi Hendrix Experience",
+    "album": "Electric Ladyland",
+    "year": 1968,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/47ba2d59-5544-34a4-b108-dc08c0956298/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "976820537",
+    "name": "You Really Got Me",
+    "artist": "Van Halen",
+    "album": "Van Halen",
+    "year": 1978,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "1439539649",
+    "name": "Overkill",
+    "artist": "Motörhead",
+    "album": "Overkill",
+    "year": 1979,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/c99d9663-dd14-3ba2-9d8c-10c8f8fa569b/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "157317248",
+    "name": "Would?",
+    "artist": "Alice In Chains",
+    "album": "Dirt",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/92d8f0c4-8c64-3bee-bee1-812a70e77efa/front",
+    "note": "E♭ tuning"
+   },
+   {
+    "id": "344799976",
+    "name": "Little Wing",
+    "artist": "The Jimi Hendrix Experience",
+    "album": "Axis: Bold as Love",
+    "year": 1967,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d0b1e21e-cef6-4575-8d92-1afea1894ca3/front",
+    "note": "E♭ tuning"
+   }
+  ]
+ },
+ {
+  "slug": "drop-d",
+  "title": "Drop D",
+  "blurb": "Songs in drop D (D A D G B E), with a source.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1065976173",
+    "name": "Run Like Hell",
+    "artist": "Pink Floyd",
+    "album": "The Wall",
+    "year": 1979,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "1440859107",
+    "name": "Heart-Shaped Box",
+    "artist": "Nirvana",
+    "album": "In Utero",
+    "year": 1993,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2a0981fb-9593-3019-864b-ce934d97a16e/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "992627891",
+    "name": "Uprising",
+    "artist": "Muse",
+    "album": "The Resistance",
+    "year": 2009,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/8411a4db-e104-4e45-995f-24b2f1849437/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "425465318",
+    "name": "Even Flow",
+    "artist": "Pearl Jam",
+    "album": "Ten",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "578028952",
+    "name": "Killing In The Name",
+    "artist": "Rage Against the Machine",
+    "album": "Rage Against the Machine",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1305859b-8937-397f-9c33-39f62eb672fb/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "651871680",
+    "name": "Never Going Back Again",
+    "artist": "Fleetwood Mac",
+    "album": "Rumours",
+    "year": 1977,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "362133505",
+    "name": "Everlong",
+    "artist": "Foo Fighters",
+    "album": "The Colour and the Shape",
+    "year": 1997,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/7822977a-984d-358d-823f-426139c0eaba/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "1443211417",
+    "name": "Black Hole Sun",
+    "artist": "Soundgarden",
+    "album": "Superunknown",
+    "year": 1994,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/8300fe9c-0022-3c55-8a3e-8dc61f282e8c/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "1533513465",
+    "name": "Icky Thump",
+    "artist": "The White Stripes",
+    "album": "Icky Thump",
+    "year": 2007,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2956b5fb-fd54-3da7-b742-690bc6788e99/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "157294440",
+    "name": "Feed My Frankenstein",
+    "artist": "Alice Cooper",
+    "album": "Hey Stoopid",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/b9543c2d-2482-3f09-b552-18728b124eb3/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "135132767",
+    "name": "Harvest Moon",
+    "artist": "Neil Young",
+    "album": "Harvest Moon",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/6c153d3a-cf36-37ea-8409-0e48b428315f/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "214475478",
+    "name": "How You Remind Me",
+    "artist": "Nickelback",
+    "album": "Silver Side Up",
+    "year": 2001,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f35498a6-e3a4-3834-b243-8a67d3d1f88c/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "251180437",
+    "name": "Embryonic Journey",
+    "artist": "Jefferson Airplane",
+    "album": "Surrealistic Pillow",
+    "year": 1967,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e6440cd2-5e8e-367d-bc49-cc042b5ef524/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "1474185342",
+    "name": "Forty Six & 2",
+    "artist": "TOOL",
+    "album": "Ænima",
+    "year": 1996,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/ef1e8130-dd5f-336a-85fa-4936a47342bd/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "1440725537",
+    "name": "Sugar, We're Goin Down",
+    "artist": "Fall Out Boy",
+    "album": "From Under the Cork Tree",
+    "year": 2005,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e848562f-a802-355c-a52c-90ba6aaa91d1/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "1249418621",
+    "name": "Neighborhood #3 (Power Out)",
+    "artist": "Arcade Fire",
+    "album": "Funeral",
+    "year": 2004,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/05affa96-5959-32da-8d75-1c9eb985ca59/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "269975544",
+    "name": "I Hate Everything About You",
+    "artist": "Three Days Grace",
+    "album": "Three Days Grace",
+    "year": 2003,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2a179acf-f380-3c1e-9b5d-ceda98b5fcf2/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "509536631",
+    "name": "I Won't Give Up",
+    "artist": "Jason Mraz",
+    "album": "Love Is a Four Letter Word",
+    "year": 2012,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/7b2b8286-a641-4c92-9477-3c0cd1217ec6/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "1440718218",
+    "name": "Higher",
+    "artist": "Creed",
+    "album": "Human Clay",
+    "year": 1999,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1e3d8943-22c1-39b1-9b7c-32f594e30db8/front",
+    "note": "Drop D"
+   },
+   {
+    "id": "992627741",
+    "name": "Stockholm Syndrome",
+    "artist": "Muse",
+    "album": "Absolution",
+    "year": 2003,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/6f151223-f3a3-3e57-810f-598f7897006c/front",
+    "note": "Drop D"
+   }
+  ]
+ },
+ {
+  "slug": "open-tunings",
+  "title": "Open tunings",
+  "blurb": "Songs in open G, D, E or A, with a source.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1440812665",
+    "name": "Brown Sugar",
+    "artist": "The Rolling Stones",
+    "album": "Sticky Fingers",
+    "year": 1971,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4a4213d0-f224-3d51-bcca-476f61162681/front",
+    "note": "Open G"
+   },
+   {
+    "id": "89342575",
+    "name": "Romeo and Juliet",
+    "artist": "Dire Straits",
+    "album": "Making Movies",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/5b0a15ce-8aa9-323b-8fb6-02b657756ba9/front",
+    "note": "Open G"
+   },
+   {
+    "id": "1533513537",
+    "name": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "album": "Elephant",
+    "year": 2003,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d85b9684-4277-3565-b89b-115c8b4b7fd3/front",
+    "note": "Open A"
+   },
+   {
+    "id": "541488105",
+    "name": "Both Sides Now",
+    "artist": "Joni Mitchell",
+    "album": "Clouds",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e0f5f627-ce00-3ed1-a3d4-8e19440b7acf/front",
+    "note": "Open D"
+   },
+   {
+    "id": "1329075086",
+    "name": "On the Beach",
+    "artist": "Chris Rea",
+    "album": "On the Beach",
+    "year": 1986,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/843b05a6-3e8b-3528-8f2a-294baf314cfe/front",
+    "note": "Open E"
+   },
+   {
+    "id": "217292849",
+    "name": "Cross Road Blues",
+    "artist": "Robert Johnson",
+    "album": "Cross Road Blues / Rambling on My Mind",
+    "year": 1936,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/2e8aa0f5-11f1-3f09-97be-272e4cf9336c/front",
+    "note": "Open G"
+   },
+   {
+    "id": "1436075883",
+    "name": "Colours",
+    "artist": "Donovan",
+    "album": "Fairytale",
+    "year": 1965,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cc590c1b-50eb-3083-9e1d-7b86af6dcdcf/front",
+    "note": "Open D"
+   },
+   {
+    "id": "1440746893",
+    "name": "Watch Over You",
+    "artist": "Alter Bridge",
+    "album": "Blackbird",
+    "year": 2007,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/ae403b22-323c-36b7-9352-2bd597083545/front",
+    "note": "Open G"
+   },
+   {
+    "id": "1440765744",
+    "name": "Jumpin' Jack Flash",
+    "artist": "The Rolling Stones",
+    "album": "So Fine / Jumpin’ Jack Flash",
+    "year": 1968,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/21fe84f9-e3f3-42aa-b4d3-d41f080aabac/front",
+    "note": "Open D"
+   },
+   {
+    "id": "1492312808",
+    "name": "Big Yellow Taxi",
+    "artist": "Joni Mitchell",
+    "album": "Ladies of the Canyon",
+    "year": 1970,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/b04408f3-7a41-30f0-89c0-eba1efea3aae/front",
+    "note": "Open E"
+   },
+   {
+    "id": "64806959",
+    "name": "The Road to Hell (Part 2)",
+    "artist": "Chris Rea",
+    "album": "Coming Home",
+    "year": null,
+    "isrc": null,
+    "cover": null,
+    "note": "Open E"
+   },
+   {
+    "id": "217292353",
+    "name": "Walkin' Blues",
+    "artist": "Robert Johnson",
+    "album": "Walking Blues / Sweet Home Chicago",
+    "year": 1936,
+    "isrc": null,
+    "cover": null,
+    "note": "Open G"
+   },
+   {
+    "id": "388255993",
+    "name": "Mellow Yellow",
+    "artist": "Donovan",
+    "album": "Mellow Yellow",
+    "year": 1967,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/99a5598e-0d2f-33fc-8f65-a50a4795e715/front",
+    "note": "Open D"
+   },
+   {
+    "id": "1488653325",
+    "name": "Honky Tonk Women",
+    "artist": "The Rolling Stones",
+    "album": "Honky Tonk Women",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/89b27056-ed1b-405e-bb26-a4d6eb6ef34c/front",
+    "note": "Open G"
+   },
+   {
+    "id": "634139966",
+    "name": "Come On In My Kitchen",
+    "artist": "Robert Johnson",
+    "album": "Come On In My Kitchen / They’re Red Hot",
+    "year": 1937,
+    "isrc": null,
+    "cover": null,
+    "note": "Open G"
+   },
+   {
+    "id": "1440872599",
+    "name": "Tumbling Dice",
+    "artist": "The Rolling Stones",
+    "album": "Exile on Main St.",
+    "year": 1972,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4838a3c9-fd2b-30a5-83eb-e32545b5d7fc/front",
+    "note": "Open G"
+   },
+   {
+    "id": "1584861495",
+    "name": "Start Me Up",
+    "artist": "The Rolling Stones",
+    "album": "Tattoo You",
+    "year": 1981,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/fdbc4f51-817d-33ab-af9f-4bcc22286932/front",
+    "note": "Open G"
+   },
+   {
+    "id": "1440844745",
+    "name": "Can't You Hear Me Knocking",
+    "artist": "The Rolling Stones",
+    "album": "Sticky Fingers",
+    "year": 1971,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/4a4213d0-f224-3d51-bcca-476f61162681/front",
+    "note": "Open G"
+   },
+   {
+    "id": "1500642840",
+    "name": "Gimme Shelter",
+    "artist": "The Rolling Stones",
+    "album": "Let It Bleed",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/784c0edd-0f37-33a2-9ca5-dff87b4f999c/front",
+    "note": "Open E"
+   }
+  ]
+ },
+ {
+  "slug": "original-rigs",
+  "title": "Original rigs",
+  "blurb": "Songs where we know the guitar, amp or effects used on the record, with sources.",
+  "kind": "tone",
+  "songs": [
+   {
+    "id": "1500642840",
+    "name": "Gimme Shelter",
+    "artist": "The Rolling Stones",
+    "album": "Let It Bleed",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/784c0edd-0f37-33a2-9ca5-dff87b4f999c/front",
+    "note": "Maton"
+   },
+   {
+    "id": "1572051818",
+    "name": "Enter Sandman",
+    "artist": "Metallica",
+    "album": "Metallica",
+    "year": 1991,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/e8f70201-8899-3f0c-9e07-5d6495bc8046/front",
+    "note": "ESP electric guitar"
+   },
+   {
+    "id": "1065976170",
+    "name": "Comfortably Numb",
+    "artist": "Pink Floyd",
+    "album": "The Wall",
+    "year": 1979,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f2026101-945b-3d05-9ef4-aa718fc3feef/front",
+    "note": "1969 Fender Strat"
+   },
+   {
+    "id": "580708471",
+    "name": "Whole Lotta Love",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin II",
+    "year": 1969,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/33b4653d-006e-3cc1-8afb-386b15a6cd6e/front",
+    "note": "Vox Super Beatle"
+   },
+   {
+    "id": "574050602",
+    "name": "Back In Black",
+    "artist": "AC/DC",
+    "album": "Back in Black",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front",
+    "note": "Marshall 100-watt Super Lead"
+   },
+   {
+    "id": "1531535287",
+    "name": "Crazy Train",
+    "artist": "Ozzy Osbourne",
+    "album": "Blizzard of Ozz",
+    "year": 1980,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/1c318024-66cc-32f5-8e06-b06dc511b42c/front",
+    "note": "1974 Gibson Les Paul Custom"
+   },
+   {
+    "id": "787845531",
+    "name": "Iron Man",
+    "artist": "Black Sabbath",
+    "album": "Paranoid",
+    "year": 1970,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/cc053745-c447-3566-8f27-bed5438c9133/front",
+    "note": "1965 Gibson SG Special"
+   },
+   {
+    "id": "1377826892",
+    "name": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "album": "Appetite for Destruction",
+    "year": 1987,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/a0b94d0a-210b-4b15-bd1d-93be2196c14a/front",
+    "note": "Roland Jazz Chorus 120"
+   },
+   {
+    "id": "1454395524",
+    "name": "Baba O'Riley",
+    "artist": "The Who",
+    "album": "Who’s Next",
+    "year": 1971,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/9584e28b-66a7-3846-8d52-b3008a283539/front",
+    "note": "Gretsch Chet Atkins"
+   },
+   {
+    "id": "89342340",
+    "name": "Sultans of Swing",
+    "artist": "Dire Straits",
+    "album": "Dire Straits",
+    "year": 1978,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/0c9bc273-a9e9-3290-b423-c61b9f8d20bc/front",
+    "note": "1961 Fender Stratocaster"
+   },
+   {
+    "id": "1883816638",
+    "name": "Walk This Way",
+    "artist": "Aerosmith",
+    "album": "Toys in the Attic",
+    "year": 1975,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d03bb6b1-d7b4-38ea-974e-847cbb31dca4/front",
+    "note": "Strat"
+   },
+   {
+    "id": "724649275",
+    "name": "Holy Wars... The Punishment Due",
+    "artist": "Megadeth",
+    "album": "Rust in Peace",
+    "year": 1990,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/19e7c9f3-7c4c-3a56-ba50-4156b39f76ca/front",
+    "note": "Jackson King V"
+   },
+   {
+    "id": "635770202",
+    "name": "Hotel California",
+    "artist": "Eagles",
+    "album": "Hotel California",
+    "year": 1976,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/836f349a-0434-3e8b-a0bc-261f77a9f99c/front",
+    "note": "1959 Les Paul"
+   },
+   {
+    "id": "1255104932",
+    "name": "Walk",
+    "artist": "Pantera",
+    "album": "Vulgar Display of Power",
+    "year": 1992,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/814e0b20-6884-31c5-9d99-d215f048cfd6/front",
+    "note": "Dean From Hell"
+   },
+   {
+    "id": "976820535",
+    "name": "Runnin' with the Devil",
+    "artist": "Van Halen",
+    "album": "Van Halen",
+    "year": 1978,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496/front",
+    "note": "Ibanez Destroyer"
+   },
+   {
+    "id": "1533513537",
+    "name": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "album": "Elephant",
+    "year": 2003,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/d85b9684-4277-3565-b89b-115c8b4b7fd3/front",
+    "note": "Kay hollowbody electric guitar"
+   },
+   {
+    "id": "1425261763",
+    "name": "Rock You Like a Hurricane",
+    "artist": "Scorpions",
+    "album": "Love at First Sting",
+    "year": 1984,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/f74b6e75-f11c-3230-a5f1-0305d623a0a6/front",
+    "note": "1958 Gibson Flying V"
+   },
+   {
+    "id": "1728071989",
+    "name": "La Grange",
+    "artist": "ZZ Top",
+    "album": "Tres hombres",
+    "year": 1973,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/3aee7fe4-813e-3f04-8280-8d25f066f143/front",
+    "note": "1955 hardtail Fender Stratocaster"
+   },
+   {
+    "id": "1489665757",
+    "name": "Sunshine of Your Love",
+    "artist": "Cream",
+    "album": "Disraeli Gears",
+    "year": 1967,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/bbd66e31-ac27-3432-81a7-0d4b4b4c5de5/front",
+    "note": "1964 SG"
+   },
+   {
+    "id": "217556132",
+    "name": "(Don't Fear) The Reaper",
+    "artist": "Blue Öyster Cult",
+    "album": "Agents of Fortune",
+    "year": 1976,
+    "isrc": null,
+    "cover": "https://coverartarchive.org/release-group/ec282fb2-4fc7-3bee-99ab-f11c6b821b55/front",
+    "note": "Gibson ES-175"
+   }
+  ]
+ }
+]

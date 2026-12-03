@@ -6,7 +6,16 @@ import Base from '@/layouts/Base.astro';
 import Cover from '@/components/Cover.astro';
 import Art from '@/components/Art.astro';
 import Select from '@/components/ui/Select.svelte';
-import { LISTS } from '@/lib/lists';
+import { PICKS, TONE_LISTS } from '@/lib/lists';
+import PickBadge from '@/components/PickBadge.astro';
+// Each list's cover stack: covers no earlier list already shows, so the Black Album doesn't front three lists.
+const shown = new Set<string>();
+const stackOf = (songs: { cover: string | null }[]) => {
+  const all = [...new Set(songs.map((s) => s.cover).filter((c): c is string => !!c))];
+  const pick = [...all.filter((c) => !shown.has(c)), ...all.filter((c) => shown.has(c))].slice(0, 3);
+  pick.forEach((c) => shown.add(c));
+  return pick;
+};
 import { browse, browseOptions, browseSongs, mmss, recordingPath, releasePath, type BrowseFilter, type SongRef } from '@/lib/catalog';
 
 const q = Astro.url.searchParams;
@@ -58,7 +67,7 @@ const empty = show === 'albums' ? !data.items.length : !songs.items.length;
     <header class="page-head songs-head">
       <div>
         <h1>Songs</h1>
-        <p data-live-region="count">{view === 'lists' ? 'Lists by style to start from, or browse the whole catalog.'
+        <p data-live-region="count">{view === 'lists' ? `${PICKS.length + TONE_LISTS.length} lists: hand-picked ones to start from, and ones built from our tone research.`
           : count}</p>
       </div>
       <nav class="seg" aria-label="View">
@@ -69,16 +78,21 @@ const empty = show === 'albums' ? !data.items.length : !songs.items.length;
     </header>
 
     {view === 'lists' ? (
-      <section class="section" style="margin-top:32px">
-        <div class="lists">
-          {LISTS.map((l) => (
-            <a class="list-card" href={`/songs/${l.slug}`}>
-              <div class="stack">{l.songs.filter((s) => s.cover).slice(0, 3).map((s) => <Cover src={s.cover} />)}</div>
-              <b>{l.title}</b><span>{l.songs.length} songs</span>
-            </a>
-          ))}
-        </div>
-      </section>
+      [{ id: 'picks-h', label: 'ToneHub picks', sub: 'Hand-picked songs to learn, by style.', xs: PICKS },
+       { id: 'tone-h', label: 'By the tone', sub: 'Built from our researched amp settings, tunings and rigs.', xs: TONE_LISTS }].map(({ id, label, sub, xs }) => xs.length > 0 && (
+        <section class="section lgrp" aria-labelledby={id}>
+          <div class="section-head"><div><h2 id={id}>{label}</h2><p>{sub}</p></div></div>
+          <div class="lists">
+            {xs.map((l) => (
+              <a class="list-card" href={`/songs/${l.slug}`}>
+                <div class="stack">{stackOf(l.songs).map((c) => <Cover src={c} />)}</div>
+                <b>{l.title}</b><span>{l.songs.length} songs{l.kind === 'tone' && l.blurb ? ` · ${l.blurb}` : ''}</span>
+                {l.kind === 'pick' && <PickBadge />}
+              </a>
+            ))}
+          </div>
+        </section>
+      ))
     ) : (
       <>
         <form class="filters" method="get" action="/songs" aria-label="Filter" data-live>
@@ -119,4 +133,8 @@ const empty = show === 'albums' ? !data.items.length : !songs.items.length;
 </Base>
 <style>
   .pager[hidden] { display: none; }
+  .lgrp { margin-top: 32px; }
+  .lgrp .list-card { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .lgrp .list-card > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .lgrp .list-card :global(.thp) { margin-top: 4px; }
 </style>
