@@ -7,6 +7,7 @@
 //   node scripts/featured-sql.mjs --self-test
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
+import { GUITAR_ACTS } from '../src/lib/guitar-acts.ts';
 
 /** Same as catalog.match_key in SQL: lowercase letters and digits only, no leading "the". */
 export const key = (s) => s.replace(/’/g, "'").replace(/&/g, 'and').toLowerCase().replace(/[^a-z0-9]+/g, '').replace(/^the/, '');
@@ -27,14 +28,19 @@ export function featured(estimates) {
 }
 
 const q = (s) => `'${s.replace(/'/g, "''")}'`;
-export function sql(rows) {
+/** The curated guitar acts lead each round. shortcut: the "Jimi Hendrix" entry's top song is a posthumous track
+ *  (his 1967-70 records are credited to The Jimi Hendrix Experience), so the Experience stands in for him here. */
+export const leadKeys = (acts) => [...new Set([...acts].map((a) => key(a === 'Jimi Hendrix' ? 'The Jimi Hendrix Experience' : a)))];
+
+export function sql(rows, acts = []) {
   const seen = new Set(), vals = [];
   for (const r of rows) {
     const k = `${key(r.artist)}|${key(r.title)}`;
     if (!key(r.title) || seen.has(k)) continue;
     seen.add(k); vals.push(`(${q(key(r.artist))},${q(key(r.title))},${r.score})`);
   }
-  return `begin;\ntruncate catalog.featured_seed;\ninsert into catalog.featured_seed (artist_key, title_key, score) values\n${vals.join(',\n')};\ncommit;\nselect catalog.build_featured();\nselect (select count(*) from catalog.featured_songs) songs, (select count(*) from catalog.featured_albums) albums;\n`;
+  const lead = leadKeys(acts).map((k) => `(${q(k)})`).join(',');
+  return `begin;\ntruncate catalog.featured_artists;\n${lead ? `insert into catalog.featured_artists (artist_key) values ${lead};\n` : ''}truncate catalog.featured_seed;\ninsert into catalog.featured_seed (artist_key, title_key, score) values\n${vals.join(',\n')};\ncommit;\nselect catalog.build_featured();\nselect (select count(*) from catalog.featured_songs) songs, (select count(*) from catalog.featured_albums) albums;\n`;
 }
 
 if (process.argv.includes('--self-test')) {
@@ -50,7 +56,9 @@ if (process.argv.includes('--self-test')) {
   ]);
   assert.deepEqual([...new Set(featured(est).map((r) => r.artist))], ['Rock']);
   assert.match(sql([{ artist: "Guns N' Roses", title: "Sweet Child O' Mine", score: 4 }]), /\('gunsnroses','sweetchildomine',4\)/);
+  assert.deepEqual(leadKeys(['Jimi Hendrix', 'AC/DC']), ['jimihendrixexperience', 'acdc']);
+  assert.match(sql([], ['Metallica']), /insert into catalog.featured_artists \(artist_key\) values \('metallica'\)/);
   console.log('self-test ok');
 } else {
-  process.stdout.write(sql(featured(JSON.parse(readFileSync(new URL('../src/data/estimates.json', import.meta.url), 'utf8')))));
+  process.stdout.write(sql(featured(JSON.parse(readFileSync(new URL('../src/data/estimates.json', import.meta.url), 'utf8'))), GUITAR_ACTS));
 }
